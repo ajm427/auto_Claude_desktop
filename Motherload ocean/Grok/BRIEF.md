@@ -30,6 +30,8 @@ If you cannot write to GitHub, give each file as a download with the exact file 
 | 5 | Trench (hadal), 6,000 to 10,935 m | the four zone files, ending `-trench` |
 | 6 | Water and seafloor in each region | `conditions.csv`, `sources-conditions.csv` |
 | 7 | Real shipwrecks in the area | `wrecks.csv`, `sources-wrecks.csv` |
+| 8 | How each animal behaves | `behaviour.csv`, `sources-behaviour.csv` |
+| 9 | Real boat, submarine and diving gear | `gear.csv`, `sources-gear.csv` |
 
 Batches 1 to 5 are 10 to 20 species each. Accuracy matters more than count. List each species once, in the zone where it spends most of its time, even if its range crosses zones.
 
@@ -90,11 +92,11 @@ Claude builds the models from this text, so be specific. One section per species
 - **Common mistakes:** what artists usually get wrong.
 - **Photos:** two or three links to pages with a real photo, with the licence if stated.
 
-### sources-ZONE.csv, sources-conditions.csv, sources-wrecks.csv
+### All sources files
 
 `source_id,title,publisher,year,url,used_for`
 
-IDs look like `sunlight-01`, `conditions-01` or `wrecks-01`. Open every link before you list it.
+IDs start with the file's own word: `sunlight-01`, `conditions-01`, `wrecks-01`, `behaviour-01`, `gear-01`. Open every link before you list it.
 
 ### conditions.csv
 
@@ -107,6 +109,18 @@ One row for each region at 0, 100, 200, 500, 1000, 2000, 4000, 6000, 8000 and 10
 `name,type,nation,year_built,year_lost,cause,longitude_e,latitude_n,depth_m,length_m,beam_m,position_on_bottom,cargo,protected,fact,guessed_fields,source_ids,notes`
 
 15 to 25 real wrecks in the regions above. `protected` is Yes, No or Unknown, and Yes covers war graves. Put nothing about removing items from a real wreck.
+
+### behaviour.csv
+
+`name,trigger,response,trigger_distance_m,response_speed_mps,lasts_s,guessed_fields,source_ids,notes`
+
+Two to five rows for each species from batches 1 to 5, using the same `name`. `trigger` is one of: Undisturbed, Diver near, Submarine near, Lamp on it, Drilling noise, Predator near, Prey near, Food on bottom, Night, Day. `response` is one plain sentence saying what the animal does. Studies of how animals react to lights and submersibles are the best sources.
+
+### gear.csv
+
+`category,name,maker,real_example,depth_rating_m,length_m,mass_kg,power_kw,speed_mps,endurance_h,crew,what_it_improves,guessed_fields,source_ids,notes`
+
+Real equipment that game upgrades can be based on, ordered weakest to strongest inside each category. Categories: Boat hull, Boat engine, Boat range, Submarine hull, Submarine thruster, Submarine battery, Life support, Lights, Sonar, Drill or cutter, Manipulator arm, Diving gear. Five to eight rows each. Do not set game prices.
 
 ## Starting roster
 
