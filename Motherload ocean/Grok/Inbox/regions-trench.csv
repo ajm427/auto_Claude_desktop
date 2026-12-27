@@ -1,0 +1,17 @@
+name,region,min_m,max_m,presence,source_ids
+Mariana snailfish,Challenger Deep,6198,8178,Documented,trench-01
+Mariana snailfish,Guam and Mariana Islands,6198,8178,Documented,trench-01
+Japan Trench snailfish,Japan,6380,8022,Documented,trench-03
+Japan Trench snailfish,Izu-Ogasawara Trench,6500,8336,Documented,trench-04
+Hadal amphipod,Challenger Deep,6770,10925,Documented,trench-05
+Hadal amphipod,Philippine Trench,9600,9800,Documented,trench-06
+Hadal amphipod,Izu-Ogasawara Trench,6770,10000,Documented,trench-05
+Bigfin squid,Philippine Trench,6212,6212,Documented,trench-07
+Bigfin squid,Philippine Sea,2000,5000,Likely,trench-07
+Elpidiid sea cucumber,Challenger Deep,6000,10000,Documented,trench-08
+Elpidiid sea cucumber,Guam and Mariana Islands,6000,10000,Documented,trench-08
+Xenophyophore,Challenger Deep,6000,10900,Documented,trench-09
+Supergiant amphipod,Guam and Mariana Islands,4000,8000,Documented,trench-10
+Ulmarid jellyfish,Challenger Deep,6000,8000,Likely,trench-11
+Deep-sea cusk eel,Guam and Mariana Islands,4000,6500,Likely,trench-12
+Deep-sea eelpout,Japan,5000,7000,Likely,trench-13
