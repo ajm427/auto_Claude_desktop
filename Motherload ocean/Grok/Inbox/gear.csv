@@ -44,3 +44,8 @@ Sonar,Kongsberg EM2040 shallow multibeam,Kongsberg,Coastal high-resolution mappi
 Sonar,Kongsberg EM712 mid-depth multibeam,Kongsberg,Slope mapping,2000,,70,1.5,0,0,0,Medium depth high resolution,power_kw,gear-12,Intermediate system.
 Sonar,Kongsberg EM304 MKII full-ocean multibeam,Kongsberg Discovery,Full-ocean multibeam,11000,,100,2,0,0,0,High-resolution seafloor mapping to full ocean depth,power_kw,gear-12,Frequency 20-32 kHz; modular; depth capability 11000 m.
 Sonar,Side-scan sonar for wrecks,Various commercial,Search and survey,1000,,30,0.5,0,0,0,Detailed imaging of seafloor objects,power_kw,gear-42,Useful for wreck and debris surveys.
+Drill or cutter,Small hydraulic shear cutter,Various commercial,ROV tool skid,2000,0.4,8,1.5,0,0,0,Light cutting and sampling,power_kw,gear-13,Common on inspection ROVs.
+Drill or cutter,ROV manipulator with cutter,Various,Jason-style tooling,6000,1.5,50,5,0,0,0,Sampling and cutting on work-class ROV,power_kw,gear-13,Standard science ROV tool.
+Drill or cutter,Seafloor boring machine system,JAMSTEC,BMS on Kaimei,3000,,500,10,0,0,0,Subseafloor sampling and drilling,power_kw,gear-02,Used on Kaimei for resource surveys.
+Drill or cutter,Heavy-duty seafloor drill,Various commercial,Resource exploration drill,4000,,1000,20,0,0,0,Deep core sampling,power_kw,gear-02,Similar to BMS systems.
+Drill or cutter,Diamond wire saw for wrecks,Various,Heavy intervention cutter,1000,2,100,10,0,0,0,Cutting large structures,power_kw,gear-13,Used for salvage and sampling.
