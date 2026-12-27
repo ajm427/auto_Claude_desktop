@@ -32,6 +32,13 @@ If you cannot write to GitHub, give each file as a download with the exact file 
 | 7 | Real shipwrecks in the area | `wrecks.csv`, `sources-wrecks.csv` |
 | 8 | How each animal behaves | `behaviour.csv`, `sources-behaviour.csv` |
 | 9 | Real boat, submarine and diving gear | `gear.csv`, `sources-gear.csv` |
+| 10 | Seabirds and other animals seen from a boat | the three wildlife files, ending `-ocean` |
+| 11 | Japan, with the Ryukyu and Ogasawara islands | the three wildlife files, ending `-japan` |
+| 12 | Guam and the Mariana Islands | the three wildlife files, ending `-marianas` |
+| 13 | Philippine Islands | the three wildlife files, ending `-philippines` |
+| 14 | Palau, Micronesia and the Marshall Islands | the three wildlife files, ending `-micronesia` |
+| 15 | Eastern Indonesia | the three wildlife files, ending `-indonesia` |
+| 16 | Papua New Guinea and New Britain | the three wildlife files, ending `-png` |
 
 Batches 1 to 5 are 10 to 20 species each. Accuracy matters more than count. List each species once, in the zone where it spends most of its time, even if its range crosses zones.
 
@@ -121,6 +128,53 @@ Two to five rows for each species from batches 1 to 5, using the same `name`. `t
 `category,name,maker,real_example,depth_rating_m,length_m,mass_kg,power_kw,speed_mps,endurance_h,crew,what_it_improves,guessed_fields,source_ids,notes`
 
 Real equipment that game upgrades can be based on, ordered weakest to strongest inside each category. Categories: Boat hull, Boat engine, Boat range, Submarine hull, Submarine thruster, Submarine battery, Life support, Lights, Sonar, Drill or cutter, Manipulator arm, Diving gear. Five to eight rows each. Do not set game prices.
+
+## Wildlife above water (batches 10 to 16)
+
+The player photographs birds and land and shore animals to add them to a wildlife log. The three files, using Japan as the example, are `wildlife-japan.csv`, `looks-wildlife-japan.md` and `sources-wildlife-japan.csv`. Source IDs look like `japan-01`. About 15 to 25 species a batch.
+
+### wildlife-PLACE.csv
+
+`name,scientific_name,category,group,regions,islands,habitats,native_status,active_time,season,rarity,size_typical_m,wingspan_m,move_style,speed_mps,group_min,group_max,approach_distance_m,reaction,call,fact,guessed_fields,source_ids,notes`
+
+| Column | What to put |
+|---|---|
+| category | Terrestrial, Avian (anything that flies, including bats and insects in flight) or Intertidal (beach, mangrove, tide pool) |
+| group | Bird, Mammal, Bat, Reptile, Snake, Amphibian, Crustacean, Insect, Spider, Other |
+| regions | Region names from the list above, separated by semicolons |
+| islands | The islands it lives on, when it is limited to some of them |
+| habitats | Any of: Open ocean, Coast, Beach, Rocky shore, Tide pool, Mangrove, River, Grassland, Forest floor, Forest canopy, Mountain, Settlement |
+| native_status | Endemic, Native, Introduced, Migrant or Reintroduced |
+| active_time | Day, Night, Dawn and dusk, or Any |
+| season | Months when it can be seen there, such as `Nov-Apr`, or All year |
+| rarity | Common, Uncommon, Rare, or Very rare |
+| size_typical_m, wingspan_m | Body length in metres. Wingspan only for animals that fly |
+| move_style | Walk, Climb, Hop, Slither, Crawl, Flap, Soar, Swim |
+| approach_distance_m | How close a person gets before it reacts |
+| reaction | Flees, Ignores, Hides, Approaches or Threatens |
+| call | The sound it makes, in words. Empty if silent |
+| fact, guessed_fields, source_ids | As in the species files |
+
+Columns not listed here (name, scientific_name, speed_mps, group_min, group_max) mean what they mean in the species files.
+
+`looks-wildlife-PLACE.md` follows the looks format above. Add the shape of the wings or legs and how it looks from far away, since birds are usually photographed at a distance.
+
+Rules for these batches:
+
+- List each animal once across all files, in the first batch where it occurs, with all its regions. Do not repeat animals from batches 1 to 5.
+- Only put an animal where it really lives today. Guam lost most of its native forest birds to the brown tree snake, so list those only where they survive.
+- A group such as "geckos" or "cicadas" is not a species. Pick a real species that lives there.
+- Small remote islands have few native land mammals apart from bats. Do not add large animals to them.
+
+### Starting lists (unchecked)
+
+- **Ocean:** great and lesser frigatebird; red-footed, brown and masked booby; white-tailed and red-tailed tropicbird; white, sooty and black-naped tern; brown and black noddy; wedge-tailed and streaked shearwater; short-tailed albatross.
+- **Japan:** Japanese macaque, sika deer, wild boar, raccoon dog, serow, giant salamander, Iriomote cat, Okinawa rail, habu, Bonin flying fox, Japanese wood pigeon, black-tailed gull, Japanese cormorant, rhinoceros beetle, stag beetle, a firefly.
+- **Marianas:** coconut crab, Mariana fruit bat, brown tree snake, a monitor lizard, Mariana fruit dove, Micronesian megapode, Guam rail, Mariana crow, mourning gecko, blue-tailed skink, feral chicken, giant African land snail.
+- **Philippines:** tarsier, long-tailed macaque, brown deer, tamaraw, warty pig, Palawan bearcat, pangolin, water monitor, golden-crowned flying fox, Philippine cobra, Philippine eagle, a hornbill, a forest turtle, Eurasian tree sparrow.
+- **Micronesia:** Palau flying fox, Palau megapode, Palau fruit dove, Palau ground dove, saltwater crocodile, land hermit crab, horned ghost crab, Pacific reef heron, banded sea krait.
+- **Indonesia:** crested black macaque, babirusa, anoa, spectral tarsier, maleo, reticulated python, bear cuscus, flying lizard, Moluccan cockatoo, barred mudskipper, a fiddler crab, mud lobster, collared kingfisher.
+- **Papua New Guinea:** southern and northern cassowary, tree kangaroos, spotted cuscus, long-beaked echidna, singing dog, New Guinea crocodile, green tree python, New Britain kingfisher, crowned pigeons, Raggiana bird-of-paradise, Papuan hornbill, sulphur-crested cockatoo, Queen Alexandra's birdwing, atlas moth.
 
 ## Starting roster
 
