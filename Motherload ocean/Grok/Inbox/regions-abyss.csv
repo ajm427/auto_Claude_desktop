@@ -1,0 +1,23 @@
+name,region,min_m,max_m,presence,source_ids
+Rough abyssal grenadier,Japan,3400,5800,Documented,abyss-01;abyss-02
+Rough abyssal grenadier,Izu-Ogasawara Trench,4000,5800,Likely,abyss-02
+Rough abyssal grenadier,Mariana Back-Arc,3400,5800,Likely,abyss-02
+Abyssal grenadier,Japan,3000,5000,Documented,abyss-03
+Abyssal grenadier,Philippine Sea,3000,5000,Likely,abyss-03
+Abyssal grenadier,Guam and Mariana Islands,3000,5000,Likely,abyss-03
+Bassozetus cusk eel,Philippine Islands,2000,4000,Likely,abyss-04
+Pricklefish,Japan,3000,5000,Likely,abyss-05
+Pricklefish,Philippine Sea,3000,5000,Likely,abyss-05
+Deep-sea prawn,Japan,5000,6500,Documented,abyss-06
+Deep-sea prawn,Izu-Ogasawara Trench,5000,6500,Likely,abyss-06
+Deep-sea prawn,Mariana Back-Arc,5000,6000,Documented,abyss-06
+Abyssal amphipod,Japan,4000,6000,Documented,abyss-07
+Abyssal amphipod,Philippine Trench,4000,6000,Likely,abyss-07
+Abyssal amphipod,Challenger Deep,4000,6000,Likely,abyss-07
+Sea pig,Japan,2000,5000,Likely,abyss-08
+Sea pig,Philippine Sea,2000,5000,Likely,abyss-08
+Sea pig,Mariana Back-Arc,2000,5000,Likely,abyss-08
+Squat lobster,Izu-Ogasawara Trench,4000,4800,Documented,abyss-09
+Squat lobster,Japan,4000,4800,Likely,abyss-09
+Vent shrimp,Philippine Sea,2500,3500,Likely,abyss-10
+Vent mussel,Philippine Islands,2600,2900,Likely,abyss-11
