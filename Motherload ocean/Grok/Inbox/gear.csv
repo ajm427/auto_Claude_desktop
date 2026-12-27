@@ -39,3 +39,8 @@ Lights,Alvin-style multi-channel LED,WHOI,Alvin lighting system,6500,0.3,10,2,0,
 Lights,High-output deep-rated LED array,Various,Work-class ROV lighting,6000,0.2,5,1,0,0,0,Bright illumination for deep intervention and science,power_kw,gear-11,Multiple channels common on work ROVs.
 Lights,Deep-sea HID or high-power LED,Various commercial,Heavy intervention lighting,6000,0.4,15,3,0,0,0,Maximum illumination for complex tasks,power_kw,gear-11,Higher power for dark deep environments.
 Lights,Limiting Factor viewport lighting,Triton Submarines,Full-ocean sub lights,11000,0.2,5,1,0,0,0,Illumination at hadal depths,power_kw,gear-06,Integrated lighting for full-ocean dives.
+Sonar,Basic single-beam echosounder,Various,Coastal survey sounder,200,,20,0.5,0,0,0,Simple depth measurement,power_kw,gear-41,Typical for small vessels.
+Sonar,Kongsberg EM2040 shallow multibeam,Kongsberg,Coastal high-resolution mapping,400,,50,1,0,0,0,High-resolution shallow water bathymetry,power_kw,gear-28,Frequency 200-400 kHz; max ~400 m.
+Sonar,Kongsberg EM712 mid-depth multibeam,Kongsberg,Slope mapping,2000,,70,1.5,0,0,0,Medium depth high resolution,power_kw,gear-12,Intermediate system.
+Sonar,Kongsberg EM304 MKII full-ocean multibeam,Kongsberg Discovery,Full-ocean multibeam,11000,,100,2,0,0,0,High-resolution seafloor mapping to full ocean depth,power_kw,gear-12,Frequency 20-32 kHz; modular; depth capability 11000 m.
+Sonar,Side-scan sonar for wrecks,Various commercial,Search and survey,1000,,30,0.5,0,0,0,Detailed imaging of seafloor objects,power_kw,gear-42,Useful for wreck and debris surveys.
