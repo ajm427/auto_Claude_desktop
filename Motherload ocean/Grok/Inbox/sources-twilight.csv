@@ -1,16 +1,16 @@
 source_id,title,publisher,year,url,used_for
-twilight-01,"FishBase summary for Nautilus pompilius",FishBase,2024,https://www.fishbase.se,depths sizes habitats for nautilus
-twilight-02,"NOAA status review for chambered nautilus",NOAA,2016,https://www.noaa.gov/media/file/id371-final-product-nautilus-status-review,depth temperature habitat distribution
-twilight-03,"FishBase and IUCN for Chlamydoselachus anguineus",FishBase/IUCN,2023,https://www.fishbase.se,depths size habitat for frilled shark
-twilight-04,"FishBase for Mitsukurina owstoni",FishBase,2024,https://www.fishbase.se,depths size for goblin shark
-twilight-05,"Yano et al. 2007 on goblin shark biology",Ichthyological Research,2007,https://link.springer.com/article/10.1007/s10228-007-0414-2,preferred depths in Japan
-twilight-06,"FishBase for Lophiodes endoi",FishBase/fishesofaustralia,2008,https://fishesofaustralia.net.au/home/species/2698,depths size for Endo's anglerfish
-twilight-07,"FishBase for Argyropelecus affinis",FishBase,2024,https://www.fishbase.se,depths preferred for Pacific hatchetfish
-twilight-08,"FishBase for Diaphus parri",FishBase,2024,https://www.fishbase.se,depths for Parr's lanternfish
-twilight-09,"FishBase and IUCN for Diaphus watasei",FishBase/IUCN,2018,https://www.fishbase.se,depths size for Japanese lanternfish
-twilight-10,"FishBase for Chauliodus sloani",FishBase,2024,https://www.fishbase.se,depths preferred for Sloane's viperfish
-twilight-11,"FishBase for Melanocetus johnsonii",FishBase,2024,https://www.fishbase.se,depths size for black seadevil
-twilight-12,"SeaLifeBase and papers for Vampyroteuthis infernalis",SeaLifeBase,2024,https://www.sealifebase.ca,depths habitat for vampire squid
-twilight-13,"NOAA and tag studies for Physeter macrocephalus",NOAA,various,https://www.fisheries.noaa.gov,dive depths for sperm whale
-twilight-14,"Aquarium of the Pacific species pages",Aquarium of the Pacific,various,https://www.aquariumofpacific.org,general ecology sizes
-twilight-15,"IUCN Red List assessments",IUCN,various,https://www.iucnredlist.org,status depths for several species
+twilight-01,NOAA status review for chambered nautilus,NOAA,2016,https://www.noaa.gov/media/file/id371-final-product-nautilus-status-review,depth temperature habitat distribution for nautilus
+twilight-02,Aquarium of the Pacific: Chambered Nautilus,Aquarium of the Pacific,2007,https://www.aquariumofpacific.org/onlinelearningcenter/species/chambered_nautilus,habitat depth size migration
+twilight-03,FishBase FieldGuide for Chlamydoselachus anguineus,FishBase,2024,https://www.fishbase.se/Fieldguide/FieldGuideSummary.php?genusname=Chlamydoselachus&speciesname=anguineus,depths size habitat for frilled shark
+twilight-04,FishBase for Mitsukurina owstoni,FishBase,2024,https://www.fishbase.se/FieldGuide/FieldGuideSummary.php?GenusName=Mitsukurina&SpeciesName=owstoni,depths size for goblin shark
+twilight-05,Yano et al. 2007 on goblin shark biology,Ichthyological Research,2007,https://link.springer.com/article/10.1007/s10228-007-0414-2,preferred depths in Japan
+twilight-06,Fishes of Australia: Lophiodes endoi,Fishes of Australia,2025,https://fishesofaustralia.net.au/home/species/2698,depths size for Endo's anglerfish
+twilight-07,FishBase FieldGuide for Argyropelecus affinis,FishBase,2024,https://www.fishbase.se/FieldGuide/FieldGuideSummary.php?GenusName=Argyropelecus&SpeciesName=affinis,depths preferred for Pacific hatchetfish
+twilight-08,FishBase for Diaphus parri,FishBase,2024,https://www.fishbase.se/FieldGuide/FieldGuideSummary.php?GenusName=Diaphus&SpeciesName=parri,depths for Parr's lanternfish
+twilight-09,FishBase for Diaphus watasei,FishBase,2024,https://www.fishbase.se/FieldGuide/FieldGuideSummary.php?GenusName=Diaphus&SpeciesName=watasei,depths size for Japanese lanternfish
+twilight-10,FishBase for Chauliodus sloani,FishBase,2024,https://www.fishbase.se/FieldGuide/FieldGuideSummary.php?GenusName=Chauliodus&SpeciesName=sloani,depths preferred for Sloane's viperfish
+twilight-11,FishBase for Melanocetus johnsonii,FishBase,2024,https://www.fishbase.se/Fieldguide/FieldGuideSummary.php?c_code=516&genusname=Melanocetus&speciesname=johnsonii,depths size for black seadevil
+twilight-12,SeaLifeBase for Vampyroteuthis infernalis,SeaLifeBase,2024,https://www.sealifebase.ca/FieldGuide/FieldGuideSummary.php?GenusName=Vampyroteuthis&SpeciesName=infernalis,depths habitat for vampire squid
+twilight-13,Sperm whale dive studies summary,various tag papers,2026,https://biologyinsights.com/how-deep-can-a-sperm-whale-dive-and-how-do-they-survive/,dive depths for sperm whale
+twilight-14,Aquarium of the Pacific species pages for cephalopods,Aquarium of the Pacific,various,https://www.aquariumofpacific.org/onlinelearningcenter/species/chambered_nautilus,general ecology sizes
+twilight-15,IUCN Red List for several twilight species,IUCN,various,https://www.iucnredlist.org/species/41794/124416882,status depths for frilled shark and others
