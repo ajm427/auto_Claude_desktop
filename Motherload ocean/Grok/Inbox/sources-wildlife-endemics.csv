@@ -1,0 +1,11 @@
+source_id,title,publisher,year,url,used_for
+endemics-01,Dodo,IUCN / BirdLife,2024,https://www.iucnredlist.org/species/22690059/261916273,Extinct status
+endemics-02,Moa,Standard paleontology literature,,,Extinct New Zealand birds
+endemics-03,Aldabra giant tortoise,IUCN literature,,,Vulnerable tortoise
+endemics-04,Komodo dragon,IUCN,2019,https://www.iucnredlist.org/species/22884/123633058,Endangered status
+endemics-05,Galápagos penguin,IUCN / standard penguin literature,,,Endangered
+endemics-06,Marine iguana,IUCN literature,,,Only marine lizard
+endemics-07,Flightless cormorant,IUCN literature,,,Vulnerable
+endemics-08,Tuatara,IUCN literature,,,Vulnerable
+endemics-09,Kakapo,Department of Conservation NZ / IUCN,2026,https://www.iflscience.com/2026-has-been-an-awesome-year-for-kakapo-the-worlds-weirdest-parrot-with-90-new-chicks-85521,Population ~325
+endemics-10,Kiwi,Department of Conservation NZ literature,,,Multiple threatened species
