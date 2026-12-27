@@ -54,3 +54,9 @@ Manipulator arm,Schilling RigMaster 5-function,Schilling / TechnipFMC,Light work
 Manipulator arm,Schilling Orion 7P,Schilling,Compact 7-function,3000,1.5,70,,0,0,0,Balanced dexterity and reach for mid-size ROVs,power_kw,gear-15,Common on Seaeye and other ROVs.
 Manipulator arm,Schilling Titan 4 7-function,Schilling / TechnipFMC,Heavy work ROV arm,4000,1.9,100,,0,0,0,High-precision heavy lift sampling,power_kw,gear-15,Reach 1922 mm; max lift 454 kg; mass 100 kg air; standard depth 4000 m.
 Manipulator arm,ISE 6-function manipulator,ISE,Alvin-style arm,6500,1.6,80,,0,0,0,Reliable science sampling on manned subs,power_kw,gear-05,Used on Alvin; 6 degrees of freedom.
+Diving gear,Luxfer AL40 aluminum tank,Luxfer,AL40 scuba cylinder,40,0.625,6.9,0,0,0,1,Basic gas supply for shallow recreational dives,mass_kg,gear-16,Empty mass 6.9 kg; length 625 mm; 3000 psi; capacity ~40 cu ft.
+Diving gear,Luxfer AL63 aluminum tank,Luxfer,AL63 scuba cylinder,40,0.555,12.2,0,0,0,1,Increased gas volume for longer shallow dives,mass_kg,gear-16,Empty 12.2 kg; length 555 mm.
+Diving gear,Luxfer AL80 aluminum tank,Luxfer,AL80 scuba cylinder,40,0.662,14.3,0,0,0,1,Standard recreational tank capacity,mass_kg,gear-16,Empty mass 14.3 kg; length 662 mm; rated 77.4 cu ft at 3000 psi.
+Diving gear,Luxfer AL100 aluminum tank,Luxfer,AL100 cylinder,40,0.665,18.6,0,0,0,1,Maximum aluminum capacity for long recreational dives,mass_kg,gear-16,Empty ~18.6 kg; length ~665 mm.
+Diving gear,Faber steel HP100 tank,Faber,HP100 steel cylinder,40,0.66,15.6,0,0,0,1,Higher capacity with better buoyancy characteristics,mass_kg,gear-17,Approx empty mass 15.6 kg; higher pressure rating for more gas.
+Diving gear,OMS LP85 steel tank,OMS,LP85 low-pressure steel,40,0.66,14,0,0,0,1,Good buoyancy and capacity in steel,mass_kg,gear-17,Popular for technical diving.
