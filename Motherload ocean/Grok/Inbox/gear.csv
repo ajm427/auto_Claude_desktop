@@ -1,15 +1,1 @@
-category,name,maker,real_example,depth_rating_m,length_m,mass_kg,power_kw,speed_mps,endurance_h,crew,what_it_improves,guessed_fields,source_ids,notes
-Boat hull,Small research boat,Various,Local research vessels,0,12,5000,100,5,24,4,Surface access and launch platform,speed_mps;endurance_h,gear-01,Typical nearshore vessel.
-Boat hull,Oceanographic research vessel,Various,R/V Sonne or similar,0,80,3000000,2000,6,720,30,Long-range support for deep dives,speed_mps;endurance_h,gear-01,Can deploy ROVs and submersibles.
-Submarine hull,Shallow manned submersible,Various,C-Explorer or similar,300,6,5000,20,1,8,2,Manned observation to 300 m,speed_mps;endurance_h,gear-02,Tourist and research class.
-Submarine hull,Deep manned submersible,Various,Alvin,4500,7,17000,50,1.5,10,3,Manned dives to mid-abyss,speed_mps;endurance_h,gear-03,WHOI Alvin class.
-Submarine hull,Full-ocean-depth submersible,Various,Limiting Factor,11000,5,12000,30,1,12,2,Manned access to Challenger Deep,speed_mps;endurance_h,gear-04,Victor Vescovo's vehicle.
-Submarine thruster,Electric thruster,Various,ROV thrusters,6000,0.3,20,5,1,,0,Maneuvering power,power_kw;speed_mps,gear-05,Standard for ROVs.
-Submarine battery,Pressure-tolerant lithium,Various,AUV batteries,6000,1,200,0,0,48,0,Long endurance power,endurance_h,gear-06,Used in modern AUVs.
-Life support,Rebreather system,Various,Deep diving rebreathers,300,0.5,15,0,0,6,1,Extended dive time,endurance_h,gear-07,Closed-circuit for technical diving.
-Lights,LED array,Various,ROV lighting,6000,0.2,5,1,0,0,0,Illumination for observation,power_kw,gear-08,Deep-rated LEDs.
-Sonar,Multibeam echosounder,Various,Kongsberg EM series,6000,1,100,2,0,0,0,Seafloor mapping,power_kw,gear-09,High-resolution bathymetry.
-Drill or cutter,ROV manipulator with cutter,Various,Jason manipulator,6000,1.5,50,5,0,0,0,Sampling and cutting,power_kw,gear-10,Work-class ROV tool.
-Manipulator arm,7-function arm,Various,WHOI Jason arm,6000,2,80,3,0,0,0,Precise sampling,power_kw,gear-11,Standard science ROV.
-Diving gear,Atmospheric diving suit,OceanWorks,HARDSUIT Quantum,600,2.2,500,0,0.5,8,1,Manned intervention to 600 m,speed_mps;endurance_h,gear-12,One-atmosphere suit.
-Diving gear,Full-ocean AUV,WHOI,Deep Venture,11000,8,250,5,1,24,0,Autonomous mapping to hadal depths,speed_mps;endurance_h,gear-13,WHOI/JPL design.
+PLACEHOLDER
