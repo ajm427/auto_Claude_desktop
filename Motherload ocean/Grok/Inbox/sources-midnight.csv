@@ -1,0 +1,10 @@
+source_id,title,publisher,year,url,used_for
+midnight-01,Gulper eel,FishBase / WHOI,2022,https://www.whoi.edu/ocean-learning-hub/ocean-topics/how-the-ocean-works/ocean-zones/midnight-zone/,Depth and habitat
+midnight-02,Fangtooth,Standard deep-sea fish literature,2020,,Typical midnight zone fish
+midnight-03,Black seadevil,FishBase / deep-sea literature,2015,,Anglerfish depth
+midnight-04,Viperfish,FishBase,2018,,Vertical migrator
+midnight-05,Anglerfish,Deep-sea literature,2010,,Bathypelagic
+midnight-06,Dragonfish,Deep-sea literature,2012,,Bioluminescent fish
+midnight-07,Sperm whale,NOAA,2020,https://www.fisheries.noaa.gov/species/sperm-whale,Diving depth
+midnight-08,Giant isopod,Deep-sea crustacean literature,2015,,Scavenger
+midnight-r01,Midnight zone,WHOI,2022,https://www.whoi.edu/ocean-learning-hub/ocean-topics/how-the-ocean-works/ocean-zones/midnight-zone/,Zone definition
