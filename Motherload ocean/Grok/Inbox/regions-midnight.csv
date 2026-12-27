@@ -1,0 +1,3 @@
+region_id,name,min_m,max_m,temp_min_c,temp_max_c,floor_type,notes,source_ids
+midnight-wp,Western Pacific midnight zone,1000,4000,2,4,Open water;Slope,Bathypelagic zone with no sunlight; western Pacific focus.,midnight-r01
+midnight-mariana,Mariana region midnight,1000,4000,2,4,Open water;Slope,Includes waters above the Mariana Trench and seamounts.,midnight-r01
