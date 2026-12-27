@@ -1,0 +1,6 @@
+source_id,title,publisher,year,url,used_for
+conditions-01,Ocean temperature profiles,NOAA / standard oceanography,,https://www.noaa.gov/,General western Pacific temperature and depth profiles
+conditions-02,Izu-Ogasawara Trench hydrography,J-STAGE / Nozaki et al.,2018,https://www.jstage.jst.go.jp/article/pjab/94/1/94_PJA9401B-04/_article/-char/ja/,Hadal temperature in Izu-Ogasawara
+conditions-03,Philippine Sea conditions,Standard oceanographic data,,,Tropical surface and deep temperatures
+conditions-04,Mariana region conditions,NOAA Ocean Exploration,,,Regional temperature and seafloor
+conditions-05,Challenger Deep temperature,Multiple sources including Britannica / NOAA,2020s,https://www.britannica.com/place/Challenger-Deep,Bottom temperature 1-4 °C
