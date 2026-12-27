@@ -1,0 +1,45 @@
+region,depth_m,temp_c,visibility_m,current_mps,seafloor,seafloor_colour,guessed_fields,source_ids,notes
+Japan,0,20,15,0.3,Rocky coast, #8B7355,visibility_m;current_mps,conditions-01,Surface waters vary seasonally.
+Japan,100,18,20,0.2,Shelf, #A0A0A0,visibility_m;current_mps,conditions-01,
+Japan,200,12,15,0.15,Slope, #808080,visibility_m;current_mps,conditions-01,
+Japan,500,5,10,0.1,Slope, #606060,visibility_m;current_mps,conditions-01,
+Japan,1000,3,5,0.05,Slope, #404040,visibility_m;current_mps,conditions-01,
+Japan,2000,2,3,0.02,Mud plain, #3D3D3D,visibility_m;current_mps,conditions-01,
+Japan,4000,1.5,2,0.01,Mud plain, #2F2F2F,visibility_m;current_mps,conditions-01,
+Japan,6000,1.5,1,0.01,Trench wall, #2A2A2A,visibility_m;current_mps,conditions-01,Near trench edges.
+Izu-Ogasawara Trench,0,24,20,0.4,Open water, #4A90A4,visibility_m;current_mps,conditions-02,Tropical surface.
+Izu-Ogasawara Trench,100,20,25,0.2,Open water, #3A7A94,visibility_m;current_mps,conditions-02,
+Izu-Ogasawara Trench,200,15,20,0.15,Slope, #2A5A74,visibility_m;current_mps,conditions-02,
+Izu-Ogasawara Trench,500,6,10,0.1,Slope, #1A3A54,visibility_m;current_mps,conditions-02,
+Izu-Ogasawara Trench,1000,3.5,5,0.05,Slope, #0A2A44,visibility_m;current_mps,conditions-02,
+Izu-Ogasawara Trench,2000,2,3,0.02,Mud plain, #051A34,visibility_m;current_mps,conditions-02,
+Izu-Ogasawara Trench,4000,1.8,2,0.01,Mud plain, #051A34,visibility_m;current_mps,conditions-02,
+Izu-Ogasawara Trench,6000,1.7,1,0.01,Trench wall, #041424,visibility_m;current_mps,conditions-02,
+Izu-Ogasawara Trench,8000,1.6,1,0.005,Trench floor, #041424,visibility_m;current_mps,conditions-02,Deepest ~9826 m.
+Izu-Ogasawara Trench,10000,,1,0.005,Trench floor, #041424,visibility_m;current_mps,conditions-02,Beyond max depth for most of trench.
+Philippine Sea,0,28,25,0.3,Open water, #1E90FF,visibility_m;current_mps,conditions-03,Warm tropical.
+Philippine Sea,100,25,30,0.2,Open water, #1874CD,visibility_m;current_mps,conditions-03,
+Philippine Sea,200,18,25,0.15,Open water, #104E8B,visibility_m;current_mps,conditions-03,
+Philippine Sea,500,8,15,0.1,Open water, #0A3A6B,visibility_m;current_mps,conditions-03,
+Philippine Sea,1000,4,8,0.05,Open water, #052A4B,visibility_m;current_mps,conditions-03,
+Philippine Sea,2000,2.5,4,0.02,Mud plain, #041A3B,visibility_m;current_mps,conditions-03,
+Philippine Sea,4000,1.8,2,0.01,Mud plain, #041A3B,visibility_m;current_mps,conditions-03,
+Philippine Sea,6000,1.6,1,0.01,Mud plain, #03142B,visibility_m;current_mps,conditions-03,
+Guam and Mariana Islands,0,28,20,0.4,Reef, #20B2AA,visibility_m;current_mps,conditions-04,Clear tropical waters.
+Guam and Mariana Islands,100,25,25,0.2,Reef;Slope, #1A9A92,visibility_m;current_mps,conditions-04,
+Guam and Mariana Islands,200,18,20,0.15,Slope, #147A72,visibility_m;current_mps,conditions-04,
+Guam and Mariana Islands,500,7,10,0.1,Slope, #0E5A52,visibility_m;current_mps,conditions-04,
+Guam and Mariana Islands,1000,3.5,5,0.05,Slope, #083A32,visibility_m;current_mps,conditions-04,
+Guam and Mariana Islands,2000,2,3,0.02,Mud plain, #051A12,visibility_m;current_mps,conditions-04,
+Guam and Mariana Islands,4000,1.7,2,0.01,Mud plain, #051A12,visibility_m;current_mps,conditions-04,
+Guam and Mariana Islands,6000,1.5,1,0.01,Trench wall, #041412,visibility_m;current_mps,conditions-04,
+Challenger Deep,0,28,25,0.3,Open water, #1E90FF,visibility_m;current_mps,conditions-05,Surface over trench.
+Challenger Deep,100,25,30,0.2,Open water, #1874CD,visibility_m;current_mps,conditions-05,
+Challenger Deep,200,18,25,0.15,Open water, #104E8B,visibility_m;current_mps,conditions-05,
+Challenger Deep,500,8,15,0.1,Open water, #0A3A6B,visibility_m;current_mps,conditions-05,
+Challenger Deep,1000,4,8,0.05,Open water, #052A4B,visibility_m;current_mps,conditions-05,
+Challenger Deep,2000,2.5,4,0.02,Open water, #041A3B,visibility_m;current_mps,conditions-05,
+Challenger Deep,4000,1.8,2,0.01,Open water, #041A3B,visibility_m;current_mps,conditions-05,
+Challenger Deep,6000,1.6,1,0.01,Trench wall, #03142B,visibility_m;current_mps,conditions-05,
+Challenger Deep,8000,1.5,1,0.005,Trench wall, #03142B,visibility_m;current_mps,conditions-05,
+Challenger Deep,10000,1.4,0.5,0.005,Trench floor, #02101B,visibility_m;current_mps,conditions-05,Bottom ~10935 m; soft sediment.
