@@ -1,1 +1,43 @@
-PLACEHOLDER
+source_id,title,publisher,year,url,used_for
+gear-01,R/V Tioga Specifications,Woods Hole Oceanographic Institution,2026,https://www.whoi.edu/what-we-do/explore/ships/ships-tioga/tioga-specifications/,Length speed power endurance range for Tioga
+gear-02,R/V Kaimei specifications,JAMSTEC,2024,https://www.jamstec.go.jp/mare3/e/ships/research_vessel/kaimei.html,Length speed power range crew for Kaimei
+gear-03,RV Sonne (2014) specifications,GEOMAR / Wikipedia,2014,https://en.wikipedia.org/wiki/RV_Sonne_(2014),Length speed range endurance power for Sonne
+gear-04,R/V Falkor (too) Specifications,Schmidt Ocean Institute,2023,https://schmidtocean.org/falkortoo_specifications/,Length tonnage speed endurance for Falkor too
+gear-05,Alvin Specifications,WHOI NDSF,2024,https://www.whoi.edu/main/alvin/specifications,Depth length mass speed endurance crew for Alvin
+gear-06,Limiting Factor technical specification,Caladan Oceanic / Triton,2018,https://caladanoceanic.com/home/technology/sub/,Depth length mass speed endurance battery for Limiting Factor
+gear-07,Saab Seaeye thruster specifications,Saab Seaeye,2024,https://www.saabseaeye.com/components,Thrust voltage current mass depth ratings for thrusters
+gear-08,AUV battery systems,General deep-sea literature,2020,,Typical pressure-tolerant lithium packs
+gear-09,Poseidon Discovery MkVI brochure,Poseidon,2010,https://pdf.nauticexpo.com/pdf/poseidon/discovery-brochure/21454-6984.html,Mass dimensions depth for MkVI
+gear-10,Poseidon Se7en technical specifications,Poseidon,2024,https://www.poseidon.com/en-lt/rebreathers/tech-specs/,Mass depth scrubber for Se7en
+gear-11,ROV lighting systems,Commercial ROV makers,2020,,Typical LED arrays
+gear-12,EM 304 MKII multibeam,Kongsberg Discovery,2024,https://www.kongsberg.com/discovery/seafloor-mapping/em/em304-mkii/,Depth capability frequency modular design
+gear-13,ROV tooling and cutters,Commercial,2020,,Light work tools
+gear-14,Schilling RigMaster datasheet,Schilling Robotics,2015,https://www.dndkm.org/DOEKMDocuments/GetMedia/Technology/2205-RigMaster-Datasheet.pdf,Reach lift mass depth for RigMaster
+gear-15,Schilling Titan 4 datasheet,TechnipFMC / Schilling,2023,https://www.tmtrov.com/subsea-tooling/titan-t4-manipulator/,Reach lift mass depth for Titan 4
+gear-16,Luxfer aluminum cylinder specifications,Luxfer,2022,https://static1.squarespace.com/static/55031996e4b0562b390e52e4/t/5dd593f1f20d1d4b14f41999/1574278157284/Luxfer-Cylinder-Spec-Sheet.pdf,Mass length diameter for AL series
+gear-17,Scuba cylinder specifications,NJ Scuba / manufacturers,2020,https://njscuba.net/gear-training/dive-gear/tanks-hardware/scuba-cylinder-specifications/,Comparative tank masses and sizes
+gear-18,Scubapro MK25 EVO / S600,Scubapro,2023,https://scubapro.johnsonoutdoors.com/us/shop/regulators/systems/mk25-evo-s600-dive-regulator-system,Mass airflow features for MK25
+gear-19,Atomic Aquatics regulators,Atomic Aquatics,2020,,Titanium performance regulators
+gear-20,Wetsuit thickness examples,Fourth Element / Henderson,2020,,Typical thermal protection
+gear-21,Drysuit systems,DUI,2020,,Dry protection
+gear-22,Dive fins,Cressi / Mares / Force Fin,2020,,Propulsion efficiency
+gear-23,Basic dive computers,Cressi,2020,,Entry level computers
+gear-24,Shearwater Perdix,Shearwater,2024,,Technical computer features
+gear-25,Suex VR series scooters,Suex,2025,https://www.underwaterexplorers.co.uk/suex-new-vr-series-scooters-compared/,Mass speed runtime depth for VR Nemo
+gear-26,Suex XK1 specifications,Suex,2020,https://pdf.nauticexpo.com/pdf/suex-srl/model-xk1-silver/36873-95775.html,Mass speed depth battery for XK1
+gear-27,OceanWorks HARDSUIT Quantum,OceanWorks,2015,https://oceanworks.com/admin/sitefile/1/files/OceanWorks_ADS(1).pdf,Depth mass endurance for ADS
+gear-28,EM2040 multibeam,Kongsberg,2020,,Shallow water mapping
+gear-29,Apeks regulators,Apeks,2020,,Technical regulators
+gear-30,Garmin Descent computers,Garmin,2024,,Watch-style dive computers
+gear-31,Seabob scooters,Seabob,2020,,Recreational DPVs
+gear-32,rEvo rebreathers,rEvo,2020,,Technical CCR
+gear-33,JJ-CCR,JJ-CCR,2020,,Technical rebreather
+gear-34,R/V Yokosuka,JAMSTEC,1990,https://www.jamstec.go.jp/,Support vessel specs
+gear-35,Shallow tourist submersibles,Commercial makers,2020,,Typical C-Explorer class
+gear-36,Shinkai 6500,JAMSTEC,2020,https://www.jamstec.go.jp/,Manned submersible specs
+gear-37,Deepsea Challenger,DOER Marine,2012,,Solo full-ocean dive
+gear-38,VideoRay thrusters,VideoRay,2020,https://videoray.com/,Small ROV thrusters
+gear-39,Basic open-circuit scuba,Standard,2020,,Recreational gas systems
+gear-40,Saturation diving systems,Commercial,2020,,Multi-day bottom time
+gear-41,Single-beam echosounders,Various,2020,,Basic depth sounding
+gear-42,Side-scan sonar,Various commercial,2020,,Seafloor imaging
