@@ -34,3 +34,8 @@ Life support,Poseidon Discovery MkVI rebreather,Poseidon,MkVI Discovery CCR,40,,
 Life support,Poseidon Se7en technical rebreather,Poseidon,Se7en / Se7en+,100,,18,0,0,4,1,Multi-hour technical dives to 100 m,endurance_h,gear-10,Ready mass from 18 kg; scrubber ~3 h; Deep Smart Module to 100 m.
 Life support,Atmospheric diving suit life support,OceanWorks,HARDSUIT Quantum,600,,500,0,0.5,8,1,One-atmosphere manned intervention without decompression,speed_mps;endurance_h,gear-27,Depth 365-610 m; endurance 6-8 h normal; mass ~408-500 kg.
 Life support,Saturation diving system,Various commercial,Commercial sat systems,300,,2000,0,0,720,6,Extended multi-day bottom time at depth,endurance_h,gear-40,Typical commercial saturation support; large surface habitat.
+Lights,Basic ROV LED light,Various commercial,Standard observation lighting,3000,0.1,1,0.1,0,0,0,Illumination for shallow to mid-depth observation,power_kw,gear-11,Typical small LED arrays on observation ROVs.
+Lights,Alvin-style multi-channel LED,WHOI,Alvin lighting system,6500,0.3,10,2,0,0,0,Variable intensity science lighting for manned sub,power_kw,gear-05,Multiple positionable LEDs; 12 channels.
+Lights,High-output deep-rated LED array,Various,Work-class ROV lighting,6000,0.2,5,1,0,0,0,Bright illumination for deep intervention and science,power_kw,gear-11,Multiple channels common on work ROVs.
+Lights,Deep-sea HID or high-power LED,Various commercial,Heavy intervention lighting,6000,0.4,15,3,0,0,0,Maximum illumination for complex tasks,power_kw,gear-11,Higher power for dark deep environments.
+Lights,Limiting Factor viewport lighting,Triton Submarines,Full-ocean sub lights,11000,0.2,5,1,0,0,0,Illumination at hadal depths,power_kw,gear-06,Integrated lighting for full-ocean dives.
