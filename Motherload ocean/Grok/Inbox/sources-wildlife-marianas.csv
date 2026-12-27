@@ -1,0 +1,13 @@
+source_id,title,publisher,year,url,used_for
+marianas-01,Coconut crab,IUCN / MarineBio,,https://www.marinebio.org/species/coconut-crabs/birgus-latro/,Distribution and size
+marianas-02,Mariana fruit bat,IUCN / USFWS,2020,https://www.iucnredlist.org/species/188566753/22083400,Status and range
+marianas-03,Brown tree snake,Standard invasive species literature,,,Impact on Guam birds
+marianas-04,Guam rail,BirdLife / Wikipedia / USFWS,2020,https://www.birdlife.org/news/2020/01/20/how-did-the-guam-rail-come-back-from-extinction-in-the-wild/,Reintroduction success
+marianas-05,Mariana fruit dove,Standard Mariana bird literature,,,Native dove status
+marianas-06,Micronesian megapode,IUCN / bird literature,,,Mound-building bird
+marianas-07,Mariana crow,IUCN / conservation literature,,,Critically endangered status
+marianas-08,Mourning gecko,Herpetology literature,,,Parthenogenetic gecko
+marianas-09,Blue-tailed skink,Herpetology literature,,,Common skink
+marianas-10,Monitor lizard,Standard Mariana fauna literature,,,Mangrove monitor
+marianas-11,Feral chicken,Local observations,,,Introduced bird
+marianas-12,Giant African land snail,Invasive species literature,,,Pest status
