@@ -1,0 +1,13 @@
+source_id,title,publisher,year,url,used_for
+hawaii-01,Hawaiian monk seal,NOAA / IUCN,2024,https://www.fisheries.noaa.gov/species/hawaiian-monk-seal,Status and range
+hawaii-02,Hawaiian goose,American Bird Conservancy / Cornell,2020,https://abcbirds.org/bird/nene/,Status and recovery
+hawaii-03,Laysan albatross,IUCN / Birds of the World,2018,https://www.iucnredlist.org/species/22698365/132643073,Breeding status
+hawaii-04,Black-footed albatross,Standard albatross literature,,,Near Threatened
+hawaii-05,Red-footed booby,Standard seabird literature,,,Common nester
+hawaii-06,Great frigatebird,Standard seabird literature,,,Kleptoparasite
+hawaii-07,Hawaiian hoary bat,USFWS literature,,,Only native land mammal
+hawaii-08,Green turtle,NOAA / standard turtle literature,,,Nesting turtle
+hawaii-09,Spinner dolphin,NOAA / standard dolphin literature,,,Coastal dolphin
+hawaii-10,Humpback whale,NOAA literature,,,Winter visitor
+hawaii-11,Yellow crazy ant,Invasive species literature,,,Major invasive
+hawaii-12,Small Indian mongoose,Invasive species literature,,,Introduced predator
