@@ -1,0 +1,17 @@
+source_id,title,publisher,year,url,used_for
+sunlight-01,FishBase: Amphiprion ocellaris,FishBase,2023,https://www.fishbase.org/summary/Amphiprion-ocellaris,depth range size habitat distribution biology
+sunlight-02,IUCN Red List Amphiprion ocellaris,IUCN,2021,https://www.iucnredlist.org/species/188321/1857718,depth range distribution habitat
+sunlight-03,FishBase: Cheilinus undulatus,FishBase,2023,https://www.fishbase.org/summary/Cheilinus-undulatus,depth range size habitat biology
+sunlight-04,IUCN Red List Cheilinus undulatus,IUCN,2024,https://www.iucnredlist.org/species/4592/264488576,depth range habitat
+sunlight-05,FishBase: Rhincodon typus,FishBase,2023,https://www.fishbase.org/summary/Rhincodon-typus,depth range size habitat temperature distribution
+sunlight-06,IUCN Red List Rhincodon typus,IUCN,2016,https://www.iucnredlist.org/species/19488/8913502,depth range temperature habitat
+sunlight-07,FishBase: Mobula alfredi,FishBase,2023,https://www.fishbase.org/summary/Mobula-alfredi,depth range size habitat distribution
+sunlight-08,IUCN Red List Mobula alfredi,IUCN,2018,https://www.iucnredlist.org/species/195459/214395983,depth range size habitat
+sunlight-09,FishBase: Carcharhinus amblyrhynchos,FishBase,2023,https://www.fishbase.org/summary/Carcharhinus-amblyrhynchos,depth range size habitat biology
+sunlight-10,IUCN Red List Carcharhinus amblyrhynchos,IUCN,2020,https://www.iucnredlist.org/species/39365/173433550,depth range size habitat
+sunlight-11,FishBase: Thunnus obesus,FishBase,2023,https://www.fishbase.org/summary/Thunnus-obesus,depth range size temperature habitat biology
+sunlight-12,SeaLifeBase: Chelonia mydas,SeaLifeBase,2023,https://www.sealifebase.org/summary/Chelonia-mydas.html,depth range size habitat
+sunlight-13,SeaLifeBase: Macrocheira kaempferi,SeaLifeBase,2023,https://www.sealifebase.org/summary/Macrocheira-kaempferi.html,depth range size distribution
+sunlight-14,Field surveys on the Indonesian coelacanth Latimeria menadoensis,Kyushu Museum of Natural History and History,2019,https://www.jstage.jst.go.jp/article/kmnh/17/0/17_49/_article,depth range temperature observations
+sunlight-15,IUCN Red List Latimeria menadoensis,IUCN,2008,https://www.iucnredlist.org/species/135484/4129545,depth range habitat
+sunlight-16,Aquarium of the Pacific: Clown anemonefish,Aquarium of the Pacific,2008,https://www.aquariumofpacific.org/onlinelearningcenter/species/clown_anemonefish,habitat depth distribution
