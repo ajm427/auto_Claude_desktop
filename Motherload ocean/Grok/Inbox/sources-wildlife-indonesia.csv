@@ -1,0 +1,14 @@
+source_id,title,publisher,year,url,used_for
+indonesia-01,Macaca nigra IUCN Red List,IUCN,2024,https://www.iucnredlist.org/species/12556/17948754,status; distribution; threats
+indonesia-02,Babyrousa celebensis,IUCN and field guides,2023,https://www.iucnredlist.org/species/136472/44143129,biology; distribution
+indonesia-03,Anoa Bubalus depressicornis,IUCN,2023,https://www.iucnredlist.org/species/3126/22153130,status; habitat
+indonesia-04,Tarsius tarsier,Wikipedia and primate sources,2024,https://en.wikipedia.org/wiki/Spectral_tarsier,size; behaviour; distribution
+indonesia-05,Maleo Macrocephalon maleo,BirdLife and IUCN,2023,https://www.iucnredlist.org/species/22678576/152727561,nesting; status
+indonesia-06,Reticulated python,Herpetology sources and IUCN,2022,https://www.iucnredlist.org/species/192174/2052214,size; distribution
+indonesia-07,Bear cuscus Ailurops ursinus,IUCN,2023,https://www.iucnredlist.org/species/3923/22174821,biology; status
+indonesia-08,Draco flying lizards,Field guides,2020,https://www.reptilesofseasia.com,gliding; species
+indonesia-09,Moluccan cockatoo,BirdLife,2023,https://www.birdlife.org,status; distribution
+indonesia-10,Barred mudskipper,FishBase,2024,https://www.fishbase.se/summary/Periophthalmus-argentilineatus.html,habitat; behaviour
+indonesia-11,Fiddler crabs Uca,Mangrove ecology papers,2018,https://www.marinespecies.org,intertidal presence
+indonesia-12,Mud lobster Thalassina,Scientific papers on mangroves,2015,https://www.researchgate.net,burrowing; ecology
+indonesia-13,Collared kingfisher,BirdLife and eBird,2024,https://ebird.org/species/colkin1,distribution; calls
