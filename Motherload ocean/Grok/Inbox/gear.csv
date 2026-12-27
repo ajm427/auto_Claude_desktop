@@ -66,3 +66,23 @@ Diving gear,Scubapro MK17 EVO / G260,Scubapro,Cold-water balanced system,40,0.25
 Diving gear,Atomic Aquatics titanium regulator,Atomic Aquatics,T3 or B2 regulator,40,0.2,0.9,0,0,0,1,Premium breathing performance and corrosion resistance,mass_kg,gear-19,Lightweight titanium components; excellent cold water performance.
 Diving gear,Apeks XTX50 regulator,Apeks,High-performance technical,40,0.22,1.1,0,0,0,1,Robust technical diving regulator,mass_kg,gear-29,Widely used in technical diving.
 Diving gear,Poseidon Jetstream or Xstream,Poseidon,High-flow technical,40,0.2,1.0,0,0,0,1,Very high flow for deep technical use,mass_kg,gear-10,Used with rebreathers and open circuit.
+Diving gear,3 mm shorty wetsuit,Various (e.g. Fourth Element),Basic shorty,20,1.5,1.5,0,0,0,1,Minimal thermal protection for warm water,mass_kg,gear-20,Typical tropical shorty.
+Diving gear,5 mm full wetsuit,Various (e.g. Henderson),Standard 5 mm,30,1.8,2.5,0,0,0,1,Improved thermal protection for temperate water,mass_kg,gear-20,Common recreational thickness.
+Diving gear,7 mm full wetsuit,Various (e.g. Bare),Cold water 7 mm,40,1.8,3.5,0,0,0,1,Better insulation for colder water,mass_kg,gear-20,Increased thickness for colder conditions.
+Diving gear,Neoprene drysuit,Various (e.g. DUI),Standard neoprene dry,50,1.8,4,0,0,0,1,Dry protection and thermal insulation for cold water,mass_kg,gear-21,Allows undergarments; depth practical to recreational limits.
+Diving gear,DUI drysuit with undergarment,DUI,Technical dry suit,50,1.8,5,0,0,0,1,Custom fit dry protection for cold and technical,mass_kg,gear-21,Allows thermal undergarments.
+Diving gear,Basic split fins,Various (e.g. Cressi),Entry-level fins,40,0.6,1.2,0,0.8,0,1,Improved propulsion over bare feet,speed_mps,gear-22,Typical recreational fins.
+Diving gear,Mares Avanti Quattro fins,Mares,Channel power fins,40,0.7,1.5,0,1,0,1,Efficient open-heel power,speed_mps,gear-22,Popular recreational to technical.
+Diving gear,Force Fin Pro fins,Force Fin,High-efficiency short,40,0.5,1,0,1.1,0,1,Compact high thrust,speed_mps,gear-22,Unique design.
+Diving gear,Power fins long blade,Various (e.g. Force Fins or Mares),Technical power fins,40,0.8,1.8,0,1.2,0,1,Higher efficiency and speed for longer distances,speed_mps,gear-22,Longer blades for better thrust.
+Diving gear,Basic wrist dive computer,Various (e.g. Cressi Leonardo),Entry computer,40,0.05,0.15,0,0,0,1,Basic depth time and no-deco limits,mass_kg,gear-23,Simple air-integrated optional.
+Diving gear,Shearwater Perdix AI computer,Shearwater,Technical wrist computer,100,0.08,0.25,0,0,0,1,Air-integrated multi-gas technical computer,mass_kg,gear-24,Supports CCR and trimix.
+Diving gear,Garmin Descent Mk2 computer,Garmin,Watch-style advanced,100,0.05,0.08,0,0,0,1,Integrated watch and dive computer with GPS,mass_kg,gear-30,Surface and underwater features.
+Diving gear,Advanced air-integrated computer,Various (e.g. Shearwater Perdix),Technical computer,100,0.08,0.2,0,0,0,1,Precise gas management and multi-gas for technical dives,mass_kg,gear-24,Supports rebreathers and trimix.
+Diving gear,Suex VR Nemo underwater scooter,Suex,VR Nemo DPV,100,0.51,11.5,0.5,1.2,1.8,1,Assisted propulsion for recreational distances,speed_mps;endurance_h,gear-25,Mass 11.5 kg with battery; max speed ~70 m/min; depth 100 m; runtime ~50-110 min.
+Diving gear,Suex XK1 long-range scooter,Suex,XK1 technical DPV,200,0.975,25,1,1.67,2,1,High thrust long-range technical diving propulsion,speed_mps;endurance_h,gear-26,Mass 25 kg with battery; top speed 100 m/min; depth 200 m; battery 1340 Wh.
+Diving gear,Seabob F5 scooter,Seabob,Recreational DPV,40,1.3,35,1.5,1.5,1.5,1,High-speed recreational propulsion,speed_mps;endurance_h,gear-31,Surface and underwater; powerful for sport.
+Diving gear,Poseidon Discovery MkVI rebreather,Poseidon,MkVI Discovery CCR,40,,15,0,0,3,1,Closed-circuit extended time at recreational depths,endurance_h,gear-09,Mass ~15 kg; automatic; scrubber limited.
+Diving gear,Poseidon Se7en rebreather,Poseidon,Se7en technical CCR,100,,18,0,0,4,1,Technical closed-circuit for deeper multi-hour dives,endurance_h,gear-10,Deep module to 100 m; repackable scrubber ~3 h.
+Diving gear,rEvo rebreather,rEvo,Technical CCR,100,,20,0,0,5,1,High-capacity technical closed circuit,endurance_h,gear-32,Popular for deep technical; scrubber capacity higher.
+Diving gear,JJ-CCR rebreather,JJ-CCR,Technical CCR,100,,22,0,0,6,1,Robust European technical rebreather,endurance_h,gear-33,Widely used in tech diving community.
