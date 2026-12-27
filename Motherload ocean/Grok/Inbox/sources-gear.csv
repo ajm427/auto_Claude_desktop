@@ -1,0 +1,14 @@
+source_id,title,publisher,year,url,used_for
+gear-01,Research vessels,Standard oceanographic fleet,,,Surface platforms
+gear-02,Shallow submersibles,Commercial submersible makers,,,Tourist and research class
+gear-03,Alvin,WHOI,,https://www.whoi.edu/,Deep manned submersible
+gear-04,Limiting Factor,Caladan Oceanic / Vescovo,2020s,https://caladanoceanic.com/,Full ocean depth submersible
+gear-05,ROV thrusters,VideoRay / commercial ROV makers,,https://videoray.com/,Propulsion systems
+gear-06,AUV batteries,Modern AUV literature,,,Pressure-tolerant power
+gear-07,Rebreathers,Technical diving literature,,,Life support
+gear-08,Deep-sea lighting,ROV lighting systems,,,Illumination
+gear-09,Multibeam sonar,Kongsberg / NOAA,,https://www.kongsberg.com/,Mapping systems
+gear-10,ROV manipulators,WHOI Jason / commercial,,,Sampling tools
+gear-11,Science ROV arms,WHOI,,https://ndsf.whoi.edu/,Manipulator systems
+gear-12,Atmospheric diving suits,OceanWorks,,https://oceanworks.com/,ADS systems
+gear-13,Deep Venture AUV,WHOI,,https://www.whoi.edu/what-we-do/explore/underwater-vehicles/auvs/deep-venture/,Full-depth AUV
