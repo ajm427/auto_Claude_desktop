@@ -1,0 +1,32 @@
+name,region,min_m,max_m,presence,source_ids
+Clown anemonefish,Philippine Islands,, ,Documented,sunlight-01;sunlight-02
+Clown anemonefish,Eastern Indonesia,, ,Documented,sunlight-01
+Clown anemonefish,Japan,, ,Documented,sunlight-01
+Green sea turtle,Philippine Islands,, ,Documented,sunlight-12
+Green sea turtle,Guam and Mariana Islands,, ,Documented,sunlight-12
+Green sea turtle,Palau,, ,Documented,sunlight-12
+Green sea turtle,Papua New Guinea,, ,Documented,sunlight-12
+Humphead wrasse,Philippine Islands,, ,Documented,sunlight-03;sunlight-04
+Humphead wrasse,Eastern Indonesia,, ,Documented,sunlight-03
+Humphead wrasse,Guam and Mariana Islands,, ,Documented,sunlight-04
+Humphead wrasse,Palau,, ,Documented,sunlight-04
+Humphead wrasse,Papua New Guinea,, ,Documented,sunlight-04
+Whale shark,Philippine Islands,, ,Documented,sunlight-05;sunlight-06
+Whale shark,Eastern Indonesia,, ,Documented,sunlight-05
+Whale shark,Guam and Mariana Islands,, ,Documented,sunlight-06
+Whale shark,Palau,, ,Documented,sunlight-05
+Reef manta ray,Philippine Islands,, ,Documented,sunlight-07;sunlight-08
+Reef manta ray,Eastern Indonesia,, ,Documented,sunlight-07
+Reef manta ray,Guam and Mariana Islands,, ,Documented,sunlight-08
+Reef manta ray,Palau,, ,Documented,sunlight-07
+Reef manta ray,Marshall Islands,, ,Documented,sunlight-08
+Grey reef shark,Philippine Islands,, ,Documented,sunlight-09;sunlight-10
+Grey reef shark,Eastern Indonesia,, ,Documented,sunlight-09
+Grey reef shark,Guam and Mariana Islands,, ,Documented,sunlight-10
+Grey reef shark,Palau,, ,Documented,sunlight-09
+Grey reef shark,Marshall Islands,, ,Documented,sunlight-10
+Bigeye tuna,Philippine Sea,, ,Documented,sunlight-11
+Bigeye tuna,Guam and Mariana Islands,, ,Documented,sunlight-11
+Bigeye tuna,Eastern Indonesia,, ,Documented,sunlight-11
+Japanese spider crab,Japan,50,600,Documented,sunlight-13
+Indonesian coelacanth,Eastern Indonesia,116,219,Documented,sunlight-14;sunlight-15
