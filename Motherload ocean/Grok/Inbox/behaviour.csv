@@ -1,0 +1,14 @@
+name,trigger,response,trigger_distance_m,response_speed_mps,lasts_s,guessed_fields,source_ids,notes
+Reef manta ray,Undisturbed,Swims slowly in open water or at cleaning stations.,,,300,trigger_distance_m;response_speed_mps,behaviour-01,Curious and may approach calm divers.
+Reef manta ray,Diver near,May circle or approach if diver is passive; flees if approached aggressively.,5,1.5,30,trigger_distance_m;response_speed_mps,behaviour-01,Studies show avoidance increases with active divers.
+Reef manta ray,Lamp on it,Often ignores or continues swimming; may turn away from bright light.,10,1,20,trigger_distance_m;response_speed_mps,behaviour-01,Less reactive to light than many fish.
+Whale shark,Diver near,Usually ignores or slowly moves away; may dive if crowded.,10,1,60,trigger_distance_m;response_speed_mps,behaviour-02,Tolerant of snorkelers if not chased.
+Clown anemonefish,Diver near,Hides in anemone or darts out to defend territory.,1,0.5,10,trigger_distance_m;response_speed_mps,behaviour-03,Aggressive toward close approaches.
+Clown anemonefish,Predator near,Retreats into anemone tentacles.,2,0.8,5,trigger_distance_m;response_speed_mps,behaviour-03,
+Grey reef shark,Diver near,May approach or circle; flees if threatened.,15,2,20,trigger_distance_m;response_speed_mps,behaviour-04,Can display threat postures.
+Sperm whale,Submarine near,Usually ignores or slowly moves away; may approach out of curiosity.,50,1,120,trigger_distance_m;response_speed_mps,behaviour-05,Deep-diving mammals are often indifferent to vehicles.
+Fangtooth,Lamp on it,Often flees or freezes; many deep fish avoid white light.,5,0.5,15,trigger_distance_m;response_speed_mps,behaviour-06,Deep-sea fish generally avoid bright lights.
+Fangtooth,Undisturbed,Hovers or swims slowly in midwater.,,,600,trigger_distance_m;response_speed_mps,behaviour-06,
+Giant isopod,Lamp on it,May crawl away or hide under sediment.,2,0.1,30,trigger_distance_m;response_speed_mps,behaviour-07,Scavengers often less reactive.
+Mariana snailfish,Lamp on it,May freeze or slowly move away; deepest fish observed on film.,3,0.2,20,trigger_distance_m;response_speed_mps,behaviour-08,Observed at extreme depths.
+Green sea turtle,Diver near,Usually ignores or slowly swims away.,5,0.8,40,trigger_distance_m;response_speed_mps,behaviour-09,Generally tolerant.
