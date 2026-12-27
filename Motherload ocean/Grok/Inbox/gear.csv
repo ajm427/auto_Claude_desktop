@@ -24,3 +24,8 @@ Submarine thruster,Saab Seaeye SM5 thruster,Saab Seaeye,Mid-size ROV,1500,,8,1,0
 Submarine thruster,Saab Seaeye SM7 thruster,Saab Seaeye,Work class ROV,2500,,9,,1,,0,Increased thrust for light work ROVs,power_kw;speed_mps,gear-07,60 kgF; 500 VDC options; up to 2500-6000 m ratings.
 Submarine thruster,Saab Seaeye SM8 thruster,Saab Seaeye,Heavy work ROV,3000,,26,,1.5,,0,High thrust for heavy intervention,power_kw;speed_mps,gear-07,120 kgF; mass 26 kg; higher power.
 Submarine thruster,VideoRay thruster,VideoRay,Pro 4 / Defender ROV,300,0.15,2,0.2,0.6,,0,Compact thruster for small ROVs,power_kw;speed_mps,gear-38,Typical for observation-class systems.
+Submarine battery,Lead-acid bank for Alvin,WHOI,DSV Alvin batteries,6500,,400,0,0,8,0,Reliable power for manned mid-depth dives,endurance_h,gear-05,Two banks 120 V 140 AH each; typical dive endurance.
+Submarine battery,Pressure-tolerant lithium AUV pack,Bluefin Robotics / commercial,Standard deep AUV,6000,1,200,0,0,48,0,Extended endurance for autonomous surveys,endurance_h,gear-08,Typical for modern AUVs; exact model varies.
+Submarine battery,High-capacity Li-ion for long-range AUV,Various commercial,HUGIN or similar,6000,1.5,300,0,0,72,0,Multi-day autonomous missions,endurance_h,gear-08,Larger packs for extended range.
+Submarine battery,Limiting Factor main battery,Triton Submarines,DSV Limiting Factor battery,11000,,200,0,0,16,0,Full-ocean depth power storage,endurance_h,gear-06,65 kWh lithium-polymer.
+Submarine battery,Deep-sea pressure-compensated pack,Various,Work-class ROV battery,6000,,250,0,0,24,0,High-power intervention support,endurance_h,gear-08,Common on deep ROVs.
