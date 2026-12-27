@@ -1,0 +1,12 @@
+name,type,nation,year_built,year_lost,cause,longitude_e,latitude_n,depth_m,length_m,beam_m,position_on_bottom,cargo,protected,fact,guessed_fields,source_ids,notes
+SMS Cormoran,Raider,Germany,1909,1917,Scuttled,144.65,13.45,35,90,12,Upright,None,Yes,German raider scuttled in Apra Harbor on the day the US entered WWI.,depth_m;length_m,wrecks-01,Lies next to Tokai Maru.
+Tokai Maru,Cargo,Japan,1930,1943,Torpedo,144.65,13.45,36,134,18,List to port,Supplies,Yes,Sunk by USS Snapper in Apra Harbor; lies touching the Cormoran.,depth_m,wrecks-01;wrecks-02,Popular dive site.
+Kitsugawa Maru,Tanker,Japan,1941,1944,Torpedo and bombs,144.66,13.46,42,100,15,Upright,Fuel,Yes,Damaged by USS Seahorse then finished by aircraft in Apra Harbor.,depth_m,wrecks-01,Also known as Kizugawa Maru.
+Aratama Maru,Cargo,Japan,1940,1944,Torpedo,144.75,13.35,18,100,15,Grounded,Munitions,Yes,Damaged by USS Seahorse and drifted into Talofofo Bay.,depth_m,wrecks-01,Shallow wreck.
+Shoan Maru,Tanker,Japan,1940,1944,Air attack,145.75,15.2,30,100,15,Upright,Fuel,Yes,Sunk near Saipan by US aircraft.,depth_m,wrecks-03,Part of Saipan underwater battlefield.
+Nichiyu Maru,Cargo,Japan,1940,1944,Torpedo and shellfire,144.65,13.45,30,90,14,Upright,Supplies,Yes,Damaged by USS Permit then sunk by destroyer in Apra Harbor.,depth_m,wrecks-01,Near fuel pier.
+American Tanker,Tanker,USA,1940s,1945,Scuttled or sunk,144.65,13.45,25,80,12,Upright,Fuel,Unknown,Wreck in Apra Harbor used in breakwater construction.,depth_m,wrecks-04,Local dive site.
+PBY Coronado,Aircraft,USA,1940s,1944,Sunk,145.7,15.15,25,30,5,On bottom,None,Yes,US seaplane wreck near Saipan.,depth_m,wrecks-03,Part of Saipan survey.
+Japanese destroyer (Saipan),Destroyer,Japan,1940s,1944,Air and surface attack,145.7,15.2,40,100,10,Broken,Ammunition,Yes,One of several Japanese vessels sunk during the Battle of Saipan.,depth_m,wrecks-03,Underwater battlefield site.
+Truk Lagoon freighter,Cargo,Japan,1930s,1944,Air attack,151.8,7.4,40,100,15,Upright,Supplies,Yes,One of many Japanese ships sunk in Operation Hailstone at Truk.,depth_m,wrecks-05,Truk is in Micronesia.
+Palau Japanese transport,Cargo,Japan,1940s,1944,Air attack,134.5,7.3,30,90,14,Upright,Supplies,Yes,Wreck from Battle of Peleliu / Palau campaign.,depth_m,wrecks-06,Palau has multiple WWII wrecks.
