@@ -1,0 +1,28 @@
+name,region,min_m,max_m,presence,source_ids
+Chambered nautilus,Philippine Islands,100,500,Documented,twilight-01;twilight-02
+Chambered nautilus,Eastern Indonesia,100,500,Documented,twilight-02
+Chambered nautilus,Papua New Guinea,100,500,Documented,twilight-02
+Chambered nautilus,Palau,100,500,Likely,twilight-02
+Chambered nautilus,Micronesia,100,500,Likely,twilight-02
+Frilled shark,Japan,50,1000,Documented,twilight-03
+Frilled shark,Izu-Ogasawara Trench,,,Likely,twilight-03
+Goblin shark,Japan,100,960,Documented,twilight-04;twilight-05
+Goblin shark,Izu-Ogasawara Trench,,,Likely,twilight-04
+Endo's anglerfish,Japan,261,750,Documented,twilight-06
+Endo's anglerfish,Philippine Islands,261,750,Likely,twilight-06
+Pacific hatchetfish,Philippine Sea,300,650,Documented,twilight-07
+Pacific hatchetfish,Japan,300,650,Documented,twilight-07
+Parr's lanternfish,Japan,350,1071,Documented,twilight-08
+Parr's lanternfish,Philippine Sea,350,1071,Likely,twilight-08
+Japanese lanternfish,Japan,100,700,Documented,twilight-09
+Japanese lanternfish,Eastern Indonesia,100,700,Documented,twilight-09
+Sloane's viperfish,Philippine Sea,200,1000,Documented,twilight-10
+Sloane's viperfish,Japan,200,1000,Documented,twilight-10
+Black seadevil,Philippine Sea,200,1500,Documented,twilight-11
+Black seadevil,Japan,200,1500,Likely,twilight-11
+Vampire squid,Philippine Sea,600,1200,Documented,twilight-12
+Vampire squid,Japan,600,1200,Likely,twilight-12
+Sperm whale,Philippine Sea,300,800,Documented,twilight-13
+Sperm whale,Guam and Mariana Islands,300,800,Documented,twilight-13
+Sperm whale,Japan,300,800,Documented,twilight-13
+Sperm whale,Challenger Deep,300,800,Likely,twilight-13
