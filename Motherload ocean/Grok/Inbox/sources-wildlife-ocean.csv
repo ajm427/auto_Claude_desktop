@@ -1,0 +1,20 @@
+source_id,title,publisher,year,url,used_for
+ocean-01,Great Frigatebird distribution,Birds of the World / Cornell Lab,2020,https://birdsoftheworld.org/bow/species/grefri/cur/distribution,Range and breeding islands in western Pacific
+ocean-02,Great Frigatebird IUCN,IUCN Red List,2018,https://www.iucnredlist.org/species/22697733/163770613,Status and country occurrence
+ocean-03,Lesser Frigatebird,Birds of the World,2020,https://birdsoftheworld.org/bow/species/lefrbi,Size and range
+ocean-04,Red-footed Booby distribution,Birds of the World,2020,https://birdsoftheworld.org/bow/species/refboo/cur/distribution,Pantropical range including Marianas and Palau
+ocean-05,Red-footed Booby,Aquarium of the Pacific,2020,https://www.aquariumofpacific.org/onlinelearningcenter/species/red_footed_booby,Description and habits
+ocean-06,Brown Booby,All About Birds / Cornell Lab,,https://www.allaboutbirds.org/guide/Brown_Booby,Size and appearance
+ocean-07,Masked Booby,All About Birds / Cornell Lab,,https://www.allaboutbirds.org/guide/Masked_Booby,Size and identification
+ocean-08,White-tailed Tropicbird,All About Birds / Cornell Lab,,https://www.allaboutbirds.org/guide/White-tailed_Tropicbird,Size and range
+ocean-09,Red-tailed Tropicbird,All About Birds / Cornell Lab,,https://www.allaboutbirds.org/guide/Red-tailed_Tropicbird,Size and appearance
+ocean-10,White Tern,All About Birds / Cornell Lab,,https://www.allaboutbirds.org/guide/White_Tern,Nesting behaviour and appearance
+ocean-11,Sooty Tern,All About Birds / Cornell Lab,,https://www.allaboutbirds.org/guide/Sooty_Tern,Colony size and range
+ocean-12,Black-naped Tern,Birds of the World,,https://birdsoftheworld.org/bow/species/blnter1,Range in Indo-Pacific
+ocean-13,Brown Noddy,All About Birds / Cornell Lab,,https://www.allaboutbirds.org/guide/Brown_Noddy,Size and habits
+ocean-14,Black Noddy,All About Birds / Cornell Lab,,https://www.allaboutbirds.org/guide/Black_Noddy,Size and nesting
+ocean-15,Wedge-tailed Shearwater distribution,Birds of the World,2020,https://birdsoftheworld.org/bow/species/wetshe/cur/distribution,Breeding islands in Pacific
+ocean-16,Wedge-tailed Shearwater,New Zealand Birds Online,,https://www.nzbirdsonline.org.nz/species/wedge-tailed-shearwater,Morphs and range
+ocean-17,Streaked Shearwater,Birds of the World,,https://birdsoftheworld.org/bow/species/strshe,Japanese breeding range
+ocean-18,Short-tailed Albatross,Birds of the World,2020,https://birdsoftheworld.org/bow/species/shtalb/cur/introduction,Breeding islands and recovery
+ocean-19,Short-tailed Albatross COSEWIC,Government of Canada,,https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/cosewic-assessments-status-reports/short-tailed-albatross.html,Population and range
