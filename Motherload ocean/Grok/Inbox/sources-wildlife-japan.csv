@@ -1,0 +1,21 @@
+source_id,title,publisher,year,url,used_for
+japan-01,Japanese macaque range,IUCN Red List,2015,https://www.iucnredlist.org/species/12552/195347803,Distribution on Honshu Shikoku Kyushu
+japan-02,Japanese macaque,New England Primate Conservancy,2024,https://neprimateconservancy.org/japanese-macaque/,Habitat and northern limit
+japan-03,Sika deer,Standard mammal sources,,https://www.iucnredlist.org/,Native range in Japan
+japan-04,Wild boar Japan,Standard sources,,,Native population
+japan-05,Raccoon dog,Standard sources,,,Native Japanese population
+japan-06,Japanese serow,IUCN / standard sources,,,Endemic range
+japan-07,Japanese giant salamander,Standard amphibian sources,,,Size and habitat
+japan-08,Iriomote cat,Iriomote Wildlife Conservation Center,,https://iwcc.jp/english/iriomotecat/cat/,Population and endemic status
+japan-09,Iriomote cat IUCN,IUCN Red List,2015,https://www.iucnredlist.org/species/18151/97215980,Critically Endangered status
+japan-10,Okinawa rail,Birds of the World,2020,https://birdsoftheworld.org/bow/species/okirai1,Endemic range and flightless
+japan-11,Okinawa rail IUCN,IUCN Red List,2020,https://www.iucnredlist.org/species/22692412/181706825,Endangered status
+japan-12,Habu snake,Standard sources,,,Ryukyu endemic pit viper
+japan-13,Bonin flying fox,IUCN Red List,2017,https://www.iucnredlist.org/species/18752/22085351,Endemic to Ogasawara
+japan-14,Bonin flying fox,Wikipedia / MSW,,,Island distribution
+japan-15,Japanese wood pigeon,Bird sources,,,Island endemic
+japan-16,Black-tailed gull,Bird sources,,,Coastal Japan
+japan-17,Japanese cormorant,Bird sources,,,Coastal range
+japan-18,Japanese rhinoceros beetle,Insect sources,,,Common summer beetle
+japan-19,Japanese stag beetle,Insect sources,,,Forest beetle
+japan-20,Japanese firefly Luciola cruciata,Insect sources,,,Stream firefly
