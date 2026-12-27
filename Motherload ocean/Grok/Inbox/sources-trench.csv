@@ -1,0 +1,14 @@
+source_id,title,publisher,year,url,used_for
+trench-01,Pseudoliparis swirei sp. nov.: A newly-discovered hadal snailfish from the Mariana Trench,Zootaxa,2017,https://www.mapress.com/zt/article/view/zootaxa.4358.1.7,depths; description; biology
+trench-02,FishBase Pseudoliparis swirei,FishBase,2024,https://fishbase.se/summary/Pseudoliparis-swirei.html,depth range; size; distribution
+trench-03,New maximum depth record for bony fish: Pseudoliparis belyaevi,Deep-Sea Research Part I,2023,https://www.sciencedirect.com/science/article/pii/S0967063723001711,depths; captures; observations
+trench-04,FishBase Pseudoliparis belyaevi,FishBase,2024,https://www.fishbase.se/summary/Pseudoliparis-belyaevi.html,size; distribution
+trench-05,The hadal amphipod Hirondellea gigas possessing a unique cellulase,PLOS One,2012,https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0042727,collection at Challenger Deep; biology
+trench-06,Biogeography and phylogeny of Hirondellea gigas,Marine Biology,2026,https://link.springer.com/article/10.1007/s00227-026-04809-6,range; depths across trenches
+trench-07,Global distribution and depth of the Bigfin squid Magnapinna spp,Marine Biology,2026,https://link.springer.com/article/10.1007/s00227-026-04927-1,depth range; observations
+trench-08,Hadal fauna reviews and expedition reports,Various,2020,https://www.frontiersin.org/journals/marine-science,group presence in trenches
+trench-09,Xenophyophores in hadal zones,Various oceanographic papers,2015,https://www.marinespecies.org,single-celled presence
+trench-10,Alicella gigantea records,Journal of Crustacean Biology,2023,https://academic.oup.com/jcb/article/43/2/ruad020/7162648,size; hadal records
+trench-11,Deep-sea jellyfish observations,Expedition logs,2014,https://schmidtocean.org,group observations
+trench-12,Ophidiidae depth records,FishBase and papers,2020,https://fishbase.se,upper hadal approaches
+trench-13,Zoarcidae hadal records,FishBase,2020,https://fishbase.se,distribution
