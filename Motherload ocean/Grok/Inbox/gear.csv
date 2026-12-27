@@ -49,3 +49,8 @@ Drill or cutter,ROV manipulator with cutter,Various,Jason-style tooling,6000,1.5
 Drill or cutter,Seafloor boring machine system,JAMSTEC,BMS on Kaimei,3000,,500,10,0,0,0,Subseafloor sampling and drilling,power_kw,gear-02,Used on Kaimei for resource surveys.
 Drill or cutter,Heavy-duty seafloor drill,Various commercial,Resource exploration drill,4000,,1000,20,0,0,0,Deep core sampling,power_kw,gear-02,Similar to BMS systems.
 Drill or cutter,Diamond wire saw for wrecks,Various,Heavy intervention cutter,1000,2,100,10,0,0,0,Cutting large structures,power_kw,gear-13,Used for salvage and sampling.
+Manipulator arm,Basic 4-function arm,Various commercial,Light ROV arm,1000,1,30,,0,0,0,Simple grab and place,power_kw,gear-14,Entry-level ROV manipulator.
+Manipulator arm,Schilling RigMaster 5-function,Schilling / TechnipFMC,Light work ROV arm,6500,1.4,64,,0,0,0,Basic sampling and manipulation,power_kw,gear-14,Reach 1372 mm; lift 181 kg full extension; mass 64 kg; depth 6500 m.
+Manipulator arm,Schilling Orion 7P,Schilling,Compact 7-function,3000,1.5,70,,0,0,0,Balanced dexterity and reach for mid-size ROVs,power_kw,gear-15,Common on Seaeye and other ROVs.
+Manipulator arm,Schilling Titan 4 7-function,Schilling / TechnipFMC,Heavy work ROV arm,4000,1.9,100,,0,0,0,High-precision heavy lift sampling,power_kw,gear-15,Reach 1922 mm; max lift 454 kg; mass 100 kg air; standard depth 4000 m.
+Manipulator arm,ISE 6-function manipulator,ISE,Alvin-style arm,6500,1.6,80,,0,0,0,Reliable science sampling on manned subs,power_kw,gear-05,Used on Alvin; 6 degrees of freedom.
