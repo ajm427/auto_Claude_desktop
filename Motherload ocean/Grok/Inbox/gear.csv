@@ -60,3 +60,9 @@ Diving gear,Luxfer AL80 aluminum tank,Luxfer,AL80 scuba cylinder,40,0.662,14.3,0
 Diving gear,Luxfer AL100 aluminum tank,Luxfer,AL100 cylinder,40,0.665,18.6,0,0,0,1,Maximum aluminum capacity for long recreational dives,mass_kg,gear-16,Empty ~18.6 kg; length ~665 mm.
 Diving gear,Faber steel HP100 tank,Faber,HP100 steel cylinder,40,0.66,15.6,0,0,0,1,Higher capacity with better buoyancy characteristics,mass_kg,gear-17,Approx empty mass 15.6 kg; higher pressure rating for more gas.
 Diving gear,OMS LP85 steel tank,OMS,LP85 low-pressure steel,40,0.66,14,0,0,0,1,Good buoyancy and capacity in steel,mass_kg,gear-17,Popular for technical diving.
+Diving gear,Basic piston regulator,Various,Entry-level first stage,40,0.2,1.0,0,0,0,1,Reliable breathing for recreational depths,mass_kg,gear-18,Typical basic balanced piston.
+Diving gear,Scubapro MK25 EVO / S600,Scubapro,MK25 EVO first stage system,40,0.23,1.2,0,0,0,1,Reliable high-flow breathing for recreational depths,mass_kg,gear-18,Mass ~1.2 kg system; high airflow >8500 l/min at 200 bar; cold-water XTIS.
+Diving gear,Scubapro MK17 EVO / G260,Scubapro,Cold-water balanced system,40,0.25,1.3,0,0,0,1,Superior cold-water performance with diaphragm first stage,mass_kg,gear-18,Excellent for temperate and cold.
+Diving gear,Atomic Aquatics titanium regulator,Atomic Aquatics,T3 or B2 regulator,40,0.2,0.9,0,0,0,1,Premium breathing performance and corrosion resistance,mass_kg,gear-19,Lightweight titanium components; excellent cold water performance.
+Diving gear,Apeks XTX50 regulator,Apeks,High-performance technical,40,0.22,1.1,0,0,0,1,Robust technical diving regulator,mass_kg,gear-29,Widely used in technical diving.
+Diving gear,Poseidon Jetstream or Xstream,Poseidon,High-flow technical,40,0.2,1.0,0,0,0,1,Very high flow for deep technical use,mass_kg,gear-10,Used with rebreathers and open circuit.
