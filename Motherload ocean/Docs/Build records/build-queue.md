@@ -1,26 +1,38 @@
 # Build queue: from here to a finished game
 
-Austin asked for this on 2026-12-27, Detroit time:
+> # ⚠ BIG TASK? BUILD THE TOOL FIRST
+> The owner, 2026-12-27: before a big task, write yourself a prompt to build something that makes it efficient (a Blender generator, a game system, a checking tool), build that, then do the task with it.
+> Big means three or more of the same kind of thing, or steps a later job will repeat. The prompt to fill in, and the tools that already exist: `Docs/BUILD-THE-TOOL-FIRST.md`.
 
-- 4:29 PM: "schedule building everything for a couple of islands of Indonesia including animals and shops and upgrades you can make a schedule to do these"
-- 4:35 PM: "Add the tasks to start building the deep ocean parts and add long term tasks for completing the game"
+The owner asked for this on 2026-12-27, Detroit time:
 
-One queue, worked from the top by one task, so nothing is built twice.
+- 4:29 PM: (message left out)
+- 4:35 PM: (message left out)
+
+One queue, worked from the top, so runs never fight over Unity or build the same thing twice.
 
 ## Who works on it
 
-"Ocean game nightly build", the scheduled task already on the PC, 2:00 AM Detroit every night. To Sat Jan 2, 2027 it does its own zone job first, then takes one job from this queue the same night if it is still before 5:00 AM. After Jan 2 the queue is its whole night. Austin chose this on Dec 27, 4:48 PM, instead of a second task: "The current task can work through it that's the easiest way right?"
+- **(message left out)**, 2:00 AM, the only task on this queue (the owner, 2026-12-27, 4:48 PM: (message left out)). It works from 2:00 to 9:00 AM (the owner, 4:49 PM: (message left out)): its own week plan job first, then jobs from this queue one at a time. No new job after 8:00 AM.
 
 ## Rules for every run
 
-1. Follow "Rules for every run" in `INDONESIA-PLAN.md`. They apply to every job here, inside the nightly task's own time window: one job at a time, wait or stop if Unity is in use, a restore copy, true scale, reuse, free local tools, nothing bought or published, leave the game playable.
-2. Take the first job that is not ticked, not marked "needs a look" and not marked "waits for Austin". Write "in progress, <date and time>" beside it before starting, and clear that mark at the end.
+1. Follow "Rules for every run" in `INDONESIA-PLAN.md`. They apply to every job here: one job at a time, wait or stop if Unity is in use, a restore copy, true scale, reuse, free local tools, nothing bought or published, leave the game playable.
+2. Take the first job that is not ticked, not marked "needs a look" and not marked "waits for the owner". Write (message left out) beside it before starting, and clear that mark at the end.
 3. **Look before building.** This list was written from the build checklist, which is behind the game in places. If a job is already done, prove it with a check, tick it and take the next one. If part is done, build only the rest.
 4. Tick a job only when its check passes and the game builds. If it is too big for one run, split it into "a" and "b" here, finish "a" and stop.
-5. After two failed tries, write "needs a look" with one line on why. If three runs in a row fail or can't start, stop taking queue jobs and say why in `BUILD-LOG.md`.
+5. After two failed tries, write "needs a look" with one line on why. If three runs in a row fail or can't start, turn this scheduled task off (never delete it) and say why in `BUILD-LOG.md`.
 6. If the usage limit is reached, stop cleanly. Never turn on paid extra usage.
-7. What Austin has said most recently wins over this file. Add his new asks to the right part rather than start another list.
+7. What the owner has said most recently wins over this file. Add his new asks to the right part rather than start another list.
 8. Real animals, depths, rocks and history only, except what the design doc already invented. Prices and existing numbers stay as they are unless a job says otherwise.
+
+## Corrected on the PC, 2026-12-27
+
+- Unity is shared through `Tools/unity-turn.ps1`. Read `Docs/Threads/README.md`.
+- The game already has 166 animals, gear with upgrades 1.0 to 3.0 and features, a Catalogue screen (K), and heat shield levels 1 to 6 in `upgrades.csv` with upgrades. Job 2.2 is therefore mostly a check plus the visible change on the submarine and the plume damage.
+- A fix that takes about 770 MB off the game file is staged in `Staged/size/animal-pictures` for the Unity hand-off chat. Job 3.21 starts from whatever that left.
+- Each market's favourite ore is already in `Data/markets.csv`; job 3.9 is showing them.
+- On screen, gear steps are "upgrades", never "versions".
 
 ## Part 1. Indonesia (8 jobs)
 
@@ -77,19 +89,19 @@ The 2 AM build does the first pass of each zone: light, drifting snow, animals a
 - [ ] **3.13 Cut scenes: the submersible's first launch, and crossing 1,000 m into the dark.**
 - [ ] **3.14 The company's trail:** abandoned machinery and recorded transmissions through the Twilight and Midnight zones.
 - [ ] **3.15 Passage home** as something to save for and buy.
-- [ ] **3.16 The later story.** The empty submersible, the landslide scar and the lost crew. **Waits for Austin:** the secret in the story doc.
-- [ ] **3.17 The ending and the choice.** **Waits for Austin:** the two endings, and whether the friends are found.
+- [ ] **3.16 The later story.** The empty submersible, the landslide scar and the lost crew. **Waits for the owner:** the secret in the story doc.
+- [ ] **3.17 The ending and the choice.** **Waits for the owner:** the two endings, and whether the friends are found.
 
 **Polish**
 
-- [ ] **3.18 Screens.** One look and one layout for every screen, checked at phone-stream, laptop and full monitor sizes. Austin has not said which screen bothers him most; start with the one a new player sees first.
+- [ ] **3.18 Screens.** One look and one layout for every screen, checked at phone-stream, laptop and full monitor sizes. The owner has not said which screen bothers him most; start with the one a new player sees first.
 - [ ] **3.19 Sound and music.** Fill the silent places: ports, animals, shops, deep water, and quiet original music made in code.
 - [ ] **3.20 Balance.** Play the money path from the first dive to the abyss suit using the test powers. Compare it with the target in the design doc, write the results in `Docs/Money report.md`, and propose changes there. Change numbers only where something is broken.
 - [ ] **3.21 Speed and size.** Steady frame rate in every place, shorter loading, smaller game file.
 - [ ] **3.22 Settings and saving.** Key changes, controller, volume, text size, several save slots, and old saves still opening.
 - [ ] **3.23 Two full playthroughs.** New game to the trench floor, once on foot and by rowboat as a new player would, once at speed. List every fault, fix the worst, add the rest here as new jobs.
-- [ ] **3.24 Finished build.** Credits and licences for everything free that was used, full `all.ps1`, a clean build, and a one-page note for Austin on what is in the game and what was left out. Putting it on a store or sharing it is his decision, not a job here.
+- [ ] **3.24 Finished build.** Credits and licences for everything free that was used, full `all.ps1`, a clean build, and a one-page note for the owner on what is in the game and what was left out. Putting it on a store or sharing it is his decision, not a job here.
 
 ## About how long
 
-At one job a night from Sun Jan 3: Part 1 ends about Sun Jan 10, Part 2 about Fri Jan 22, Part 3 about Mon Feb 15. Jobs done on nights with time left before Jan 3 bring these dates forward; jobs that need a second night push them back.
+At one queue job a night (a seven-hour night may fit two or three): Part 1 ends about Mon Jan 4, Part 2 about Sat Jan 16, Part 3 about Tue Feb 9. With both nightly tasks on the queue it could be sooner. Some jobs will need a second night, so treat these as estimates.

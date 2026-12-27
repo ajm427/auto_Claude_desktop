@@ -1,6 +1,6 @@
 # Motherload ocean: core features, upgrades and prices
 
-Dec 25, 2026 · Austin
+Dec 25, 2026
 
 ## Core loop
 

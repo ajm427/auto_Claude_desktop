@@ -1,7 +1,9 @@
 # Proposal: diver gear, the submarine's price, and real-scale numbers
 
-Status: PROPOSED, waiting for Austin. December 25, 2026.
+Status: numbers APPROVED by the owner on December 25, 2026 ((message left out)). The two better submarines in section 2 are new and still PROPOSED.
 The numbers are in `Data/Proposed`, separate from the design doc's data. Nothing in the design docs was changed.
+
+**This is not the whole design.** It covers only what the design doc left open or what changed after it. Islands, jobs, animals, wrecks, ores, prices, the abyss suit and the rest are in `Docs/Design doc.md`, and all of it still applies.
 
 ## 1. Diver gear
 
@@ -31,8 +33,37 @@ The "bends" are left out to keep it fun.
 
 ## 2. The submarine
 
-**$4,500 used, sold in Guam.** It comes with the design doc's starting parts, so it dives to 120 m.
+The owner wants new submarines to buy. Parts you own move over to the new one.
+
+| Submarine | Price | Sold in | Fits parts up to | Deepest it can go | Length x height |
+|---|---|---|---|---|---|
+| Used one-person submarine (approved) | $4,500 | Guam | Tier 3 (was 2) | 1,700 m (was 610) | 6 x 3 m |
+| Deep-diving submarine (proposed) | $25,000 | Guam | Tier 4 | 4,500 m | 7.5 x 3.4 m |
+| Full-depth submarine (proposed) | $150,000 | Japan | Tier 6 | 11,000 m | 9 x 3.8 m |
+
+This replaces the design doc's "You own one submarine and rebuild it part by part"; the 42 part upgrades and their prices stay the same.
+
+**Prices changed on December 25, 2026.** the owner found $8,000, $9,000, $150,000 a strange progression. Submarines now step up about six times each: $4,500, $25,000, $150,000. The first submarine now takes parts up to tier 3, so the second is bought once it pays for itself; at tier 2 the wait for $25,000 would be about 100 minutes.
+
+**The $4,500 one is very basic.** It comes with the design doc's starting parts, so it dives to 120 m.
 A real one-person submarine costs over $500,000, so this price is for play. The next hull ($750) reaches 300 m, about the same depth as the $600,000 hard suit, which makes the submarine the clear better buy.
+
+### Upgrades only the new submarines can take (proposed)
+
+These come on top of the seven parts, and stay with their submarine.
+
+| Submarine | Upgrade | Price | What it does |
+|---|---|---|---|
+| Deep-diving | Swivel lamps | $6,000 | Lights reach 25% farther |
+| Deep-diving | Side baskets | $8,000 | Carries 150 kg more |
+| Deep-diving | Second battery pack | $12,000 | 20 more in-game minutes of air |
+| Full-depth | Drop weights | $50,000 | Sinks 25% faster |
+| Full-depth | Rescue pod | $75,000 | Keeps half the cargo after an emergency float-up |
+| Full-depth | Twin wall cutters | $100,000 | Drills 25% faster |
+
+### One more boat: the dive catamaran (proposed)
+
+$10,000 in Guam, 14 m long and 6.5 m wide. It holds 1,500 kg and makes the home-to-reef trip in 11 seconds and home to Guam in 28. It sits between the speed boat (700 kg) and the salvage trawler (3,000 kg), and can push through storms that small boats must wait out. It opens no new islands. The size follows [a real 14 m work catamaran](https://www.nauticexpo.com/prod/alumarine-shipyard/product-20002-457197.html).
 
 ## 3. Real scale
 
@@ -65,18 +96,17 @@ A real one-person submarine costs over $500,000, so this price is for play. The 
 |---|---|---|
 | Submarine | Owned at the start | about 2 h 50 min |
 | Speed boat | 58 min | about 3 h 30 min |
-| Salvage trawler | 2 h 33 min | about 7 h 15 min |
-| Everything bought | 4.5 to 5.2 h | about 13 h |
+| Salvage trawler | 2 h 33 min | about 8 h 30 min |
+| Everything bought | 4.5 to 5.2 h | about 14 h 30 min, with both new submarines, their upgrades and the catamaran |
 
 This assumes 15 seconds to find each piece of ore, the best site and market every time, and no jobs, relics or accidents. It averages earnings instead of playing out every trip. Real play will differ, so check it in the first build.
 
-## 6. Questions for Austin
+## 6. Still open
 
-1. Is $4,500 right for the submarine, about 3 hours in? At $3,000 it comes at about 2 h 35 min, and at $6,000 at about 3 h 15 min.
-2. Is a main game of about 13 hours fine? Recommended: yes, because real depth is the point. The other way is to raise ore prices.
-3. Are the diver gear prices and depths fine?
+1. The two new submarines, their six upgrades and the catamaran: names, prices, sizes and effects.
+2. Rowing details the design doc leaves open: a well-timed stroke is 15% faster, the current pushes 0.15 m/s sideways, and one map degree is 250 m.
 
-Until he answers, the build uses these numbers.
+The build uses these numbers unless the owner changes them.
 
 ## Where the real numbers come from
 

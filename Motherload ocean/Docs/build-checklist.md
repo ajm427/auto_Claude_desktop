@@ -105,7 +105,7 @@ Last updated Dec 27, 2026
 
 ## Graphics stages
 
-Each stage waits for Austin’s OK on the one before it.
+Each stage waits for the owner’s OK on the one before it.
 
 - [ ] 1\. Look rules: colors, style and size chart
 - [ ] 2\. Moonlit surface

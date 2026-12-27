@@ -1,6 +1,6 @@
 # Ocean game graphics: scheduled work blueprint
 
-Dec 24, 2026 Â· Austin
+Dec 24, 2026
 
 Start with one hour a night at 2:00 AM Detroit time, five nights a week, on your PC. Opus creates each new look, Sonnet makes more of it, and Fable is saved for rare hard jobs. This is a guide only: nothing is scheduled.
 
@@ -62,7 +62,7 @@ These should be local tasks in the Claude desktop app, because cloud tasks canâ€
 ## Before anything is scheduled
 
 - [ ] **Camera:** the suggestion is the view in the mock pictures, behind the boat on the surface and side-on underwater. The camera decides how much detail everything needs.
-- [ ] **Mock pictures:** Austin likes the overall look. The person, submarine and drill are being redrawn, and stage 1 waits for his OK on those.
+- [ ] **Mock pictures:** the owner likes the overall look. The person, submarine and drill are being redrawn, and stage 1 waits for his OK on those.
 
 ## Sources
 

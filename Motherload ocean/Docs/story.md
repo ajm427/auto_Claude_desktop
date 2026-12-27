@@ -1,6 +1,6 @@
 # Castaway: Challenger Deep, story and cut scenes
 
-Dec 25, 2026 · Rewritten to Austin's second brief: an amateur trip, a small boat that capsizes, and an opening seen through your own eyes. Everything here is a proposal to change.
+Dec 25, 2026 · Rewritten to the owner's second brief: an amateur trip, a small boat that capsizes, and an opening seen through your own eyes. Everything here is a proposal to change.
 
 ## The story in one paragraph
 
@@ -71,7 +71,7 @@ So the secret is a fortune that cannot be mined without wrecking something irrep
 | 8 | Touching bottom at the Challenger Deep | To build |
 | 9 | The choice, and going home | To build |
 
-## Decisions for Austin
+## Decisions for the owner
 
 1. **Decided: the first submersible** sits broken in the atoll’s bay and the repair station fixes it for $4,500.
 2. **Decided: the trip is an amateur one** on a small boat, and the opening is seen through your own eyes.
