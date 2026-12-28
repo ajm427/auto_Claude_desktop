@@ -19,7 +19,7 @@ The player should be able to pursue the truth, a corporate settlement, or indepe
 
 Ines is an adult marine biology student and enthusiast, approximately 27 years old (proposed). Make her a visually striking, attractive, charismatic character with a memorable silhouette, expressive dark eyes, dark wavy shoulder-length hair tied loosely back, sun-kissed tan complexion, and a confident, slightly mischievous smile. Her appeal should feel cinematic and natural in this grounded survival game. Owner-approved family background: her father is Colombian and her mother is Argentine. Specific hometowns and her own citizenship remain open. The father is the proposed lost pilot in the story twist, pending approval of that plot detail.
 
-Owner-selected exploration outfit: high-waisted ruched-back (scrunch-seam) athletic biker shorts with functional side thigh pockets; fitted deep-V plunge athletic bra top with built-in support. Use opaque, durable technical fabric and preserve practical deck shoes, waterproof watch and camera/field gear. Suggested colors: deep teal top and dark charcoal shorts (subject to owner approval). Use appropriate protective clothing and diving gear for hazardous or underwater tasks. Preserve Ines's face and hair from the first mockup, with consistent silhouette and coloration at gameplay distance.
+Owner-selected exploration outfit: high-waisted ruched-back (scrunch-seam) athletic biker shorts with functional side thigh pockets; fitted deep-V plunge athletic bra top with built-in support. Use opaque, durable technical fabric and preserve practical deck shoes, waterproof watch and camera/field gear. Confirmed colors: deep teal top and dark charcoal shorts. Use appropriate protective clothing and diving gear for hazardous or underwater tasks. Preserve Inés's approved Face 4 identity and curly hairstyle, Torso 3 and Lower Body 6, with consistent silhouette and coloration at gameplay distance.
 
 Character arc: bright, adventurous and occasionally secretive on the boat; after reunion, emotionally guarded and determined; eventually reveals vulnerability and her motive for the expedition. Give her useful expertise, dialogue and meaningful agency in the wildlife and historical discovery systems.
 
@@ -27,7 +27,7 @@ Character arc: bright, adventurous and occasionally secretive on the boat; after
 
 - Use an original mesh and PBR materials in the existing game's visual style. Build a reusable humanoid rig and facial expressions; prioritize face, hair and silhouette for cutscenes and optimized LODs for gameplay.
 - Produce front, profile and rear references before making the rig. Validate animation, clothing deformation and materials in the project's existing render pipeline.
-- The owner has specified her ancestry and clothing. Revised concept art is being produced in chat; it is not a committed game asset. Other visual details and the plot remain subject to owner review.
+- The owner approved the final character concept (4/3/6). Use the [approved reference sheet](References/Ines-approved-4-3-6.png) and [modeling handoff](2026-12-27-ines-approved-design.md). The story proposal remains pending owner review; the concept image is reference art, not a 3D asset.
 
 ## Handoff status
 
