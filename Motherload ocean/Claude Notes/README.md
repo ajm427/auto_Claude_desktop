@@ -4,9 +4,10 @@ This is the permanent handoff folder between ChatGPT (research and development a
 
 ## Start here
 
+- [2026-12-28: A/B/C second draft](2026-12-28-story-abc-second-draft.md) — owner approved revised direction; open details noted
 - [Inés — owner-approved design (4/3/6)](2026-12-27-ines-approved-design.md) — ready for Blender reference modeling
 - [Hello Claude: story changes and Ines character direction](2026-12-27-hello-claude-and-ines.md) — proposed for owner review
-- [2026-12-27: A/B/C story proposal](2026-12-27-story-abc-proposal.md) — awaiting owner approval
+- [2026-12-27: A/B/C story proposal](2026-12-27-story-abc-proposal.md) — superseded where the revised draft differs
 - [2026-12-27: ChatGPT takeover](2026-12-27-chatgpt-takeover.md)
 - [Research brief and schemas](../Grok/BRIEF.md)
 - [Existing research inbox](../Grok/Inbox/)
@@ -31,4 +32,4 @@ This GitHub repository is public. Never include passwords, secrets, private path
 
 ## Status
 
-The initial takeover note and story proposal are available. No game source code is stored here as of the initial review; approved concept reference art is now available in Claude Notes/References. No existing research data has been modified or validated by ChatGPT yet.
+The initial takeover note and second story draft are available. No game source code is stored here as of the initial review; approved concept reference art is now available in Claude Notes/References. No existing research data has been modified or validated by ChatGPT yet.
