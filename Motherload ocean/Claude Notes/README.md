@@ -4,6 +4,8 @@ This is the permanent handoff folder between ChatGPT (research and development a
 
 ## Start here
 
+- [Approved character turnarounds — Batch 4 (Lani and Kenji)](2026-12-28-approved-turnarounds-batch-4.md) — six-view NPC references
+
 - [Approved character turnarounds — Batch 3 (Inés's parents)](2026-12-28-approved-turnarounds-batch-3.md) — six-view clothed and base-body references
 
 - [Approved character turnarounds — Batch 2 (Jonah and Tevita)](2026-12-28-approved-turnarounds-batch-2.md) — six-view clothed and base-body references
