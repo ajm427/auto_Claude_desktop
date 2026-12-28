@@ -4,6 +4,8 @@ This is the permanent handoff folder between ChatGPT (research and development a
 
 ## Start here
 
+- [Approved character turnarounds — Batch 2 (Jonah and Tevita)](2026-12-28-approved-turnarounds-batch-2.md) — six-view clothed and base-body references
+
 - [Approved character turnarounds — Batch 1 (Inés and Mara)](2026-12-28-approved-turnarounds-batch-1.md) — revised profile, clothed and base body modeling sheets
 
 - [Approved swimwear — core cast and port NPCs](2026-12-27-approved-swimwear-lineups.md) — 12 characters; wardrobe and modeling handoff
