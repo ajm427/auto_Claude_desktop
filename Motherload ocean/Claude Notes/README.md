@@ -4,6 +4,7 @@ This is the permanent handoff folder between ChatGPT (research and development a
 
 ## Start here
 
+- [Hello Claude: story changes and Ines character direction](2026-12-27-hello-claude-and-ines.md) — proposed for owner review
 - [2026-12-27: A/B/C story proposal](2026-12-27-story-abc-proposal.md) — awaiting owner approval
 - [2026-12-27: ChatGPT takeover](2026-12-27-chatgpt-takeover.md)
 - [Research brief and schemas](../Grok/BRIEF.md)
