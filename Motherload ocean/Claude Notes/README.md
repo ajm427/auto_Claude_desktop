@@ -4,6 +4,7 @@ This is the permanent handoff folder between ChatGPT (research and development a
 
 ## Start here
 
+- [Approved swimwear — core cast and port NPCs](2026-12-27-approved-swimwear-lineups.md) — 12 characters; wardrobe and modeling handoff
 - [2026-12-28: A/B/C second draft](2026-12-28-story-abc-second-draft.md) — owner approved revised direction; open details noted
 - [Inés — owner-approved design (4/3/6)](2026-12-27-ines-approved-design.md) — ready for Blender reference modeling
 - [Hello Claude: story changes and Ines character direction](2026-12-27-hello-claude-and-ines.md) — proposed for owner review
