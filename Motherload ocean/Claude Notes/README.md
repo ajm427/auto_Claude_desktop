@@ -4,6 +4,9 @@ This is the permanent handoff folder between ChatGPT (research and development a
 
 ## Start here
 
+- [Complete character modeling index](CHARACTER-MODELING-INDEX.md) — all 12 characters, 72 views, Blender/Unity workflow
+- [Character turnarounds — Batch 6 (Dewi and Elias)](2026-12-28-approved-turnarounds-batch-6.md) — final NPC references
+
 - [Character turnarounds — Batch 5 (Sofia and Ari)](2026-12-28-approved-turnarounds-batch-5.md) — six-view NPC references
 
 - [Approved character turnarounds — Batch 4 (Lani and Kenji)](2026-12-28-approved-turnarounds-batch-4.md) — six-view NPC references
