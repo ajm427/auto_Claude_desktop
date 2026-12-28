@@ -4,6 +4,7 @@ This is the permanent handoff folder between ChatGPT (research and development a
 
 ## Start here
 
+- [2026-12-27: A/B/C story proposal](2026-12-27-story-abc-proposal.md) — awaiting owner approval
 - [2026-12-27: ChatGPT takeover](2026-12-27-chatgpt-takeover.md)
 - [Research brief and schemas](../Grok/BRIEF.md)
 - [Existing research inbox](../Grok/Inbox/)
@@ -28,4 +29,4 @@ This GitHub repository is public. Never include passwords, secrets, private path
 
 ## Status
 
-The initial takeover note is available. No game source code or art is stored in this repository as of the initial review. No existing research data has been modified or validated by ChatGPT yet.
+The initial takeover note and story proposal are available. No game source code or art is stored in this repository as of the initial review. No existing research data has been modified or validated by ChatGPT yet.
