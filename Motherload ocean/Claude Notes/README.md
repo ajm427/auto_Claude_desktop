@@ -4,6 +4,8 @@ This is the permanent handoff folder between ChatGPT (research and development a
 
 ## Start here
 
+- [Approved character turnarounds — Batch 3 (Inés's parents)](2026-12-28-approved-turnarounds-batch-3.md) — six-view clothed and base-body references
+
 - [Approved character turnarounds — Batch 2 (Jonah and Tevita)](2026-12-28-approved-turnarounds-batch-2.md) — six-view clothed and base-body references
 
 - [Approved character turnarounds — Batch 1 (Inés and Mara)](2026-12-28-approved-turnarounds-batch-1.md) — revised profile, clothed and base body modeling sheets
