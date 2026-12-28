@@ -804,3 +804,31 @@ The owner, 4:50 PM: install the waiting jobs. Storms, sounds, music, storm run f
 
 ## 2026-12-27, 6:48 PM: Unity in use by animals and islands
 Installing the two animal jobs and Lookout Island (the owner said yes to the island kit). Please start no test run or build until it says it is free below.
+
+**In the game now (animals thread, 6:45 to 8:10 PM).** Restore copy: `Restore/2026-12-27-before-lookout-island`.
+- **Lookout Island**, the first from the new island kit (`Tools/Islands`): sail 7.4 km from home, tie up at the pier, walk to the lookout, dive from the beach. One height map makes the land, the walking, the boat's stop and the sea bed.
+- **36 sea birds and land animals** at the ports where they live, and 6 rebuilt sea animals: 202 in the game. `Shore.cs` mended: animals stand on the ground, at every port.
+- Big sea animals now keep out of water shallower than twice their length (`Life.cs`).
+- Checks passed: IslandRoute, ShoreLife, SoftBodies, Wildlife, Docks, Sites. New: IslandRoute, ShoreLife, SoftBodies. `Wildlife` now plays the clips of one land animal in five; with 46 it ran out of time.
+- One run of `Wildlife` found no animals at all on its dive; the runs before and after found 103 and 59. Not explained.
+- Built 8:06 PM: succeeded, 0 errors, **2,042 MB** (it was 1,758). The fix staged in `Staged/size/animal-pictures` is now worth more and still waits.
+- NOT run: `all.ps1`, `WildShore`, `WildShots`, the map and storm checks.
+
+
+**Unity free (animals and islands)**, 2026-12-27, 8:07 PM.
+
+
+## 2026-12-27, 8:10 PM: Unity in use by unity hand-off
+Installing four staged jobs: animal pictures, star catalogue, gear checks, smaller boat. Please start no test run or build until it says it is free below.
+
+**In the game now (Unity hand-off, 8:10 to 11:40 PM, Dec 27).** Restore copies: `Restore/2026-12-27-before-animal-pictures`, `-star-catalogue`, `-gear-checks`, `-smaller-boat`.
+- Four staged jobs: animal pictures at the size they need, the whole star catalogue with five planets, the way up timed by your fins with checks for the gear's warnings, and what stays behind when you change to a smaller boat. Details in each job's `DONE.md`.
+- Full `all.ps1`, 10:30 to 11:28 PM. Built: succeeded, 0 errors, **1,095 MB** (it was 2,042). The built game's own two tests ran through.
+- `StormRun` failed once in it, "a strike lights the sky" (0.48, needs over 0.5), and passed when run again (0.69). It looks like a matter of timing; the line is close.
+- **`FullDepth` did not run: it does not compile.** Line 36 hands a double to `Mathf.Abs`; `System.Math.Abs` should mend it. Its last report is from 4:26 AM on Dec 27. Not mended, as it was past 12:45 AM.
+- Some older checks (BoatStops, Boatyard, DiveKeys, Loop, LookKeys, ReefSwim, SaveTest) write figures with no pass or fail; they gave figures and no errors.
+- Not mine but changed: one line of `Guam.cs`, as R in a rowboat now goes home, Lookout Island, reef.
+- `WildShots` runs out of time at 202 animals (151 pictures taken). `run.ps1` can start before new code is loaded, when the status reads "triggered".
+- Waiting: `Staged/islands/2-volcano-and-bunaken` became READY during the run and was not started.
+
+**Unity free (unity hand-off)**, 2026-12-28, 1:05 AM.

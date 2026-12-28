@@ -267,7 +267,7 @@ Each stage waits for the owner's OK on the one before it.
 - [x] Wildlife log screen (his concept picture in `Reference/Wildlife`): zones with counts, All / Captured / Sighted / Undiscovered, cards, detail panel
 - [x] Cameras: Pocket camera ($120, home atoll), Dive camera ($450, Palau), Camera rig ($800, Palau, on the submarine); Q takes a picture, J opens the log; a first picture pays by rarity (prices and pay are proposals for the owner)
 - [x] Animals of the air and shore (`Shore.cs`): sea birds near and far at any place within 2.5 km; ground animals once ashore at a port
-- [ ] Wildlife, still to look at: a ground animal standing ashore (crab at night at the home atoll, deer and macaque in Japan) has not been seen in a picture yet; only two near birds appear in the first seconds
+- [x] (seen 2026-12-27, evening: `Screenshots/ashore-*.png`) Wildlife, still to look at: a ground animal standing ashore (crab at night at the home atoll, deer and macaque in Japan) has not been seen in a picture yet; only two near birds appear in the first seconds
 - [ ] Cameras to buy and a way to take a picture; a photo marks the animal Captured (prices proposed for the owner)
 - [ ] Bone rigs and animation clips in the generator (the owner asks for rigs for land animals and birds), exported in the FBX and played in Unity
 - [ ] Bird generator: brown booby, great frigatebird; flap, glide, soar, dive, land, take off, walk, perch, preen; three ranges with a flat picture far off; simple flocks
@@ -284,8 +284,9 @@ Each stage waits for the owner's OK on the one before it.
 - [x] Regional look of gear on the diver and on the gauges (tank colour, dial colour, bar readout for Japanese gear)
 - [ ] Regional looks could go further: wetsuit colours, a different dial face shape, fins other than carbon
 - [ ] Versions or features for gadgets and cameras, only where one makes sense
-- [ ] In-dive tests for Silent Dive, Turn-Back Marker and Depth Alarm; update AgentScripts/FastLimit.cs to read Data/gear.csv
-- [ ] Shrink the game file: 1,755 MB after 166 animals
+- [x] In-dive tests for Silent Dive, Turn-Back Marker and Depth Alarm; update AgentScripts/FastLimit.cs to read Data/gear.csv
+- [x] Changing to a smaller boat: stores cross as far as she has room, the rest waits on the boat you left
+- [x] Shrink the game file: 2,042 MB with 202 animals, now 1,095 MB
 
 ### Music by the music collaborator (the owner, 2026-12-27, about 4:10 PM, in the sound, weather and story thread)
 (message left out), music the player can turn off, different music in different areas chosen by the music collaborator, (message left out).
@@ -299,4 +300,14 @@ Each stage waits for the owner's OK on the one before it.
 - [x] Stars right for the date and place, and moon cycles (day 1 is 12 November 2038)
 - [x] Lights for ships at night
 - [x] Storm run job in the Marshall Islands, $9,000 (the owner: "That sounds right"); lightning in storms
-- [ ] A real star catalogue in place of the 224 written by hand, and the planets
+- [x] A real star catalogue in place of the 224 written by hand, and the planets
+
+### Islands and shore animals (the owner, 2026-12-27, evening: the island kit brief, then "Yes")
+- [x] The island kit: one entry makes an island's coast, hills, sea bed, path, plants, habitats and a dive from its beach (`Tools/Islands`)
+- [x] Lookout Island, 7.4 km from home: pier in a cove, dark headland, mangrove inlet, path to a lookout, dive from the beach
+- [ ] Toto Island, a steep volcano with a crater, and Bunaken with Manado Tua: made and staged, not in the game yet (`Staged/islands/2-volcano-and-bunaken`)
+- [ ] Credits: "© OpenStreetMap contributors", for Bunaken's coast
+- [ ] With the same kit: a low reef islet, a cluster like Palau's Rock Islands
+- [ ] From the brief, not built: tidal pools, understory along the trail, undercut limestone cliffs, tides (the game has none)
+- [x] 36 sea birds and land animals at the ports where they really live, and 6 rebuilt sea animals: 202 in the game
+- [x] The note "build the tool first" in the working files (`Docs/BUILD-THE-TOOL-FIRST.md`)

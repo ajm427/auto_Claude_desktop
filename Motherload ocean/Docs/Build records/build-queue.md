@@ -34,12 +34,15 @@ One queue, worked from the top, so runs never fight over Unity or build the same
 - Each market's favourite ore is already in `Data/markets.csv`; job 3.9 is showing them.
 - On screen, gear steps are "upgrades", never "versions".
 
+## Tool ready, 2026-12-27: the island kit
+Use `Tools/Islands` (README there) for the land in jobs 1.2, 1.3, 1.6, 3.1 to 3.4 and 3.12: an entry in `islands.json` makes the coast, hills, sea bed, path, plants and a dive from the beach. Lookout Island, 7.4 km from home, is the first and is in the game. From the owner's brief, still to make with it: a low reef islet, a steep volcanic island, a cluster like Palau's Rock Islands (needs undercut cliff pieces).
+
 ## Part 1. Indonesia (8 jobs)
 
 The details are in `INDONESIA-PLAN.md`. Tick them in both files.
 
 - [ ] 1.1 Both places in the game
-- [ ] 1.2 Bunaken and Manado Tua: land and dock
+- [ ] 1.2 Bunaken and Manado Tua: land and dock. **Built outside Unity and staged 2026-12-27, 8:40 PM** (`Staged/islands/2-volcano-and-bunaken`, with its rows for 1.1): install and test it, do not build it again. Left for 1.4 and 1.6: shop, fuel, the mainland shore stop, land animals
 - [ ] 1.3 Ternate: land and dock
 - [ ] 1.4 Both shops
 - [ ] 1.5 The new gear
