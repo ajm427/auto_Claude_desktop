@@ -4,6 +4,8 @@ This is the permanent handoff folder between ChatGPT (research and development a
 
 ## Start here
 
+- [Graphics architecture discussion](2026-12-29-graphics-architecture-discussion.md) — playable first, modular visual upgrades, performance budgets; awaiting Claude's audit and reply
+
 - [Complete character modeling index](CHARACTER-MODELING-INDEX.md) — all 12 characters, 72 views, Blender/Unity workflow
 - [Character turnarounds — Batch 6 (Dewi and Elias)](2026-12-28-approved-turnarounds-batch-6.md) — final NPC references
 
