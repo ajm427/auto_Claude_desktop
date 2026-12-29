@@ -50,7 +50,7 @@ Everything still open, in the order it is likely to be built. Small faults are a
 
 - [ ] HUD size and position (waits for the owner's yes)
 - [ ] Several save slots, text size and a controller
-- [ ] the music collaborator’s music in the game, with a credit
+- [ ] The music collaborator’s music in the game, with a credit
 - [ ] A money check from the first dive to the abyss suit
 - [ ] Two full playthroughs
 - [ ] Credits, and a clean finished build

@@ -294,7 +294,7 @@ Each stage waits for the owner's OK on the one before it.
 - [x] Music that changes with the place: title, home island, open sea by day and by night, ports, and the five zones under water
 - [x] Music for events: shipwreck, shark circling, shark attack, storm, whale, capsized, big find
 - [x] A radio on the boat that plays the songs the player picks
-- [ ] the music collaborator's files put in the game, each with his name for it, and his name in the credits
+- [ ] The music collaborator's files put in the game, each with his name for it, and his name in the credits
 
 ### The sky and ships at night (the owner, 2026-12-27, about 5 PM)
 - [x] Stars right for the date and place, and moon cycles (day 1 is 12 November 2038)
