@@ -1,3 +1,5 @@
+**This plan has been replaced.** The current graphics steps are in Castaway: main page (a private doc), To do tab. Kept here for its history.
+
 # Ocean game graphics: scheduled work blueprint
 
 Dec 24, 2026

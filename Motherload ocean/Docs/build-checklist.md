@@ -1,3 +1,5 @@
+**This list has moved.** The current one is in Castaway: main page (a private doc). Kept here for its history.
+
 # Castaway: Challenger Deep build list
 
 Last updated Dec 27, 2026

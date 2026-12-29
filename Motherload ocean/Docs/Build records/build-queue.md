@@ -11,9 +11,32 @@ The owner asked for this on 2026-12-27, Detroit time:
 
 One queue, worked from the top, so runs never fight over Unity or build the same thing twice.
 
+## Plan, 2026-12-28
+The owner, about 3:50 PM: (message left out). The build order in waves is `Staged/plan/PLAN.md`, how to build a job outside Unity is `Staged/plan/HOW-TO-BUILD.md`. **Wave 1 is in the game** (site kit with the Palau drop-off, dive hooks, water by depth, budget tool); Indonesia's tables (`Staged/indonesia/01-tables`) wait for 1.3 and 1.4 and go in just before them. **The deep half of wave 2 is in the game too:** 2.2, 2.4 (first half), 2.5, 2.6 (first part), 3.1, the Twilight Zone pass (Night 3), the giant squid and the glow swarm. **For the nightly run (the owner, 2026-12-28, 8:05 PM: (message left out)):** go deeper first, before Night 2 and before Indonesia. In this order: 2.1 Mariana vents with Night 4 (Midnight), 2.8 Marshall deep plain with Night 5 (Abyss), 2.9 the upper trench. Briefs: `Staged/plan/PLAN.md`, wave 3. How sites, ore, hazards, water and hooks work: the three CONTRACT files in `Staged/deep`. Models in Blender. New scripts read `Controls.Now`, never `Keyboard.current`. All they need is in the game. Then Night 2. The Sunlight Zone (Night 2) is yours; put its water, light and snow in `Data/zone_looks.csv` and join in through `Staged/deep/CONTRACT-hooks.md`, leaving `Dive.cs` alone. The Twilight Zone (Night 3) is done. A folder with BUILT but no READY waits for the session that builds the wave; do not install it. Do not build a deep dive site another way: the kit makes them from table rows.
+
+## Order from 2026-12-28, 9:08 PM (this wins over the order above and below)
+The owner: (message left out) and, about the empty sea: (message left out)
+1. The deep zones, as above: 2.1 with Night 4, 2.8 with Night 5, 2.9.
+2. **Job D1, D2, D3: a dive site each for Japan, the Philippines and Papua New Guinea** (below).
+3. **Job W1: open water, one test patch** (below).
+4. Then Night 2, then Indonesia (Part 1) and the rest.
+
+- [x] **D1 Japan dive.** Done 2026-12-28 (project chat): Sagami Bay slope, 25 to 650 m, a first pass. A shallow-to-deep reef and slope off Japan, made with the site kit from table rows like the Palau drop-off, open to the boat that reaches Japan. Japan's sharks must be meetable at their depths. Real place, depths and rock only. Check: dive it, see at least three Japan-only animals, frame rate above 100.
+- [x] **D2 Philippines dive.** Done 2026-12-28 (project chat): Philippine Trench edge, 60 to 950 m, a first pass. The same for the Philippines. Run the animal job for the region first if it is not staged.
+- [x] **D3 Papua New Guinea reef dive.** Done 2026-12-28 (project chat): Rabaul reef, 12 to 200 m, a first pass. The same, shallow (the vent field, 2.3, is the deep one).
+- [x] **W1 Open water, test patch.** Test area built 2026-12-28, 11:45 PM (project chat): 150 km round Palau. Whole sea on the same night (coordinator passed on: go ahead, easy to undo by the radius in `Data/open_water.csv`), with detail by distance to sites and islands. Extra storm detail is not built. Dive anywhere out at sea: the bottom at the real depth for that spot, mostly empty, animals at random by region and depth (`species.json` already has both). Only the water round the player is built; where the bottom is below what the gear can reach, it is water only. Needs a coarse real depth grid of the game's area: NOAA ETOPO 2022 (public domain), about 1 arc-minute. **The map is downloaded** (the owner, 2026-12-28, 9:12 PM: (message left out)): `Tools/Globe/noaa/etopo2022_60s_surface_115E-170E_15S-40N.nc`, 43.6 MB as downloaded; pack it to 2-byte metres (about 22 MB) or coarser for the game. Build one patch, write down the added file size and the frame rate, and tell the owner before covering the whole sea. If it adds more than about 100 MB or drops below 100 frames a second, stop and say so.
+  - **Detail levels** (the owner, 9:12 PM: the far ocean (message left out); (message left out), less (message left out), and (message left out)). Three steps: full at dive sites; good round them and the islands, fading with distance so no edge shows; plain far out (simple floor, few animals), enough to give the feeling that the whole ocean is mapped. In storms, put the extra detail at the surface (waves, rain, sky, spray): that last point is Claude's proposal.
+
 ## Who works on it
 
 - **(message left out)**, 2:00 AM, the only task on this queue (the owner, 2026-12-27, 4:48 PM: (message left out)). It works from 2:00 to 9:00 AM (the owner, 4:49 PM: (message left out)): its own week plan job first, then jobs from this queue one at a time. No new job after 8:00 AM.
+
+## One animal region a day (the owner, 2026-12-28, 8:13 PM: (message left out))
+Each night, one line of this list, alongside the first queue job, because it needs no Unity (about half an hour of Blender; four at a time at most). How: `Docs/Prompts/animal-kinds.md`. All the species are chosen and written already in `Tools/Creatures/batches/shark_kinds.py`; real species only. Stage it, look at the sheets, write INSTALL.md, READY last. Tick here when staged; installing is the Unity turn's work, after `Staged/animals/3-kinds`.
+- [x] Japan and the small islands (71): staged 2026-12-28, `Staged/animals/4-japan-kinds`; not installed yet
+- [ ] Philippines (22): `region.py draft philippines Staged/animals/5-philippines-kinds`
+- [ ] Papua New Guinea (16): `papua`, `6-papua-kinds`
+- [ ] Indonesia (24): `indonesia`, `7-indonesia-kinds`
 
 ## Rules for every run
 
@@ -41,8 +64,8 @@ Use `Tools/Islands` (README there) for the land in jobs 1.2, 1.3, 1.6, 3.1 to 3.
 
 The details are in `INDONESIA-PLAN.md`. Tick them in both files.
 
-- [ ] 1.1 Both places in the game
-- [ ] 1.2 Bunaken and Manado Tua: land and dock. **Built outside Unity and staged 2026-12-27, 8:40 PM** (`Staged/islands/2-volcano-and-bunaken`, with its rows for 1.1): install and test it, do not build it again. Left for 1.4 and 1.6: shop, fuel, the mainland shore stop, land animals
+- [ ] 1.1 Both places in the game. In progress, 2026-12-28, 4:40 PM (queue build session: the tables only, `Staged/indonesia/01-tables`)
+- [x] 1.2 Bunaken and Manado Tua: land and dock. **In the game since 2026-12-28** (`Staged/islands/2-volcano-and-bunaken/DONE.md`, with its rows for 1.1). Left for 1.4 and 1.6: shop, fuel, the mainland shore stop, land animals
 - [ ] 1.3 Ternate: land and dock
 - [ ] 1.4 Both shops
 - [ ] 1.5 The new gear
@@ -55,11 +78,11 @@ The details are in `INDONESIA-PLAN.md`. Tick them in both files.
 The 2 AM build does the first pass of each zone: light, drifting snow, animals and the feel of the bottom (Midnight Wed Dec 30, Abyss Thu Dec 31, Trenches Fri Jan 1). Read what it built first. These jobs add the places, ore, dangers and gear on top.
 
 - [ ] **2.1 Mariana volcano vents, 1,000 to 3,000 m.** The dive site itself: chimneys 10 to 15 m tall, vent shrimp and mussels at their real depths, copper, zinc and gold sulfides in the chimney walls. Hot plumes hurt the hull (`hazards.csv`). Check: ore only in its depth band; plume damage as the file says.
-- [ ] **2.2 Heat shields, six tiers**, sold where `upgrade_shops.csv` says, with upgrades 1.0 to 3.0 and a visible change on the submarine. Check: each tier cuts plume damage by its number.
+- [x] **2.2 Heat shields, six tiers** **In the game, 2026-12-28.** They do nothing until 2.1: add `Reef.Shares["Hot vent"] = () => player.PlumeShare();`., sold where `upgrade_shops.csv` says, with upgrades 1.0 to 3.0 and a visible change on the submarine. Check: each tier cuts plume damage by its number.
 - [ ] **2.3 New Guinea vent field, 1,000 to 2,000 m.** A different layout from 2.1: low mounds and a collapsed vent. Check as 2.1.
-- [ ] **2.4 Sonar.** The sonar half of the lights and sonar tiers: a ping, a picture of the walls and floor beyond the lamp, ore and hydrate pockets from tier 2, the anglerfish trick told apart. Check: range matches the tier.
-- [ ] **2.5 The deep submarines' own bodies.** Separate models for the deep-diving (4,500 m) and full-depth submarines, at real size, with each one's own three upgrades, and new parts showing on the outside. Check: measured sizes, save and load.
-- [ ] **2.6 Deep ore and rock.** Every ore not yet in the game and the rock formations that carry it: crusts on seamounts, nodules on the plain, sulfide chimneys, hydrate in the slope. Check: each appears only in its band and sells at every market.
+- [ ] **2.4 Sonar.** First half in the game, 2026-12-28 (X). Left: 2.4b, pockets, buried ore, nodule and mud fields (`reef.Finds()`), the lure told apart. The sonar half of the lights and sonar tiers: a ping, a picture of the walls and floor beyond the lamp, ore and hydrate pockets from tier 2, the anglerfish trick told apart. Check: range matches the tier.
+- [x] **2.5 The deep submarines' own bodies.** **In the game, 2026-12-28.** Separate models for the deep-diving (4,500 m) and full-depth submarines, at real size, with each one's own three upgrades, and new parts showing on the outside. Check: measured sizes, save and load.
+- [ ] **2.6 Deep ore and rock.** First part in the game, 2026-12-28 (`Staged/deep/CONTRACT-pieces.md`). Left: 2.6b, every ore on every site, when the sites are there. Every ore not yet in the game and the rock formations that carry it: crusts on seamounts, nodules on the plain, sulfide chimneys, hydrate in the slope. Check: each appears only in its band and sells at every market.
 - [ ] **2.7 Deep dangers.** Basalt boulders and charges, hydrate gas blasts, mud avalanches with a 4-second rumble first. Check: each warns, hits and can be escaped.
 - [ ] **2.8 Marshall deep plain, 3,500 to 6,000 m.** The dive site: a flat plain, scattered nodules, a whale fall, silt that hides the view after touching down. Check: frame rate above 100, silt clears.
 - [ ] **2.9 Challenger Deep, 3,000 to 6,500 m.** The upper slope and the start of the trench walls, with the real depth data already used for the map. Check: a full descent and return in the full-depth submarine.
@@ -71,9 +94,9 @@ The 2 AM build does the first pass of each zone: light, drifting snow, animals a
 
 **The rest of the places**
 
-- [ ] **3.1 Palau drop-off, 200 to 1,000 m**, with its own wall, animals and ore.
+- [x] **3.1 Palau drop-off, 200 to 1,000 m** **In the game, 2026-12-28.**, with its own wall, animals and ore.
 - [ ] **3.2 Micronesia wreck slope, 40 to 800 m**, with wrecks big enough to explore inside. War graves are filmed and left alone.
-- [ ] **3.3 Philippines and Raja Ampat dives**, one each, if they have only a port.
+- [ ] **3.3 Raja Ampat dive**, if it has only a port. (The Philippines moved up to D2.)
 - [ ] **3.4 Small places.** Fuel docks and wreck floats you can step onto, and sharper close-ups of the ports on the map.
 
 **Things to do**
@@ -93,7 +116,7 @@ The 2 AM build does the first pass of each zone: light, drifting snow, animals a
 - [ ] **3.14 The company's trail:** abandoned machinery and recorded transmissions through the Twilight and Midnight zones.
 - [ ] **3.15 Passage home** as something to save for and buy.
 - [ ] **3.16 The later story.** The empty submersible, the landslide scar and the lost crew. **Waits for the owner:** the secret in the story doc.
-- [ ] **3.17 The ending and the choice.** **Waits for the owner:** the two endings, and whether the friends are found.
+- [ ] **3.17 The ending and the choice.** **Three endings, not two** (the owner, 2026-12-28; `ENDINGS-PLAN.md`): publish, settle, science review, each playing differently after the choice. The choice screen and the three ending scenes are **in the game since 2026-12-28** (the owner: (message left out); `Staged/sound-weather-story/7-story/DONE.md`), but can't be reached until the trench can be dived. Next, build the play of each path: settle, publish, science review. No prices or rates until the pacing run.
 
 **Polish**
 

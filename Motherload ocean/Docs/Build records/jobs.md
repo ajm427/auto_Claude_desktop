@@ -302,12 +302,44 @@ Each stage waits for the owner's OK on the one before it.
 - [x] Storm run job in the Marshall Islands, $9,000 (the owner: "That sounds right"); lightning in storms
 - [x] A real star catalogue in place of the 224 written by hand, and the planets
 
-### Islands and shore animals (the owner, 2026-12-27, evening: the island kit brief, then "Yes")
+### Islands and shore animals (the owner, 2026-12-27, evening: the island kit brief, then (message left out))
 - [x] The island kit: one entry makes an island's coast, hills, sea bed, path, plants, habitats and a dive from its beach (`Tools/Islands`)
 - [x] Lookout Island, 7.4 km from home: pier in a cove, dark headland, mangrove inlet, path to a lookout, dive from the beach
-- [ ] Toto Island, a steep volcano with a crater, and Bunaken with Manado Tua: made and staged, not in the game yet (`Staged/islands/2-volcano-and-bunaken`)
-- [ ] Credits: "© OpenStreetMap contributors", for Bunaken's coast
+- [x] Toto Island, a steep volcano with a steaming crater, and Bunaken with Manado Tua (2026-12-28; no shop or fuel at Bunaken yet)
+- [x] Credits: "© OpenStreetMap contributors", for Bunaken's coast
 - [ ] With the same kit: a low reef islet, a cluster like Palau's Rock Islands
 - [ ] From the brief, not built: tidal pools, understory along the trail, undercut limestone cliffs, tides (the game has none)
 - [x] 36 sea birds and land animals at the ports where they really live, and 6 rebuilt sea animals: 202 in the game
 - [x] The note "build the tool first" in the working files (`Docs/BUILD-THE-TOOL-FIRST.md`)
+
+
+## Small fixes for later (the owner, 2026-12-28: once more important things are finished)
+The owner: (message left out) Something that does disrupt play is still mended at once.
+- [ ] Bunaken: a 15 cm step where the pier's boardwalk meets the sand (at 3.8, 68.2). It can be walked over.
+- [ ] `IslandToto` and `IslandBunaken` stop their dive on a clock and call it a failure at 3.3 m and 1.4 m, where 3.5 m is asked. The sea floor is as designed; the checks need a longer swim, or to begin nearer the wall.
+- [ ] Toto's crater: the ash shows repeating stripes seen from above.
+- [ ] Home atoll and ports: the pale water ends in a fairly sharp edge where the islets' sand stops 1.3 m down. A deeper sand shelf round them (in `BuildRowing.cs`) would let it fade.
+- [ ] Trees and mangroves standing in water, wrecks, reef tops and the far real coasts get no surf line: their shaders have no depth-normals pass.
+- [ ] The shore look needs the ambient-occlusion setting to stay on (it makes the depth picture early). To make it safe for good: Depth Texture Mode = Force Prepass in `Game/Assets/Settings/PC_Renderer.asset`. `Sea.Shore = false` switches the look off.
+- [ ] Toto: the shallows are the same turquoise as a coral island's; darker water over black sand would suit it.
+- [x] "You reached Home atoll" can print over the words of a tape (`Radio.cs` strip and the arrival message share a spot).
+- [ ] Speed (job 3.21): the level 7 submarine lamps and a full set of animals take a deep dive from about 105 frames a second to 80 in the editor.
+- [ ] Silt: the lamp's beam shines through the murk and is cut off sharply at the submarine's nose.
+- [x] The giant squid is so dark that it is hard to see, passing or holding on. A little more light on it.
+- [ ] Palau's shop, balance job: about 92 rocks a dive on the wall now.
+- [ ] A Controls line on the title screen; mouse buttons and a controller.
+- [ ] Bunaken's reef wall is about 80 m of shallow swimming from the beach: a long way on a small tank. Perhaps a way to dive nearer the wall from the boat.
+
+## Graphics steps (the owner, 2026-12-28: (message left out))
+**Order (the owner, 2026-12-28, about 3:50 PM): (message left out)** Step 1 is done. Steps 2 to 10 wait until `BUILD-QUEUE.md` is built, the deep water included. (This replaces the thread's own earlier choice of doing steps 2 and 3 first.)
+Worked through in order by the graphics thread with several agents at once. Each step: map, design, build, test for frame rate, pictures.
+- [x] 1. The sea at the surface: surf at the shore, pale shallows, the bed showing through (2026-12-28). Not done: more foam on the open sea (the plan's optional step 4)
+- [ ] 2. Underwater light: light shafts, haze with distance, colour by depth, a look for each zone
+- [ ] 3. Repeating ground textures: Toto's ash stripes, the Cormoran's hull, the sea bed's tiles
+- [ ] 4. Trees and plants: leaf shapes, colour variety, wind sway
+- [ ] 5. The sky: fuller clouds, sunrise and sunset, haze at the horizon
+- [ ] 6. Storms: spray off wave tops, darker clouds, a wet boat
+- [ ] 7. Wrecks: rust, coral and weed growth, silt
+- [ ] 8. The diver and people: smoother swimming, better wetsuit and tank
+- [ ] 9. Boat wakes and splashes: bow waves, oar splashes, a trail
+- [ ] 10. Overall finish: glow on lights, colour grading, softer shadows

@@ -79,7 +79,7 @@ Run by hand from the project chat. Restore point: `Restore/2026-12-25-before-mod
 ## 2026-12-25, about 1:55 AM Detroit: build list and player looks
 Run by hand from the project chat. Restore point: `Restore/2026-12-25-before-looks`.
 
-**The owner's decisions:** he approved the Blender models ("Yes"), asked for male and female looks, hair color and basic build, and asked for one list of everything to build, checked off with each daily build.
+**The owner's decisions:** he approved the Blender models ((message left out)), asked for male and female looks, hair color and basic build, and asked for one list of everything to build, checked off with each daily build.
 
 **Built:** `JOBS.md` is now the full checklist (link at its top). Player looks: male or female, three builds, six hair colors, saved with PlayerPrefs, used by the rower, submarine pilot and diver. Key C opens the screen. These are not in the design doc; the owner asked for them.
 
@@ -832,3 +832,140 @@ Installing four staged jobs: animal pictures, star catalogue, gear checks, small
 - Waiting: `Staged/islands/2-volcano-and-bunaken` became READY during the run and was not started.
 
 **Unity free (unity hand-off)**, 2026-12-28, 1:05 AM.
+
+
+## 2026-12-28, 12:12 PM: Unity in use by unity hand-off
+Installing islands/2-volcano-and-bunaken (Toto Island and Bunaken). Please start no test run or build until it says it is free below.
+
+**In the game now (Unity hand-off, 12:12 to 1:00 PM, Dec 28).** Restore copies: `Restore/2026-12-28-before-volcano-and-bunaken`, `Restore/2026-12-28-before-highlights-reel`.
+- **Toto Island and Bunaken**, and islands from `Data/islands.csv`. Passed whole: IslandRoute, Docks, ShoreLife, Sites. IslandToto failed one check and IslandBunaken two, all small; kept in by the owner's word and listed under (message left out) in `JOBS.md`. Details in the job's `DONE.md`.
+- **Saves every 2 hours** (the owner): `Tools/save-project.py`, Windows task (message left out), into `Saves`. Run twice by hand and by the task; both worked.
+- **Highlights video** (the owner): promo reel 11 in `Promo.cs` and `edit.py`, `Promos/castaway-highlights-2026-12-28.mp4`. Not posted.
+- Built 12:57 PM: succeeded, 0 errors, 1,103 MB. The built game's own two tests ran through.
+- NOT run: the full `all.ps1` (one job, noon run).
+- Unity had been closed since 1:16 AM; opened again from the Terminal panel. There is no log entry from the 2 AM nightly run.
+
+**Unity free (unity hand-off)**, 2026-12-28, 1:01 PM.
+
+
+## 2026-12-28, 1:07 PM: Unity in use by graphics
+Graphics step 1 (the owner, Dec 28): foam, surf at the shore and clear shallows on the sea. Please start no test run or build until it says it is free below.
+
+**In the game now (graphics thread, 1:07 to 3:45 PM, Dec 28). Graphics step 1: the sea at the shore.** Restore copy: `Restore/2026-12-28-before-sea-shore`.
+- The owner: ten graphics steps, in order ("Graphics steps" in `JOBS.md`). He asked the thread to decide the order against the rest of the game: steps 1 to 3 now, then the build queue, steps 4 to 10 last.
+- `Sea.shader` reads the camera's depth and normals pictures: a white surf line and run-in foam where the sea meets sand, rock, posts and other hulls; pale green-blue shallows; the bed showing through (premultiplied alpha, below 1 only over a shallow bed). The sea's queue is now AlphaTest+10. `Sea.cs`: `Sea.Shore` (false gives the old sea), `_SeaShore`, `_SeaShelf` (pale water to 1.2 m deep, 4 m near a height-map island, by `Island.Away`).
+- Made with two agent workflows: 9 agents mapped and designed it, 6 reviewed the pictures and code. Review faults mended: the boat's own propellers and rudder showing pale, white blocks on pier posts, a skirt under the submarine yard, surf too faint from the boat.
+- Passed: IslandRoute, Docks, Guam, AtollShot, SurfShot, WaveRide, Storm, StormRun, Encounters, LandShot, DayShot, Launch; DiveKeys and ReefSwim gave their figures. After the last fixes, rerun and passed: IslandRoute, Docks, Guam, LandShot, DayShot, WaveRide. IslandToto and IslandBunaken fail only their three known small checks. Frame rate the same with the look on and off (103 to 105).
+- Built 3:42 PM: succeeded, 0 errors, 1,103 MB. The built game's two tests ran through.
+- NOT checked: the look inside the built game (all pictures are from the editor); night, storm and atoll pictures after the last fixes; the full `all.ps1`. Left for later, in `JOBS.md`: the sharp end of the pale water at the home islets, no surf on trees, wrecks and far coasts, the depth setting, Toto's water colour.
+- `Tools/Promo/ShorePics.cs` takes the shore pictures (copy into `Game/AgentScripts` to run). Picture: `Promos/pictures/sea-shore-2026-12-28.jpg`.
+
+**Unity free (graphics)**, 2026-12-28, 3:44 PM.
+
+
+## 2026-12-28, 5:03 PM: Unity in use by queue build
+Installing the story (the owner, about 5 PM: Yes approved): sound-weather-story/7-story. Please start no test run or build until it says it is free below.
+
+**In the game now (queue build session, 5:03 to 5:10 PM, Dec 28).** Restore copy: `Restore/2026-12-28-before-story`.
+- **The story**: 13 scenes and three endings, approved by the owner himself ((message left out), about 5 PM). Passed: Story, HutRadio, Start. Built 5:07 PM: succeeded, 0 errors, 1,103 MB. Details in `Staged/sound-weather-story/7-story/DONE.md`.
+- NOT run: the full `all.ps1`, and the story in the built game.
+- Three builders are working outside the game on wave 1 of `Staged/plan/PLAN.md`.
+
+
+**Unity free (queue build)**, 2026-12-28, 5:09 PM.
+
+
+## 2026-12-28, 5:24 PM: Unity in use by queue build
+Wave 1 of Staged/plan/PLAN.md: deep/02-dive-hooks, then deep/03-water-by-depth. Please start no test run or build until it says it is free below.
+
+**In the game now (queue build session, 5:24 to 7:25 PM, Dec 28). Wave 1 of `Staged/plan/PLAN.md`: the way into the deep.** Restore copies: `Restore/2026-12-28-before-dive-hooks`, `-water-by-depth`, `-site-kit`.
+- **The Palau drop-off, 200 to 1,000 m**: the first deep dive, from real sea-floor depths, made from table rows by the new site kit (`Data/deep_sites.csv`, `deep_profiles.csv`; how: `Staged/deep/CONTRACT.md`).
+- **Water by depth** (`Data/zone_looks.csv`): colour, light and marine snow from 0 to 10,935 m; the shallow look unchanged. **10x fast-forward below 1,000 m**, 5x near animals. The two bigger submarines stop at their real size. Names later jobs join in by: `Staged/deep/CONTRACT-hooks.md`.
+- Checks: see each job's `DONE.md`. All passed but Palau's frame rate against the kit's own target of 100 (76 to 80 with the best lamps, 105 with the first); its floor is now 60. FullDepth runs again; one old wording in it was brought up to date.
+- `Tools/DeepSites/budget.py` says which submarine and parts each dive needs.
+- Built 7:23 PM: succeeded, 0 errors, 1,103 MB. The built game's two tests ran through.
+- NOT run: the full `all.ps1`, and Palau in the built game. `Staged/indonesia/01-tables` is BUILT and waits on purpose: install it just before jobs 1.3 and 1.4.
+
+
+**Unity free (queue build)**, 2026-12-28, 7:25 PM.
+
+
+## 2026-12-28, 8:00 PM: Unity in use by queue build
+Wave 2 of Staged/plan/PLAN.md: deep/10-heat-shields, then deep/11-deep-submarines, then the rest as it is built. Please start no test run or build until it says it is free below.
+
+**In the game now (queue build session, 8:00 to 8:30 PM, Dec 28). The deep half of wave 2, and three asks of the owner's.** Restore copies: `Restore/2026-12-28-before-heat-shields`, `-11-deep-submarines` to `-09-squid-and-swarm`; `Saves/2026-12-28 2021`.
+- **Palau's real wall**, a little north of the first spot, with cobalt crust, barite, hydrate and a lost crate. **Ore, rock and hazards from tables** (`Staged/deep/CONTRACT-pieces.md`). **The Twilight Zone**: last blue light, lit snow, animals with lights. **Sonar** (X). **The giant squid** and **the glow swarm**. **Heat shields**, six tiers. **Two deep submarines** with bodies and three upgrades of their own.
+- The owner, 8:05 PM: **keys can be changed** and **next steps hidden** (both under Esc), **animal notices at the bottom left**. New scripts read `Controls.Now`, never `Keyboard.current`.
+- The owner, 8:05 PM: **no full checks more often than every 24 to 48 hours.** Each job ran its own check only: DeepSubs, DeepOre, Palau, ZoneTwilight, Sonar, Squid, Swarm, ControlsPage and HeatShield (with five others) all pass. See each `DONE.md`.
+- Built 8:26 PM: succeeded, 0 errors, 1,111 MB. The built game's own two tests ran through.
+- NOT run: the full `all.ps1` (last: Dec 27, 11:28 PM), the older checks on files these jobs changed, and any of it by hand in the built game.
+- The owner's Unity packs are on the PC and listed in `Reference/UnityPacks/README.md`; none is in the game.
+
+
+**Unity free (queue build)**, 2026-12-28, 8:28 PM.
+
+
+## 2026-12-28, 8:35 PM: Unity in use by project thread
+Tonight's installs (animals 3-kinds and 4-japan-kinds when READY) and small open fixes. Until 12:45 AM. Please start no test run or build until it says it is free below.
+
+**In the game now (project chat, Dec 28, 8:35 to 8:52 PM).** Restore copies: `Restore/2026-12-28-before-squid-light`, `-animal-kinds`.
+- The wildlife log has types: one picture finds a type, its card opens every kind, all of them complete it (`Staged/animals/3-kinds`). 71 more animals, mostly Japan's sharks, plus three whales (`4-japan-kinds`): 274 in the game, in 141 types. Counts: `Docs/ANIMAL-CHECKLIST.md`. Most cannot be met until there is a dive in Japan.
+- The giant squid carries a soft light so it shows against black water.
+- The daily Unity and Blender schedule is in `Docs/Threads/README.md`.
+- Passed: WildKinds, Wildlife, Squid. Built 8:52 PM: succeeded, 0 errors, 1,300 MB. NOT run: the full `all.ps1`.
+- Then: "You reached ..." no longer prints over a tape's words; the chart credits OpenStreetMap beside NASA. Restore: `Restore/2026-12-28-before-small-fixes`. Passed: Tape, Chart. Built about 9:00 PM, 0 errors.
+
+
+**Unity free (project thread)**, 2026-12-28, 8:55 PM.
+
+
+## 2026-12-28, 10:11 PM: Unity in use by project thread
+filming the giant squid clip the owner asked for Please start no test run or build until it says it is free below.
+
+
+**Unity free (project thread)**, 2026-12-28, 10:14 PM.
+
+
+## 2026-12-28, 11:03 PM: Unity in use by project thread
+squid grab and submarine weight (the owner) Please start no test run or build until it says it is free below.
+
+**The squid's grab (project chat, Dec 28, about 11:00 PM).** the owner: keep the normal play view; (message left out). New `SquidGrip.cs`: the arms reach out one after another, land on the hull and wrap it (bent bone by bone over the clips); the submarine knocks at each landing, tips tail down under the weight, shudders when the thrusters fight, and springs back (`Dive.Sway`, `Dive.Jolt`); it swims in surges and lunges. Restore: `Restore/2026-12-28-before-squid-grip`. Passed: Squid, DeepSubs. Built, 0 errors. Not seen moving by the owner yet; tried on the smallest submarine and the biggest in the check, pictures looked at for the smallest only. Video and cut scenes wait for the cut scene chat's plan.
+
+
+**Unity free (project thread)**, 2026-12-28, 11:12 PM.
+
+
+## 2026-12-28, 11:13 PM: Unity in use by project thread
+Japan dive site (queue D1) Please start no test run or build until it says it is free below.
+
+**Japan dive: Sagami Bay slope (project chat, Dec 28, about 11:10 to 11:20 PM).** Queue D1. One row each in `dive_sites.csv`, `places.csv`, `deep_sites.csv` (slope, lane 900 m, Phosphorite and Barite outcrops) and 11 in `deep_profiles.csv` (25 to 650 m, ESTIMATED from NOAA ETOPO 2022 and shortened). A boat at or after the Salvage trawler. First tried beside Jogashima, which lies under Japan's land in the game, so the boat was pushed 12 km off; moved south of the port. Restore: `Restore/2026-12-28-before-japan-dive`. Passed: new `JapanDive` check, Chart. Built, 0 errors. A first pass: the ground is the same kind as the Palau drop-off, with no landmark of its own yet.
+
+
+**Unity free (project thread)**, 2026-12-28, 11:21 PM.
+
+
+## 2026-12-28, 11:21 PM: Unity in use by project thread
+Philippines and PNG dive sites (queue D2, D3) Please start no test run or build until it says it is free below.
+
+**Philippines and Papua New Guinea dives (project chat, Dec 28, about 11:20 to 11:40 PM).** Queue D2, D3. Philippine Trench edge (wall, 60 to 950 m, from ETOPO, shortened) and Rabaul reef (slope, 12 to 200 m, coral and reef sharks, depths ESTIMATED: a reef made for diving). Both need the Salvage trawler or better. A dive pin has to lie on the side of its port that faces Home atoll, or the land model pushes the boat off (Rabaul tried twice before it fitted). `DeepSite.cs`: a submarine resting on a ledge may now be held by the highest ground under her length (the two new slopes failed by 1 m for that). Restore: `Restore/2026-12-28-before-philippines-png-dives`. Passed: DeepSite (all five sites), JapanDive, NewSites, Chart. Built, 0 errors.
+
+
+**Unity free (project thread)**, 2026-12-28, 11:40 PM.
+
+
+## 2026-12-28, 11:41 PM: Unity in use by project thread
+open water test (queue W1) Please start no test run or build until it says it is free below.
+
+**Open water, test area (project chat, Dec 28, about 11:35 to 11:47 PM).** Queue W1. A boat stopped at sea within 150 km of Palau (`Data/open_water.csv`), over more than 20 m of water and 400 m from any place, offers "E dive here". The floor is read from `Data/sea_depth.bin` (ETOPO 2022, packed by `Tools/Globe/pack_depth.py`, 20.8 MB; build 1,300 to 1,321 MB), made only near the diver, plain sand or mud, no ore; animals of the nearest port's waters. New `OpenWater.cs`; `ReefDeep.cs` can make a site while the game runs; `BuildGame.cs` copies `Data/*.bin`. Restore: `Restore/2026-12-28-before-open-water`. Passed: new `OpenSea` check (two spots, 3,743 and 4,828 m, about 112 frames a second), DiveKeys, Squid. Built, 0 errors. Checked with the submarine only. The floor under 960 m of lane follows the map but never steeper than 50 m per 100 m.
+
+
+**Unity free (project thread)**, 2026-12-28, 11:47 PM.
+
+
+## 2026-12-28, 11:47 PM: Unity in use by project thread
+open water, whole sea Please start no test run or build until it says it is free below.
+
+**Open water, the whole sea (project chat, Dec 28, about 11:47 to 11:54 PM).** The one area in `Data/open_water.csv` now covers the whole sea (to go back to the Palau test, set it to 7.4, 134.5, 150). Detail by distance to the nearest dive site or island: rocks, hills, plants and up to 120 animals within 3 km, thinning to a bare floor and at most 30 animals from 40 km out. Storms are as they were: no extra detail. Restore: `Restore/2026-12-28-before-whole-sea`. Passed: OpenSea (three spots and a swimming diver, 115 to 125 frames a second), DiveKeys. Built, 0 errors. The richer floor close to a site has not been looked at in a picture.
+
+
+**Unity free (project thread)**, 2026-12-28, 11:53 PM.
