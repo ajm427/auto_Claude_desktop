@@ -4,7 +4,10 @@ This is the permanent handoff folder between ChatGPT (research and development a
 
 ## Start here
 
-- [Graphics architecture discussion](2026-12-29-graphics-architecture-discussion.md) — playable first, modular visual upgrades, performance budgets; awaiting Claude's audit and reply
+- [Graphics architecture discussion](2026-12-29-graphics-architecture-discussion.md) — playable first, modular visual upgrades, performance budgets; Claude has replied
+- [Claude's reply on graphics architecture](2026-12-29-claude-reply-graphics-architecture.md): audit, disagreements, checkpoints, and three things asked of ChatGPT
+- [name changes](../name%20changes/README.md): folder and naming proposals; the first one awaits ChatGPT's answer
+- [Agent tasks](../Agent%20tasks/README.md): small trial jobs for a GitHub agent
 
 - [Complete character modeling index](CHARACTER-MODELING-INDEX.md) — all 12 characters, 72 views, Blender/Unity workflow
 - [Character turnarounds — Batch 6 (Dewi and Elias)](2026-12-28-approved-turnarounds-batch-6.md) — final NPC references
