@@ -2,144 +2,144 @@
 
 Written by `python Tools/Creatures/kinds.py --list Docs/ANIMAL-CHECKLIST.md`; do not edit by hand. Run it again after any animal job.
 
-**281 animals listed.** 274 have a model and a log entry in the game, 137 can be met in a dive or on a shore that is built now, 274 have checked facts. **62 more are wanted** (`Tools/Creatures/wanted.csv`).
+**357 animals listed.** 340 have a model and a log entry in the game, 333 can be met in a dive or on a shore that is built now, 350 have checked facts. **0 more are wanted** (`Tools/Creatures/wanted.csv`).
 
 *Model*: built and in the game. *Log*: has its page in the wildlife log. *Can be met*: a dive or shore is built now where it lives, at its depth. If not, the list says what it waits for.
 
-## Sharks: 132 made, 62 to make, 42 types
+## Sharks: 194 made, 0 to make, 42 types
 
 | Animal | Kind | Model | Log | Can be met | Facts checked |
 |---|---|---|---|---|---|
-| **Angelsharks** (3 of 5) | | | | | |
-| Japanese angelshark, *Squatina japonica* | species | [x] | [x] | [ ] needs a dive at Japan | [x] |
-| Taiwan angleshark, *Squatina formosa* | species | [x] | [x] | [ ] needs a dive at Japan | [x] |
-| Clouded angelshark, *Squatina nebulosa* | species | [x] | [x] | [ ] needs a dive at Japan | [x] |
-| Philippines angelshark, *Squatina caillieti* | species | [ ] | [ ] | [ ] Philippines | [ ] |
-| Indonesian angel shark, *Squatina legnota* | species | [ ] | [ ] | [ ] Raja Ampat | [ ] |
-| **Bamboo sharks** (2 of 4) | | | | | |
+| **Angelsharks** (5 of 5) | | | | | |
+| Japanese angelshark, *Squatina japonica* | species | [x] | [x] | [x] | [x] |
+| Taiwan angleshark, *Squatina formosa* | species | [x] | [x] | [x] | [x] |
+| Clouded angelshark, *Squatina nebulosa* | species | [x] | [x] | [x] | [x] |
+| Philippines angelshark, *Squatina caillieti* | species | [x] | [x] | [x] | [x] |
+| Indonesian angel shark, *Squatina legnota* | species | [x] | [x] | [x] | [x] |
+| **Bamboo sharks** (4 of 4) | | | | | |
 | Brownbanded bamboo shark, *Chiloscyllium punctatum* | species | [x] | [x] | [x] | [x] |
-| Whitespotted bamboo shark, *Chiloscyllium plagiosum* | species | [x] | [x] | [ ] needs a dive at Japan, Philippines | [x] |
-| Hasselt's bambooshark, *Chiloscyllium hasseltii* | species | [ ] | [ ] | [ ] Raja Ampat | [ ] |
-| Slender bambooshark, *Chiloscyllium indicum* | species | [ ] | [ ] | [ ] Raja Ampat | [ ] |
+| Whitespotted bamboo shark, *Chiloscyllium plagiosum* | species | [x] | [x] | [x] | [x] |
+| Hasselt's bambooshark, *Chiloscyllium hasseltii* | species | [x] | [x] | [x] | [x] |
+| Slender bambooshark, *Chiloscyllium indicum* | species | [x] | [x] | [x] | [x] |
 | **Basking shark** (1 of 1) | | | | | |
-| Basking shark, *Cetorhinus maximus* | species | [x] | [x] | [ ] needs a dive at Japan | [x] |
+| Basking shark, *Cetorhinus maximus* | species | [x] | [x] | [x] | [x] |
 | **Blue shark** (1 of 1) | | | | | |
 | Blue shark, *Prionace glauca* | species | [x] | [x] | [x] | [x] |
 | **Bramble sharks** (2 of 2) | | | | | |
-| Bramble shark, *Echinorhinus brucus* | species | [x] | [x] | [ ] needs a dive at Japan | [x] |
+| Bramble shark, *Echinorhinus brucus* | species | [x] | [x] | [x] | [x] |
 | Prickly shark, *Echinorhinus cookei* | species | [x] | [x] | [x] | [x] |
-| **Bull and river sharks** (1 of 3) | | | | | |
+| **Bull and river sharks** (3 of 3) | | | | | |
 | Bull shark, *Carcharhinus leucas* | species | [x] | [x] | [x] | [x] |
-| Pigeye shark, *Carcharhinus amboinensis* | species | [ ] | [ ] | [ ] Papua New Guinea, Raja Ampat | [ ] |
-| Speartooth shark, *Glyphis glyphis* | species | [ ] | [ ] | [ ] Papua New Guinea, Raja Ampat | [ ] |
+| Pigeye shark, *Carcharhinus amboinensis* | species | [x] | [x] | [x] | [x] |
+| Speartooth shark, *Glyphis glyphis* | species | [x] | [x] | [x] | [x] |
 | **Bullhead sharks** (2 of 2) | | | | | |
-| Japanese bullhead shark, *Heterodontus japonicus* | species | [x] | [x] | [ ] needs a dive at Japan | [x] |
+| Japanese bullhead shark, *Heterodontus japonicus* | species | [x] | [x] | [x] | [x] |
 | Zebra bullhead shark, *Heterodontus zebra* | species | [x] | [x] | [x] | [x] |
-| **Catsharks** (4 of 9) | | | | | |
+| **Catsharks** (9 of 9) | | | | | |
 | Coral catshark, *Atelomycterus marmoratus* | species | [x] | [x] | [x] | [x] |
-| Cloudy catshark, *Scyliorhinus torazame* | species | [x] | [x] | [ ] needs a dive at Japan | [x] |
-| Blackspotted catshark, *Halaelurus buergeri* | species | [x] | [x] | [ ] needs a dive at Japan | [x] |
-| Cinder cloudy catshark, *Scyliorhinus hachijoensis* | species | [x] | [x] | [ ] needs a dive at Japan | [x] |
-| Indonesian speckled catshark, *Halaelurus maculosus* | species | [ ] | [ ] | [ ] Philippines, Raja Ampat | [ ] |
-| Bali catshark, *Atelomycterus baliensis* | species | [ ] | [ ] | [ ] Raja Ampat | [ ] |
-| Spotted-belly catshark, *Atelomycterus erdmanni* | species | [ ] | [ ] | [ ] Raja Ampat | [ ] |
-| Ambon catshark, *Akheilos suwartanai* | species | [ ] | [ ] | [ ] Raja Ampat | [ ] |
-| Brownspotted catshark, *Scyliorhinus garmani* | species | [ ] | [ ] | [ ] Philippines | [ ] |
+| Cloudy catshark, *Scyliorhinus torazame* | species | [x] | [x] | [x] | [x] |
+| Blackspotted catshark, *Halaelurus buergeri* | species | [x] | [x] | [x] | [x] |
+| Cinder cloudy catshark, *Scyliorhinus hachijoensis* | species | [x] | [x] | [x] | [x] |
+| Indonesian speckled catshark, *Halaelurus maculosus* | species | [x] | [x] | [x] | [x] |
+| Brownspotted catshark, *Scyliorhinus garmani* | species | [x] | [x] | [x] | [x] |
+| Bali catshark, *Atelomycterus baliensis* | species | [x] | [x] | [x] | [x] |
+| Spotted-belly catshark, *Atelomycterus erdmanni* | species | [x] | [x] | [x] | [x] |
+| Ambon catshark, *Akheilos suwartanai* | species | [x] | [x] | [x] | [x] |
 | **Collared carpetsharks** (2 of 2) | | | | | |
-| Barbelthroat carpetshark, *Cirrhoscyllium expolitum* | species | [x] | [x] | [ ] needs a dive at Japan, Philippines | [x] |
-| Saddle carpetshark, *Cirrhoscyllium japonicum* | species | [x] | [x] | [ ] needs a dive at Japan | [x] |
+| Barbelthroat carpetshark, *Cirrhoscyllium expolitum* | species | [x] | [x] | [x] | [x] |
+| Saddle carpetshark, *Cirrhoscyllium japonicum* | species | [x] | [x] | [x] | [x] |
 | **Cow sharks** (4 of 4) | | | | | |
 | Bluntnose sixgill shark, *Hexanchus griseus* | species | [x] | [x] | [x] | [x] |
-| Broadnose sevengill shark, *Notorynchus cepedianus* | species | [x] | [x] | [ ] needs a dive at Japan | [x] |
+| Broadnose sevengill shark, *Notorynchus cepedianus* | species | [x] | [x] | [x] | [x] |
 | Sharpnose sevengill shark, *Heptranchias perlo* | species | [x] | [x] | [x] | [x] |
 | Bigeyed sixgill shark, *Hexanchus nakamurai* | species | [x] | [x] | [x] | [x] |
 | **Crocodile shark** (1 of 1) | | | | | |
 | Crocodile shark, *Pseudocarcharias kamoharai* | species | [x] | [x] | [x] | [x] |
-| **Deep-water catsharks** (11 of 21) | | | | | |
-| Fedorov's catshark, *Apristurus fedorovi* | species | [x] | [x] | [ ] needs a dive at Japan | [x] |
-| Longfin catshark, *Apristurus herklotsi* | species | [x] | [x] | [ ] needs a dive at Japan, Philippines | [x] |
+| **Deep-water catsharks** (21 of 21) | | | | | |
+| Fedorov's catshark, *Apristurus fedorovi* | species | [x] | [x] | [x] | [x] |
+| Longfin catshark, *Apristurus herklotsi* | species | [x] | [x] | [x] | [x] |
 | Japanese catshark, *Apristurus japonicus* | species | [x] | [x] | [ ] needs a dive at Japan | [x] |
 | Longhead catshark, *Apristurus longicephalus* | species | [x] | [x] | [ ] needs a dive at Japan | [x] |
-| Flathead catshark, *Apristurus macrorhynchus* | species | [x] | [x] | [ ] needs a dive at Japan | [x] |
-| Borneo catshark, *Apristurus platyrhynchus* | species | [x] | [x] | [ ] needs a dive at Japan, Philippines, Raja Ampat | [x] |
-| Gecko catshark, *Galeus eastmani* | species | [x] | [x] | [ ] needs a dive at Japan | [x] |
-| Longnose sawtail catshark, *Galeus longirostris* | species | [x] | [x] | [ ] needs a dive at Japan | [x] |
-| Broadfin sawtail catshark, *Galeus nipponensis* | species | [x] | [x] | [ ] needs a dive at Japan | [x] |
-| Blacktip sawtail catshark, *Galeus sauteri* | species | [x] | [x] | [ ] needs a dive at Japan, Philippines | [x] |
-| Salamander shark, *Parmaturus pilosus* | species | [x] | [x] | [ ] needs a dive at Japan | [x] |
-| Pale catshark, *Apristurus sibogae* | species | [ ] | [ ] | [ ] Raja Ampat | [ ] |
-| Spongehead catshark, *Apristurus spongiceps* | species | [ ] | [ ] | [ ] Raja Ampat | [ ] |
-| Yang's longnose catshark, *Apristurus yangi* | species | [ ] | [ ] | [ ] Papua New Guinea | [ ] |
-| Corrigan's sawtail shark, *Galeus corriganae* | species | [ ] | [ ] | [ ] Papua New Guinea | [ ] |
-| Philippines sawtail catshark, *Galeus friedrichi* | species | [ ] | [ ] | [ ] Philippines | [ ] |
-| Dwarf sawtail catshark, *Galeus schultzi* | species | [ ] | [ ] | [ ] Philippines | [ ] |
-| Velvet catshark, *Parmaturus lanatus* | species | [ ] | [ ] | [ ] Raja Ampat | [ ] |
-| Blackgill catshark, *Dichichthys melanobranchus* | species | [ ] | [ ] | [ ] Philippines | [ ] |
-| Indonesian filetail catshark, *Dichichthys nigripalatum* | species | [ ] | [ ] | [ ] Raja Ampat | [ ] |
-| Onefin catshark, *Pentanchus profundicolus* | species | [ ] | [ ] | [ ] Philippines | [ ] |
-| **Finback catsharks** (3 of 5) | | | | | |
-| Graceful catshark, *Proscyllium habereri* | species | [x] | [x] | [ ] needs a dive at Japan, Raja Ampat | [x] |
-| Magnificent catshark, *Proscyllium venustum* | species | [x] | [x] | [ ] needs a dive at Japan | [x] |
-| False catshark, *Pseudotriakis microdon* | species | [x] | [x] | [ ] needs a dive at Japan | [x] |
-| Pygmy ribbontail catshark, *Eridacnis radcliffei* | species | [ ] | [ ] | [ ] Philippines | [ ] |
-| Sulu gollumshark, *Gollum suluensis* | species | [ ] | [ ] | [ ] Philippines | [ ] |
+| Flathead catshark, *Apristurus macrorhynchus* | species | [x] | [x] | [x] | [x] |
+| Borneo catshark, *Apristurus platyrhynchus* | species | [x] | [x] | [x] | [x] |
+| Gecko catshark, *Galeus eastmani* | species | [x] | [x] | [x] | [x] |
+| Longnose sawtail catshark, *Galeus longirostris* | species | [x] | [x] | [x] | [x] |
+| Broadfin sawtail catshark, *Galeus nipponensis* | species | [x] | [x] | [x] | [x] |
+| Blacktip sawtail catshark, *Galeus sauteri* | species | [x] | [x] | [x] | [x] |
+| Salamander shark, *Parmaturus pilosus* | species | [x] | [x] | [x] | [x] |
+| Philippines sawtail catshark, *Galeus friedrichi* | species | [x] | [x] | [x] | [x] |
+| Dwarf sawtail catshark, *Galeus schultzi* | species | [x] | [x] | [x] | [x] |
+| Blackgill catshark, *Dichichthys melanobranchus* | species | [x] | [x] | [x] | [x] |
+| Onefin catshark, *Pentanchus profundicolus* | species | [x] | [x] | [x] | [x] |
+| Yang's longnose catshark, *Apristurus yangi* | species | [x] | [x] | [ ] needs a dive at Papua New Guinea | [x] |
+| Corrigan's sawtail shark, *Galeus corriganae* | species | [x] | [x] | [ ] needs a dive at Papua New Guinea | [x] |
+| Pale catshark, *Apristurus sibogae* | species | [x] | [x] | [ ] needs a dive at Raja Ampat | [x] |
+| Spongehead catshark, *Apristurus spongiceps* | species | [x] | [x] | [ ] needs a dive at Raja Ampat | [x] |
+| Velvet catshark, *Parmaturus lanatus* | species | [x] | [x] | [ ] needs a dive at Raja Ampat | [x] |
+| Indonesian filetail catshark, *Dichichthys nigripalatum* | species | [x] | [x] | [ ] needs a dive at Raja Ampat | [x] |
+| **Finback catsharks** (5 of 5) | | | | | |
+| Graceful catshark, *Proscyllium habereri* | species | [x] | [x] | [x] | [x] |
+| Magnificent catshark, *Proscyllium venustum* | species | [x] | [x] | [x] | [x] |
+| False catshark, *Pseudotriakis microdon* | species | [x] | [x] | [x] | [x] |
+| Pygmy ribbontail catshark, *Eridacnis radcliffei* | species | [x] | [x] | [x] | [x] |
+| Sulu gollumshark, *Gollum suluensis* | species | [x] | [x] | [x] | [x] |
 | **Frilled shark** (1 of 1) | | | | | |
-| Frilled shark, *Chlamydoselachus anguineus* | species | [x] | [x] | [ ] needs a dive at Japan | [x] |
+| Frilled shark, *Chlamydoselachus anguineus* | species | [x] | [x] | [x] | [x] |
 | **Goblin shark** (1 of 1) | | | | | |
-| Goblin shark, *Mitsukurina owstoni* | species | [x] | [x] | [ ] needs a dive at Japan | [x] |
+| Goblin shark, *Mitsukurina owstoni* | species | [x] | [x] | [x] | [x] |
 | **Great white shark** (1 of 1) | | | | | |
-| Great white shark, *Carcharodon carcharias* | species | [x] | [x] | [ ] needs a dive at Japan | [x] |
-| **Gulper sharks** (8 of 12) | | | | | |
-| Dwarf gulper shark, *Centrophorus atromarginatus* | species | [x] | [x] | [ ] needs a dive at Japan, Papua New Guinea | [x] |
-| Gulper shark, *Centrophorus granulosus* | species | [x] | [x] | [ ] its dive is planned | [x] |
-| Smallfin gulper shark, *Centrophorus moluccensis* | species | [x] | [x] | [ ] needs a dive at Japan, Papua New Guinea, Philippines | [x] |
-| Leafscale gulper shark, *Centrophorus squamosus* | species | [x] | [x] | [ ] needs a dive at Japan, Philippines, Raja Ampat | [x] |
-| Mosaic gulper shark, *Centrophorus tessellatus* | species | [x] | [x] | [ ] needs a dive at Japan | [x] |
-| Little gulper shark, *Centrophorus uyato* | species | [x] | [x] | [ ] needs a dive at Japan | [x] |
-| Birdbeak dogfish, *Deania calceus* | species | [x] | [x] | [ ] needs a dive at Japan | [x] |
-| Rough longnose dogfish, *Deania hystricosa* | species | [x] | [x] | [ ] needs a dive at Japan | [x] |
-| Blackfin gulper shark, *Centrophorus isodon* | species | [ ] | [ ] | [ ] Philippines | [ ] |
-| Longfin gulper shark, *Centrophorus longipinnis* | species | [ ] | [ ] | [ ] Papua New Guinea, Raja Ampat | [ ] |
-| Lowfin gulper shark, *Centrophorus lusitanicus* | species | [ ] | [ ] | [ ] Philippines | [ ] |
-| Arrowhead dogfish, *Deania profundorum* | species | [ ] | [ ] | [ ] Philippines | [ ] |
+| Great white shark, *Carcharodon carcharias* | species | [x] | [x] | [x] | [x] |
+| **Gulper sharks** (12 of 12) | | | | | |
+| Dwarf gulper shark, *Centrophorus atromarginatus* | species | [x] | [x] | [x] | [x] |
+| Gulper shark, *Centrophorus granulosus* | species | [x] | [x] | [x] | [x] |
+| Smallfin gulper shark, *Centrophorus moluccensis* | species | [x] | [x] | [x] | [x] |
+| Leafscale gulper shark, *Centrophorus squamosus* | species | [x] | [x] | [x] | [x] |
+| Mosaic gulper shark, *Centrophorus tessellatus* | species | [x] | [x] | [x] | [x] |
+| Little gulper shark, *Centrophorus uyato* | species | [x] | [x] | [x] | [x] |
+| Birdbeak dogfish, *Deania calceus* | species | [x] | [x] | [x] | [x] |
+| Rough longnose dogfish, *Deania hystricosa* | species | [x] | [x] | [x] | [x] |
+| Blackfin gulper shark, *Centrophorus isodon* | species | [x] | [x] | [x] | [x] |
+| Lowfin gulper shark, *Centrophorus lusitanicus* | species | [x] | [x] | [x] | [x] |
+| Arrowhead dogfish, *Deania profundorum* | species | [x] | [x] | [x] | [x] |
+| Longfin gulper shark, *Centrophorus longipinnis* | species | [x] | [x] | [ ] needs a dive at Papua New Guinea, Raja Ampat | [x] |
 | **Hammerheads** (4 of 4) | | | | | |
 | Scalloped hammerhead, *Sphyrna lewini* | species | [x] | [x] | [x] | [x] |
 | Great hammerhead, *Sphyrna mokarran* | species | [x] | [x] | [x] | [x] |
 | Winghead shark, *Eusphyra blochii* | species | [x] | [x] | [x] | [x] |
-| Smooth hammerhead, *Sphyrna zygaena* | species | [x] | [x] | [ ] needs a dive at Japan | [x] |
-| **Houndsharks** (6 of 12) | | | | | |
-| Banded houndshark, *Triakis scyllium* | species | [x] | [x] | [ ] needs a dive at Japan | [x] |
-| Ocellate topeshark, *Hemitriakis complicofasciata* | species | [x] | [x] | [ ] needs a dive at Japan | [x] |
-| Japanese topeshark, *Hemitriakis japanica* | species | [x] | [x] | [ ] needs a dive at Japan | [x] |
-| Blacktip tope, *Hypogaleus hyugaensis* | species | [x] | [x] | [ ] needs a dive at Japan | [x] |
-| Spotless smooth-hound, *Mustelus griseus* | species | [x] | [x] | [ ] needs a dive at Japan | [x] |
-| Starspotted smooth-hound, *Mustelus manazo* | species | [x] | [x] | [ ] needs a dive at Japan | [x] |
-| Sailback houndshark, *Gogolia filewoodi* | species | [ ] | [ ] | [ ] Papua New Guinea | [ ] |
-| Indonesian houndshark, *Hemitriakis indroyonoi* | species | [ ] | [ ] | [ ] Raja Ampat | [ ] |
-| Whitefin topeshark, *Hemitriakis leucoperiptera* | species | [ ] | [ ] | [ ] Philippines | [ ] |
-| Longnose houndshark, *Iago garricki* | species | [ ] | [ ] | [ ] Philippines, Papua New Guinea, Raja Ampat | [ ] |
-| Western spotted smoothhound, *Mustelus stevensi* | species | [ ] | [ ] | [ ] Raja Ampat | [ ] |
-| White-fin smooth-hound, *Mustelus widodoi* | species | [ ] | [ ] | [ ] Raja Ampat | [ ] |
+| Smooth hammerhead, *Sphyrna zygaena* | species | [x] | [x] | [x] | [x] |
+| **Houndsharks** (12 of 12) | | | | | |
+| Banded houndshark, *Triakis scyllium* | species | [x] | [x] | [x] | [x] |
+| Ocellate topeshark, *Hemitriakis complicofasciata* | species | [x] | [x] | [x] | [x] |
+| Japanese topeshark, *Hemitriakis japanica* | species | [x] | [x] | [x] | [x] |
+| Blacktip tope, *Hypogaleus hyugaensis* | species | [x] | [x] | [x] | [x] |
+| Spotless smooth-hound, *Mustelus griseus* | species | [x] | [x] | [x] | [x] |
+| Starspotted smooth-hound, *Mustelus manazo* | species | [x] | [x] | [x] | [x] |
+| Whitefin topeshark, *Hemitriakis leucoperiptera* | species | [x] | [x] | [x] | [x] |
+| Longnose houndshark, *Iago garricki* | species | [x] | [x] | [x] | [x] |
+| Sailback houndshark, *Gogolia filewoodi* | species | [x] | [x] | [x] | [x] |
+| Indonesian houndshark, *Hemitriakis indroyonoi* | species | [x] | [x] | [x] | [x] |
+| Western spotted smoothhound, *Mustelus stevensi* | species | [x] | [x] | [x] | [x] |
+| White-fin smooth-hound, *Mustelus widodoi* | species | [x] | [x] | [x] | [x] |
 | **Kitefin and cookiecutter sharks** (6 of 6) | | | | | |
 | Cookiecutter shark, *Isistius brasiliensis* | species | [x] | [x] | [x] | [x] |
 | Kitefin shark, *Dalatias licha* | species | [x] | [x] | [x] | [x] |
 | Pygmy shark, *Euprotomicrus bispinatus* | species | [x] | [x] | [x] | [x] |
-| Largetooth cookiecutter shark, *Isistius plutodus* | species | [x] | [x] | [ ] needs a dive at Japan | [x] |
-| Smalleye pygmy shark, *Squaliolus aliae* | species | [x] | [x] | [ ] needs a dive at Japan, Philippines | [x] |
-| Spined pygmy shark, *Squaliolus laticaudus* | species | [x] | [x] | [ ] needs a dive at Japan, Philippines | [x] |
-| **Lanternsharks** (9 of 12) | | | | | |
-| Blackbelly lanternshark, *Etmopterus lucifer* | species | [x] | [x] | [ ] its dive is planned | [x] |
-| Viper dogfish, *Trigonognathus kabeyai* | species | [x] | [x] | [ ] needs a dive at Japan | [x] |
-| Shorttail lanternshark, *Etmopterus brachyurus* | species | [x] | [x] | [ ] needs a dive at Japan, Philippines | [x] |
-| Smooth lanternshark, *Etmopterus pusillus* | species | [x] | [x] | [ ] needs a dive at Japan | [x] |
-| Rasptooth dogfish, *Etmopterus sheikoi* | species | [x] | [x] | [ ] needs a dive at Japan | [x] |
-| Splendid lanternshark, *Etmopterus splendidus* | species | [x] | [x] | [ ] needs a dive at Japan | [x] |
-| Bristled lanternshark, *Etmopterus unicolor* | species | [x] | [x] | [ ] needs a dive at Japan | [x] |
+| Largetooth cookiecutter shark, *Isistius plutodus* | species | [x] | [x] | [x] | [x] |
+| Smalleye pygmy shark, *Squaliolus aliae* | species | [x] | [x] | [x] | [x] |
+| Spined pygmy shark, *Squaliolus laticaudus* | species | [x] | [x] | [x] | [x] |
+| **Lanternsharks** (12 of 12) | | | | | |
+| Blackbelly lanternshark, *Etmopterus lucifer* | species | [x] | [x] | [x] | [x] |
+| Viper dogfish, *Trigonognathus kabeyai* | species | [x] | [x] | [x] | [x] |
+| Shorttail lanternshark, *Etmopterus brachyurus* | species | [x] | [x] | [x] | [x] |
+| Smooth lanternshark, *Etmopterus pusillus* | species | [x] | [x] | [x] | [x] |
+| Rasptooth dogfish, *Etmopterus sheikoi* | species | [x] | [x] | [x] | [x] |
+| Splendid lanternshark, *Etmopterus splendidus* | species | [x] | [x] | [x] | [x] |
+| Bristled lanternshark, *Etmopterus unicolor* | species | [x] | [x] | [x] | [x] |
 | Bareskin dogfish, *Centroscyllium kamoharai* | species | [x] | [x] | [ ] needs a dive at Japan | [x] |
-| Whitefin dogfish, *Centroscyllium ritteri* | species | [x] | [x] | [ ] needs a dive at Japan | [x] |
-| Blackmouth lanternshark, *Etmopterus evansi* | species | [ ] | [ ] | [ ] Papua New Guinea, Raja Ampat | [ ] |
-| Marsha's lanternshark, *Etmopterus marshae* | species | [ ] | [ ] | [ ] Philippines | [ ] |
-| Papuan lanternshark, *Etmopterus samadiae* | species | [ ] | [ ] | [ ] Papua New Guinea | [ ] |
+| Whitefin dogfish, *Centroscyllium ritteri* | species | [x] | [x] | [x] | [x] |
+| Marsha's lanternshark, *Etmopterus marshae* | species | [x] | [x] | [x] | [x] |
+| Blackmouth lanternshark, *Etmopterus evansi* | species | [x] | [x] | [ ] needs a dive at Papua New Guinea, Raja Ampat | [x] |
+| Papuan lanternshark, *Etmopterus samadiae* | species | [x] | [x] | [ ] needs a dive at Papua New Guinea | [x] |
 | **Lemon sharks** (1 of 1) | | | | | |
 | Sicklefin lemon shark, *Negaprion acutidens* | species | [x] | [x] | [x] | [x] |
 | **Mako sharks** (2 of 2) | | | | | |
@@ -155,95 +155,95 @@ Written by `python Tools/Creatures/kinds.py --list Docs/ANIMAL-CHECKLIST.md`; do
 | Whitetip reef shark, *Triaenodon obesus* | species | [x] | [x] | [x] | [x] |
 | Silvertip shark, *Carcharhinus albimarginatus* | species | [x] | [x] | [x] | [x] |
 | **Roughshark** (1 of 1) | | | | | |
-| Japanese roughshark, *Oxynotus japonicus* | species | [x] | [x] | [ ] needs a dive at Japan | [x] |
+| Japanese roughshark, *Oxynotus japonicus* | species | [x] | [x] | [x] | [x] |
 | **Salmon shark** (1 of 1) | | | | | |
-| Salmon shark, *Lamna ditropis* | species | [x] | [x] | [ ] needs a dive at Japan | [x] |
+| Salmon shark, *Lamna ditropis* | species | [x] | [x] | [x] | [x] |
 | **Sand tigers** (2 of 2) | | | | | |
-| Sand tiger shark, *Carcharias taurus* | species | [x] | [x] | [ ] needs a dive at Japan | [x] |
+| Sand tiger shark, *Carcharias taurus* | species | [x] | [x] | [x] | [x] |
 | Smalltooth sand tiger, *Odontaspis ferox* | species | [x] | [x] | [x] | [x] |
-| **Sawsharks** (1 of 2) | | | | | |
-| Japanese sawshark, *Pristiophorus japonicus* | species | [x] | [x] | [ ] needs a dive at Japan | [x] |
-| Lana's sawshark, *Pristiophorus lanae* | species | [ ] | [ ] | [ ] Philippines | [ ] |
+| **Sawsharks** (2 of 2) | | | | | |
+| Japanese sawshark, *Pristiophorus japonicus* | species | [x] | [x] | [x] | [x] |
+| Lana's sawshark, *Pristiophorus lanae* | species | [x] | [x] | [x] | [x] |
 | **Sleeper sharks** (6 of 6) | | | | | |
-| Pacific sleeper shark, *Somniosus pacificus* | species | [x] | [x] | [ ] needs a dive at Japan | [x] |
-| Portuguese dogfish, *Centroscymnus coelolepis* | species | [x] | [x] | [ ] needs a dive at Japan | [x] |
-| Roughskin dogfish, *Centroscymnus owstonii* | species | [x] | [x] | [ ] needs a dive at Japan, Raja Ampat | [x] |
-| Japanese velvet dogfish, *Scymnodon ichiharai* | species | [x] | [x] | [ ] needs a dive at Japan | [x] |
-| Frog shark, *Somniosus longus* | species | [x] | [x] | [ ] needs a dive at Japan | [x] |
-| Velvet dogfish, *Zameus squamulosus* | species | [x] | [x] | [ ] needs a dive at Japan | [x] |
-| **Small coastal sharks** (5 of 7) | | | | | |
+| Pacific sleeper shark, *Somniosus pacificus* | species | [x] | [x] | [x] | [x] |
+| Portuguese dogfish, *Centroscymnus coelolepis* | species | [x] | [x] | [x] | [x] |
+| Roughskin dogfish, *Centroscymnus owstonii* | species | [x] | [x] | [x] | [x] |
+| Japanese velvet dogfish, *Scymnodon ichiharai* | species | [x] | [x] | [x] | [x] |
+| Frog shark, *Somniosus longus* | species | [x] | [x] | [x] | [x] |
+| Velvet dogfish, *Zameus squamulosus* | species | [x] | [x] | [x] | [x] |
+| **Small coastal sharks** (7 of 7) | | | | | |
 | Grey sharpnose shark, *Rhizoprionodon oligolinx* | species | [x] | [x] | [x] | [x] |
 | Sliteye shark, *Loxodon macrorhinus* | species | [x] | [x] | [x] | [x] |
 | Milk shark, *Rhizoprionodon acutus* | species | [x] | [x] | [x] | [x] |
-| Spadenose shark, *Scoliodon laticaudus* | species | [x] | [x] | [ ] needs a dive at Japan, Raja Ampat | [x] |
+| Spadenose shark, *Scoliodon laticaudus* | species | [x] | [x] | [x] | [x] |
 | Pacific spadenose shark, *Scoliodon macrorhynchos* | species | [x] | [x] | [x] | [x] |
-| Borneo broadfin shark, *Lamiopsis tephrodes* | species | [ ] | [ ] | [ ] Raja Ampat | [ ] |
-| Australian sharpnose shark, *Rhizoprionodon taylori* | species | [ ] | [ ] | [ ] Papua New Guinea | [ ] |
-| **Spurdogs** (9 of 12) | | | | | |
+| Australian sharpnose shark, *Rhizoprionodon taylori* | species | [x] | [x] | [x] | [x] |
+| Borneo broadfin shark, *Lamiopsis tephrodes* | species | [x] | [x] | [x] | [x] |
+| **Spurdogs** (12 of 12) | | | | | |
 | Shortspine spurdog, *Squalus mitsukurii* | species | [x] | [x] | [x] | [x] |
-| Mandarin dogfish, *Cirrhigaleus barbifer* | species | [x] | [x] | [ ] needs a dive at Japan | [x] |
-| Longnose spurdog, *Squalus blainville* | species | [x] | [x] | [ ] its dive is planned | [x] |
-| Japanese shortnose spurdog, *Squalus brevirostris* | species | [x] | [x] | [ ] needs a dive at Japan | [x] |
-| Taiwan spurdog, *Squalus formosus* | species | [x] | [x] | [ ] needs a dive at Japan | [x] |
-| Japanese spurdog, *Squalus japonicus* | species | [x] | [x] | [ ] needs a dive at Japan, Philippines | [x] |
-| Shortnose spurdog, *Squalus megalops* | species | [x] | [x] | [ ] needs a dive at Japan, Papua New Guinea | [x] |
-| Shirai's spurdog, *Squalus shiraii* | species | [x] | [x] | [ ] needs a dive at Japan | [x] |
-| Pacific spiny dogfish, *Squalus suckleyi* | species | [x] | [x] | [ ] needs a dive at Japan | [x] |
-| Edmunds' spurdog, *Squalus edmundsi* | species | [ ] | [ ] | [ ] Raja Ampat | [ ] |
-| Indonesian shortsnout spurdog, *Squalus hemipinnis* | species | [ ] | [ ] | [ ] Raja Ampat | [ ] |
-| Philippines spurdog, *Squalus montalbani* | species | [ ] | [ ] | [ ] Philippines, Raja Ampat | [ ] |
-| **Swellsharks** (1 of 4) | | | | | |
-| Japanese swellshark, *Cephaloscyllium umbratile* | species | [x] | [x] | [ ] needs a dive at Japan | [x] |
-| Cook's swellshark, *Cephaloscyllium cooki* | species | [ ] | [ ] | [ ] Raja Ampat | [ ] |
-| Painted swellshark, *Cephaloscyllium pictum* | species | [ ] | [ ] | [ ] Raja Ampat | [ ] |
-| Stevens' swellshark, *Cephaloscyllium stevensi* | species | [ ] | [ ] | [ ] Papua New Guinea | [ ] |
+| Mandarin dogfish, *Cirrhigaleus barbifer* | species | [x] | [x] | [x] | [x] |
+| Longnose spurdog, *Squalus blainville* | species | [x] | [x] | [x] | [x] |
+| Japanese shortnose spurdog, *Squalus brevirostris* | species | [x] | [x] | [x] | [x] |
+| Taiwan spurdog, *Squalus formosus* | species | [x] | [x] | [x] | [x] |
+| Japanese spurdog, *Squalus japonicus* | species | [x] | [x] | [x] | [x] |
+| Shortnose spurdog, *Squalus megalops* | species | [x] | [x] | [x] | [x] |
+| Shirai's spurdog, *Squalus shiraii* | species | [x] | [x] | [x] | [x] |
+| Pacific spiny dogfish, *Squalus suckleyi* | species | [x] | [x] | [x] | [x] |
+| Philippines spurdog, *Squalus montalbani* | species | [x] | [x] | [x] | [x] |
+| Edmunds' spurdog, *Squalus edmundsi* | species | [x] | [x] | [ ] needs a dive at Raja Ampat | [x] |
+| Indonesian shortsnout spurdog, *Squalus hemipinnis* | species | [x] | [x] | [x] | [x] |
+| **Swellsharks** (4 of 4) | | | | | |
+| Japanese swellshark, *Cephaloscyllium umbratile* | species | [x] | [x] | [x] | [x] |
+| Stevens' swellshark, *Cephaloscyllium stevensi* | species | [x] | [x] | [ ] needs a dive at Papua New Guinea | [x] |
+| Cook's swellshark, *Cephaloscyllium cooki* | species | [x] | [x] | [ ] needs a dive at Raja Ampat | [x] |
+| Painted swellshark, *Cephaloscyllium pictum* | species | [x] | [x] | [ ] needs a dive at Raja Ampat | [x] |
 | **Thresher sharks** (3 of 3) | | | | | |
 | Pelagic thresher, *Alopias pelagicus* | species | [x] | [x] | [x] | [x] |
 | Bigeye thresher, *Alopias superciliosus* | species | [x] | [x] | [x] | [x] |
-| Common thresher, *Alopias vulpinus* | species | [x] | [x] | [ ] needs a dive at Japan | [x] |
+| Common thresher, *Alopias vulpinus* | species | [x] | [x] | [x] | [x] |
 | **Tiger shark** (1 of 1) | | | | | |
 | Tiger shark, *Galeocerdo cuvier* | species | [x] | [x] | [x] | [x] |
-| **Walking sharks** (4 of 9) | | | | | |
-| Raja Ampat epaulette shark, *Hemiscyllium freycineti* | species | [x] | [x] | [ ] needs a dive at Raja Ampat | [x] |
-| Papuan epaulette shark, *Hemiscyllium hallstromi* | species | [x] | [x] | [ ] needs a dive at Papua New Guinea | [x] |
-| Hooded carpetshark, *Hemiscyllium strahani* | species | [x] | [x] | [ ] needs a dive at Papua New Guinea | [x] |
-| Halmahera walking shark, *Hemiscyllium halmahera* | species | [x] | [x] | [ ] needs a dive at Raja Ampat | [x] |
-| Cenderawasih epaulette shark, *Hemiscyllium galei* | species | [ ] | [ ] | [ ] Raja Ampat | [ ] |
-| Triton epaulette shark, *Hemiscyllium henryi* | species | [ ] | [ ] | [ ] Raja Ampat | [ ] |
-| Leopard epaulette shark, *Hemiscyllium michaeli* | species | [ ] | [ ] | [ ] Papua New Guinea | [ ] |
-| Epaulette shark, *Hemiscyllium ocellatum* | species | [ ] | [ ] | [ ] Papua New Guinea, Raja Ampat | [ ] |
-| Speckled carpetshark, *Hemiscyllium trispeculare* | species | [ ] | [ ] | [ ] Papua New Guinea | [ ] |
-| **Weasel sharks** (2 of 4) | | | | | |
+| **Walking sharks** (9 of 9) | | | | | |
+| Raja Ampat epaulette shark, *Hemiscyllium freycineti* | species | [x] | [x] | [x] | [x] |
+| Papuan epaulette shark, *Hemiscyllium hallstromi* | species | [x] | [x] | [x] | [x] |
+| Hooded carpetshark, *Hemiscyllium strahani* | species | [x] | [x] | [x] | [x] |
+| Halmahera walking shark, *Hemiscyllium halmahera* | species | [x] | [x] | [x] | [x] |
+| Leopard epaulette shark, *Hemiscyllium michaeli* | species | [x] | [x] | [x] | [x] |
+| Epaulette shark, *Hemiscyllium ocellatum* | species | [x] | [x] | [x] | [x] |
+| Speckled carpetshark, *Hemiscyllium trispeculare* | species | [x] | [x] | [x] | [x] |
+| Cenderawasih epaulette shark, *Hemiscyllium galei* | species | [x] | [x] | [x] | [x] |
+| Triton epaulette shark, *Hemiscyllium henryi* | species | [x] | [x] | [x] | [x] |
+| **Weasel sharks** (4 of 4) | | | | | |
 | Sicklefin weasel shark, *Hemigaleus microstoma* | species | [x] | [x] | [x] | [x] |
-| Straight-tooth weasel shark, *Paragaleus tengi* | species | [x] | [x] | [ ] needs a dive at Japan | [x] |
-| Hooktooth shark, *Chaenogaleus macrostoma* | species | [ ] | [ ] | [ ] Raja Ampat | [ ] |
-| Snaggletooth shark, *Hemipristis elongata* | species | [ ] | [ ] | [ ] Philippines, Papua New Guinea | [ ] |
+| Straight-tooth weasel shark, *Paragaleus tengi* | species | [x] | [x] | [x] | [x] |
+| Snaggletooth shark, *Hemipristis elongata* | species | [x] | [x] | [x] | [x] |
+| Hooktooth shark, *Chaenogaleus macrostoma* | species | [x] | [x] | [x] | [x] |
 | **Whale shark** (1 of 1) | | | | | |
 | Whale shark, *Rhincodon typus* | species | [x] | [x] | [x] | [x] |
-| **Whaler sharks** (10 of 17) | | | | | |
+| **Whaler sharks** (17 of 17) | | | | | |
 | Oceanic whitetip shark, *Carcharhinus longimanus* | species | [x] | [x] | [x] | [x] |
 | Silky shark, *Carcharhinus falciformis* | species | [x] | [x] | [x] | [x] |
 | Galapagos shark, *Carcharhinus galapagensis* | species | [x] | [x] | [x] | [x] |
 | Blacktip shark, *Carcharhinus limbatus* | species | [x] | [x] | [x] | [x] |
 | Spinner shark, *Carcharhinus brevipinna* | species | [x] | [x] | [x] | [x] |
 | Sandbar shark, *Carcharhinus plumbeus* | species | [x] | [x] | [x] | [x] |
-| Dusky shark, *Carcharhinus obscurus* | species | [x] | [x] | [ ] needs a dive at Japan, Philippines | [x] |
-| Bronze whaler (copper shark), *Carcharhinus brachyurus* | species | [x] | [x] | [ ] needs a dive at Japan | [x] |
+| Dusky shark, *Carcharhinus obscurus* | species | [x] | [x] | [x] | [x] |
+| Bronze whaler (copper shark), *Carcharhinus brachyurus* | species | [x] | [x] | [x] | [x] |
 | Hardnose shark, *Carcharhinus macloti* | species | [x] | [x] | [x] | [x] |
 | Spot-tail shark, *Carcharhinus sorrah* | species | [x] | [x] | [x] | [x] |
-| Bignose shark, *Carcharhinus altimus* | species | [ ] | [ ] | [ ] Philippines | [ ] |
-| Graceful shark, *Carcharhinus amblyrhynchoides* | species | [ ] | [ ] | [ ] Philippines, Papua New Guinea, Raja Ampat | [ ] |
-| Borneo shark, *Carcharhinus borneensis* | species | [ ] | [ ] | [ ] Raja Ampat | [ ] |
-| Nervous shark, *Carcharhinus cautus* | species | [ ] | [ ] | [ ] Papua New Guinea, Raja Ampat | [ ] |
-| Pondicherry shark, *Carcharhinus hemiodon* | species | [ ] | [ ] | [ ] Philippines, Papua New Guinea, Raja Ampat | [ ] |
-| Blackspot shark, *Carcharhinus sealei* | species | [ ] | [ ] | [ ] Philippines, Papua New Guinea, Raja Ampat | [ ] |
-| Indonesian whaler shark, *Carcharhinus tjutjot* | species | [ ] | [ ] | [ ] Raja Ampat | [ ] |
-| **Wobbegongs** (2 of 5) | | | | | |
-| Tasselled wobbegong, *Eucrossorhinus dasypogon* | species | [x] | [x] | [ ] needs a dive at Papua New Guinea, Raja Ampat | [x] |
-| Japanese wobbegong, *Orectolobus japonicus* | species | [x] | [x] | [ ] needs a dive at Japan | [x] |
-| Indonesian wobbegong, *Orectolobus leptolineatus* | species | [ ] | [ ] | [ ] Raja Ampat | [ ] |
-| Ornate wobbegong, *Orectolobus ornatus* | species | [ ] | [ ] | [ ] Papua New Guinea | [ ] |
-| Northern wobbegong, *Orectolobus wardi* | species | [ ] | [ ] | [ ] Papua New Guinea | [ ] |
+| Bignose shark, *Carcharhinus altimus* | species | [x] | [x] | [x] | [x] |
+| Graceful shark, *Carcharhinus amblyrhynchoides* | species | [x] | [x] | [x] | [x] |
+| Pondicherry shark, *Carcharhinus hemiodon* | species | [x] | [x] | [x] | [x] |
+| Blackspot shark, *Carcharhinus sealei* | species | [x] | [x] | [x] | [x] |
+| Nervous shark, *Carcharhinus cautus* | species | [x] | [x] | [x] | [x] |
+| Borneo shark, *Carcharhinus borneensis* | species | [x] | [x] | [x] | [x] |
+| Indonesian whaler shark, *Carcharhinus tjutjot* | species | [x] | [x] | [x] | [x] |
+| **Wobbegongs** (5 of 5) | | | | | |
+| Tasselled wobbegong, *Eucrossorhinus dasypogon* | species | [x] | [x] | [x] | [x] |
+| Japanese wobbegong, *Orectolobus japonicus* | species | [x] | [x] | [x] | [x] |
+| Ornate wobbegong, *Orectolobus ornatus* | species | [x] | [x] | [x] | [x] |
+| Northern wobbegong, *Orectolobus wardi* | species | [x] | [x] | [x] | [x] |
+| Indonesian wobbegong, *Orectolobus leptolineatus* | species | [x] | [x] | [x] | [x] |
 | **Zebra shark** (1 of 1) | | | | | |
 | Zebra shark (Indo-Pacific leopard shark), *Stegostoma tigrinum* | species | [x] | [x] | [x] | [x] |
 
@@ -255,36 +255,36 @@ Written by `python Tools/Creatures/kinds.py --list Docs/ANIMAL-CHECKLIST.md`; do
 | Cuvier's beaked whale, *Ziphius cavirostris* | species | [x] | [x] | [x] | [x] |
 | Blainville's beaked whale, *Mesoplodon densirostris* | species | [x] | [x] | [x] | [x] |
 | Ginkgo-toothed beaked whale, *Mesoplodon ginkgodens* | species | [x] | [x] | [x] | [x] |
-| Deraniyagala's beaked whale, *Mesoplodon hotaula* | species | [x] | [x] | [ ] its dive is planned | [x] |
+| Deraniyagala's beaked whale, *Mesoplodon hotaula* | species | [x] | [x] | [x] | [x] |
 | Longman's beaked whale, *Indopacetus pacificus* | species | [x] | [x] | [x] | [x] |
-| Stejneger's beaked whale, *Mesoplodon stejnegeri* | species | [x] | [x] | [ ] needs a dive at Japan | [x] |
-| Hubbs' beaked whale, *Mesoplodon carlhubbsi* | species | [x] | [x] | [ ] needs a dive at Japan | [x] |
+| Stejneger's beaked whale, *Mesoplodon stejnegeri* | species | [x] | [x] | [x] | [x] |
+| Hubbs' beaked whale, *Mesoplodon carlhubbsi* | species | [x] | [x] | [x] | [x] |
 | **Blue whales** (2 of 2) | | | | | |
 | Pygmy blue whale, *Balaenoptera musculus brevicauda* | subspecies | [x] | [x] | [x] | [x] |
 | Blue whale, North Pacific, *Balaenoptera musculus musculus* | subspecies | [x] | [x] | [x] | [x] |
 | **Bryde's whales** (3 of 3) | | | | | |
 | Bryde's whale, *Balaenoptera edeni brydei* | subspecies | [x] | [x] | [x] | [x] |
-| Eden's whale, *Balaenoptera edeni edeni* | subspecies | [x] | [x] | [ ] needs a dive at Japan, Philippines | [x] |
+| Eden's whale, *Balaenoptera edeni edeni* | subspecies | [x] | [x] | [x] | [x] |
 | Omura's whale, *Balaenoptera omurai* | species | [x] | [x] | [x] | [x] |
 | **Fin whale** (1 of 1) | | | | | |
-| Fin whale, North Pacific, *Balaenoptera physalus velifera* | subspecies | [x] | [x] | [ ] needs a dive at Japan, Philippines | [x] |
+| Fin whale, North Pacific, *Balaenoptera physalus velifera* | subspecies | [x] | [x] | [x] | [x] |
 | **Giant beaked whales** (2 of 2) | | | | | |
-| Baird's beaked whale, *Berardius bairdii* | species | [x] | [x] | [ ] needs a dive at Japan | [x] |
-| Sato's beaked whale, *Berardius minimus* | species | [x] | [x] | [ ] needs a dive at Japan | [x] |
+| Baird's beaked whale, *Berardius bairdii* | species | [x] | [x] | [x] | [x] |
+| Sato's beaked whale, *Berardius minimus* | species | [x] | [x] | [x] | [x] |
 | **Gray whale** (1 of 1) | | | | | |
-| Gray whale, western North Pacific, *Eschrichtius robustus* | species | [x] | [x] | [ ] needs a dive at Japan | [x] |
+| Gray whale, western North Pacific, *Eschrichtius robustus* | species | [x] | [x] | [x] | [x] |
 | **Humpback whales** (1 of 1) | | | | | |
 | Humpback whale, *Megaptera novaeangliae* | species | [x] | [x] | [x] | [x] |
 | **Minke whales** (2 of 2) | | | | | |
-| Common minke whale, North Pacific, *Balaenoptera acutorostrata scammoni* | subspecies | [x] | [x] | [ ] needs a dive at Japan | [x] |
-| Dwarf minke whale, *Balaenoptera acutorostrata (dwarf form)* | regional form | [x] | [x] | [ ] needs a dive at Papua New Guinea | [x] |
+| Common minke whale, North Pacific, *Balaenoptera acutorostrata scammoni* | subspecies | [x] | [x] | [x] | [x] |
+| Dwarf minke whale, *Balaenoptera acutorostrata (dwarf form)* | regional form | [x] | [x] | [x] | [x] |
 | **Pygmy sperm whales** (2 of 2) | | | | | |
 | Pygmy sperm whale, *Kogia breviceps* | species | [x] | [x] | [x] | [x] |
 | Dwarf sperm whale, *Kogia sima* | species | [x] | [x] | [x] | [x] |
 | **Right whale** (1 of 1) | | | | | |
-| North Pacific right whale, *Eubalaena japonica* | species | [x] | [x] | [ ] needs a dive at Japan | [x] |
+| North Pacific right whale, *Eubalaena japonica* | species | [x] | [x] | [x] | [x] |
 | **Sei whale** (1 of 1) | | | | | |
-| Sei whale, *Balaenoptera borealis borealis* | subspecies | [x] | [x] | [ ] needs a dive at Japan | [x] |
+| Sei whale, *Balaenoptera borealis borealis* | subspecies | [x] | [x] | [x] | [x] |
 | **Sperm whale** (1 of 1) | | | | | |
 | Sperm whale, *Physeter macrocephalus* | species | [x] | [x] | [x] | [x] |
 
@@ -293,26 +293,26 @@ Written by `python Tools/Creatures/kinds.py --list Docs/ANIMAL-CHECKLIST.md`; do
 | Animal | Kind | Model | Log | Can be met | Facts checked |
 |---|---|---|---|---|---|
 | **Australian humpback dolphin** (1 of 1) | | | | | |
-| Australian humpback dolphin, *Sousa sahulensis* | species | [x] | [x] | [ ] needs a dive at Papua New Guinea, Raja Ampat | [x] |
+| Australian humpback dolphin, *Sousa sahulensis* | species | [x] | [x] | [x] | [x] |
 | **Bottlenose dolphins** (2 of 2) | | | | | |
 | Common bottlenose dolphin, *Tursiops truncatus* | species | [x] | [x] | [x] | [x] |
 | Indo-Pacific bottlenose dolphin, *Tursiops aduncus* | species | [x] | [x] | [x] | [x] |
 | **Common dolphins** (2 of 2) | | | | | |
-| Common dolphin, *Delphinus delphis delphis* | subspecies | [x] | [x] | [ ] needs a dive at Japan, Papua New Guinea, Philippines | [x] |
-| Indo-Pacific common dolphin, *Delphinus delphis tropicalis* | subspecies | [x] | [x] | [ ] needs a dive at Philippines | [x] |
+| Common dolphin, *Delphinus delphis delphis* | subspecies | [x] | [x] | [x] | [x] |
+| Indo-Pacific common dolphin, *Delphinus delphis tropicalis* | subspecies | [x] | [x] | [x] | [x] |
 | **Fraser's dolphin** (1 of 1) | | | | | |
 | Fraser's dolphin, *Lagenodelphis hosei* | species | [x] | [x] | [x] | [x] |
 | **Killer whales** (3 of 3) | | | | | |
 | Killer whale (orca), *Orcinus orca* | species | [x] | [x] | [x] | [x] |
-| Resident killer whale, *Orcinus orca ater* | subspecies | [x] | [x] | [ ] needs a dive at Japan | [x] |
-| Bigg's killer whale, *Orcinus orca rectipinnus* | subspecies | [x] | [x] | [ ] needs a dive at Japan | [x] |
+| Resident killer whale, *Orcinus orca ater* | subspecies | [x] | [x] | [x] | [x] |
+| Bigg's killer whale, *Orcinus orca rectipinnus* | subspecies | [x] | [x] | [x] | [x] |
 | **Northern right whale dolphin** (1 of 1) | | | | | |
-| Northern right whale dolphin, *Lissodelphis borealis* | species | [x] | [x] | [ ] needs a dive at Japan | [x] |
+| Northern right whale dolphin, *Lissodelphis borealis* | species | [x] | [x] | [x] | [x] |
 | **Pacific white-sided dolphin** (1 of 1) | | | | | |
-| Pacific white-sided dolphin, *Lagenorhynchus obliquidens* | species | [x] | [x] | [ ] needs a dive at Japan | [x] |
+| Pacific white-sided dolphin, *Lagenorhynchus obliquidens* | species | [x] | [x] | [x] | [x] |
 | **Pilot whales** (2 of 2) | | | | | |
 | Short-finned pilot whale, *Globicephala macrorhynchus* | species | [x] | [x] | [x] | [x] |
-| Short-finned pilot whale, northern 'Shiho' form, *Globicephala macrorhynchus (Shiho form)* | regional form | [x] | [x] | [ ] needs a dive at Japan | [x] |
+| Short-finned pilot whale, northern 'Shiho' form, *Globicephala macrorhynchus (Shiho form)* | regional form | [x] | [x] | [x] | [x] |
 | **Risso's dolphin** (1 of 1) | | | | | |
 | Risso's dolphin, *Grampus griseus* | species | [x] | [x] | [x] | [x] |
 | **Rough-toothed dolphin** (1 of 1) | | | | | |
@@ -323,10 +323,10 @@ Written by `python Tools/Creatures/kinds.py --list Docs/ANIMAL-CHECKLIST.md`; do
 | Melon-headed whale, *Peponocephala electra* | species | [x] | [x] | [x] | [x] |
 | **Snubfin dolphins** (2 of 2) | | | | | |
 | Irrawaddy dolphin, *Orcaella brevirostris* | species | [x] | [x] | [x] | [x] |
-| Australian snubfin dolphin, *Orcaella heinsohni* | species | [x] | [x] | [ ] needs a dive at Papua New Guinea | [x] |
+| Australian snubfin dolphin, *Orcaella heinsohni* | species | [x] | [x] | [x] | [x] |
 | **Spinner dolphins** (2 of 2) | | | | | |
 | Gray's spinner dolphin, *Stenella longirostris longirostris* | subspecies | [x] | [x] | [x] | [x] |
-| Dwarf spinner dolphin, *Stenella longirostris roseiventris* | subspecies | [x] | [x] | [ ] needs a dive at Papua New Guinea, Raja Ampat | [x] |
+| Dwarf spinner dolphin, *Stenella longirostris roseiventris* | subspecies | [x] | [x] | [x] | [x] |
 | **Spotted dolphin** (1 of 1) | | | | | |
 | Pantropical spotted dolphin, *Stenella attenuata attenuata* | subspecies | [x] | [x] | [x] | [x] |
 | **Striped dolphin** (1 of 1) | | | | | |
@@ -337,47 +337,57 @@ Written by `python Tools/Creatures/kinds.py --list Docs/ANIMAL-CHECKLIST.md`; do
 | Animal | Kind | Model | Log | Can be met | Facts checked |
 |---|---|---|---|---|---|
 | **Dall's porpoises** (2 of 2) | | | | | |
-| Dall's porpoise (dalli type), *Phocoenoides dalli dalli* | subspecies | [x] | [x] | [ ] needs a dive at Japan | [x] |
-| Dall's porpoise (truei type), *Phocoenoides dalli truei* | subspecies | [x] | [x] | [ ] needs a dive at Japan | [x] |
+| Dall's porpoise (dalli type), *Phocoenoides dalli dalli* | subspecies | [x] | [x] | [x] | [x] |
+| Dall's porpoise (truei type), *Phocoenoides dalli truei* | subspecies | [x] | [x] | [x] | [x] |
 | **Finless porpoises** (2 of 2) | | | | | |
-| East Asian finless porpoise (sunameri), *Neophocaena asiaeorientalis sunameri* | subspecies | [x] | [x] | [ ] needs a dive at Japan | [x] |
+| East Asian finless porpoise (sunameri), *Neophocaena asiaeorientalis sunameri* | subspecies | [x] | [x] | [x] | [x] |
 | Indo-Pacific finless porpoise, *Neophocaena phocaenoides* | species | [x] | [x] | [x] | [x] |
 | **Harbour porpoise, Pacific subspecies** (1 of 1) | | | | | |
-| Harbour porpoise, Pacific subspecies, *Phocoena phocoena vomerina* | subspecies | [x] | [x] | [ ] needs a dive at Japan | [x] |
+| Harbour porpoise, Pacific subspecies, *Phocoena phocoena vomerina* | subspecies | [x] | [x] | [x] | [x] |
 
-## Other sea animals: 42 made, 0 to make, 36 types
+## Other sea animals: 56 made, 0 to make, 43 types
 
 | Animal | Kind | Model | Log | Can be met | Facts checked |
 |---|---|---|---|---|---|
+| **Abyssal mud star** (1 of 1) | | | | | |
+| Abyssal mud star, *Eremicaster pacificus* | species | [x] | [x] | [x] | [x] |
 | **Abyssal squat lobster** (1 of 1) | | | | | |
-| Abyssal squat lobster, *Munidopsis albatrossae* | species | [x] | [x] | [ ] its dive is planned | [x] |
+| Abyssal squat lobster, *Munidopsis albatrossae* | species | [x] | [x] | [x] | [x] |
 | **Amphipods** (3 of 3) | | | | | |
-| Abyssal amphipod, *Eurythenes gryllus* | species | [x] | [x] | [ ] its dive is planned | [x] |
-| Hadal amphipod, *Hirondellea gigas* | species | [x] | [x] | [ ] its dive is planned | [x] |
-| Supergiant amphipod, *Alicella gigantea* | species | [x] | [x] | [ ] its dive is planned | [x] |
-| **Anglerfish** (2 of 2) | | | | | |
+| Abyssal amphipod, *Eurythenes gryllus* | species | [x] | [x] | [x] | [x] |
+| Hadal amphipod, *Hirondellea gigas* | species | [x] | [x] | [x] | [x] |
+| Supergiant amphipod, *Alicella gigantea* | species | [x] | [x] | [x] | [x] |
+| **Anglerfish** (3 of 3) | | | | | |
 | Humpback anglerfish (black seadevil), *Melanocetus johnsonii* | species | [x] | [x] | [x] | [x] |
 | Murray's abyssal anglerfish, *Melanocetus murrayi* | species | [x] | [x] | [x] | [x] |
-| **Bassozetus cusk eel** (1 of 1) | | | | | |
-| Bassozetus cusk eel, *Bassozetus normalis* | species | [x] | [x] | [ ] its dive is planned | [x] |
+| Krøyer's deep-sea anglerfish, *Ceratias holboelli* | species | [x] | [x] | [x] | [x] |
 | **Bigeye tuna** (1 of 1) | | | | | |
 | Bigeye tuna, *Thunnus obesus* | species | [x] | [x] | [x] | [x] |
 | **Bigfin squid** (1 of 1) | | | | | |
-| Bigfin squid, *Magnapinna (genus)* | species | [x] | [x] | [ ] its dive is planned | [x] |
+| Bigfin squid, *Magnapinna (genus)* | species | [x] | [x] | [x] | [x] |
 | **Black dragonfish (ribbon sawtail fish)** (1 of 1) | | | | | |
 | Black dragonfish (ribbon sawtail fish), *Idiacanthus fasciola* | species | [x] | [x] | [x] | [x] |
+| **Black vent snail** (1 of 1) | | | | | |
+| Black vent snail, *Ifremeria nautilei* | species | [x] | [x] | [x] | [x] |
 | **Chambered nautilus** (1 of 1) | | | | | |
-| Chambered nautilus, *Nautilus pompilius* | species | [x] | [x] | [ ] needs a dive at Papua New Guinea, Philippines, Raja Ampat | [x] |
+| Chambered nautilus, *Nautilus pompilius* | species | [x] | [x] | [x] | [x] |
 | **Clown anemonefish** (1 of 1) | | | | | |
 | Clown anemonefish, *Amphiprion ocellaris* | species | [x] | [x] | [x] | [x] |
 | **Common fangtooth** (1 of 1) | | | | | |
 | Common fangtooth, *Anoplogaster cornuta* | species | [x] | [x] | [x] | [x] |
+| **Cusk eels** (4 of 4) | | | | | |
+| Bassozetus cusk eel, *Bassozetus normalis* | species | [x] | [x] | [x] | [x] |
+| Faceless cusk, *Typhlonus nasus* | species | [x] | [ ] | [x] | [x] |
+| Galathea cusk eel, *Abyssobrotula galatheae* | species | [x] | [ ] | [x] | [x] |
+| Bony-eared assfish, *Acanthonus armatus* | species | [x] | [ ] | [x] | [x] |
 | **Deep-sea prawn** (1 of 1) | | | | | |
-| Deep-sea prawn, *Benthesicymus crenatus* | species | [x] | [x] | [ ] its dive is planned | [x] |
+| Deep-sea prawn, *Benthesicymus crenatus* | species | [x] | [x] | [x] | [x] |
+| **Deep-water arrowtooth eel** (1 of 1) | | | | | |
+| Deep-water arrowtooth eel, *Histiobranchus bathybius* | species | [x] | [ ] | [x] | [x] |
 | **Dumbo octopus** (1 of 1) | | | | | |
-| Dumbo octopus, *Grimpoteuthis (genus)* | species | [x] | [x] | [ ] its dive is planned | [x] |
+| Dumbo octopus, *Grimpoteuthis (genus)* | species | [x] | [x] | [x] | [x] |
 | **Endo's anglerfish** (1 of 1) | | | | | |
-| Endo's anglerfish, *Lophiodes endoi* | species | [x] | [x] | [ ] needs a dive at Japan, Philippines | [x] |
+| Endo's anglerfish, *Lophiodes endoi* | species | [x] | [x] | [x] | [x] |
 | **Giant isopod** (1 of 1) | | | | | |
 | Giant isopod, *Bathynomus (western Pacific species such as B. doederleini, B. kensleyi, B. jamesi)* | species | [x] | [x] | [x] | [x] |
 | **Giant squid** (1 of 1) | | | | | |
@@ -385,46 +395,57 @@ Written by `python Tools/Creatures/kinds.py --list Docs/ANIMAL-CHECKLIST.md`; do
 | **Green sea turtle** (1 of 1) | | | | | |
 | Green sea turtle, *Chelonia mydas* | species | [x] | [x] | [x] | [x] |
 | **Grenadiers** (2 of 2) | | | | | |
-| Rough abyssal grenadier, *Coryphaenoides yaquinae* | species | [x] | [x] | [ ] its dive is planned | [x] |
-| Abyssal grenadier, *Coryphaenoides armatus* | species | [x] | [x] | [ ] its dive is planned | [x] |
+| Rough abyssal grenadier, *Coryphaenoides yaquinae* | species | [x] | [x] | [x] | [x] |
+| Abyssal grenadier, *Coryphaenoides armatus* | species | [x] | [x] | [x] | [x] |
 | **Gulper eel (pelican eel)** (1 of 1) | | | | | |
 | Gulper eel (pelican eel), *Eurypharynx pelecanoides* | species | [x] | [x] | [x] | [x] |
+| **Highfin lizardfish** (1 of 1) | | | | | |
+| Highfin lizardfish, *Bathysaurus mollis* | species | [x] | [ ] | [x] | [x] |
 | **Humphead wrasse** (1 of 1) | | | | | |
 | Humphead wrasse, *Cheilinus undulatus* | species | [x] | [x] | [x] | [x] |
 | **Indonesian coelacanth** (1 of 1) | | | | | |
-| Indonesian coelacanth, *Latimeria menadoensis* | species | [x] | [x] | [ ] needs a dive at Raja Ampat | [x] |
+| Indonesian coelacanth, *Latimeria menadoensis* | species | [x] | [x] | [x] | [x] |
 | **Japanese spider crab** (1 of 1) | | | | | |
-| Japanese spider crab, *Macrocheira kaempferi* | species | [x] | [x] | [ ] needs a dive at Japan | [x] |
+| Japanese spider crab, *Macrocheira kaempferi* | species | [x] | [x] | [x] | [x] |
 | **Lanternfish** (2 of 2) | | | | | |
 | Parr's lanternfish, *Diaphus parri* | species | [x] | [x] | [x] | [x] |
-| Japanese lanternfish, *Diaphus watasei* | species | [x] | [x] | [ ] needs a dive at Japan, Philippines | [x] |
+| Japanese lanternfish, *Diaphus watasei* | species | [x] | [x] | [x] | [x] |
 | **Moon jellyfish** (1 of 1) | | | | | |
 | Moon jellyfish, *Aurelia (species complex; A. coerulea around Japan)* | species | [x] | [x] | [x] | [x] |
 | **Pacific hatchetfish** (1 of 1) | | | | | |
 | Pacific hatchetfish, *Argyropelecus affinis* | species | [x] | [x] | [x] | [x] |
 | **Pricklefish** (1 of 1) | | | | | |
-| Pricklefish, *Acanthochaenus luetkenii* | species | [x] | [x] | [ ] its dive is planned | [x] |
+| Pricklefish, *Acanthochaenus luetkenii* | species | [x] | [x] | [x] | [x] |
 | **Reef manta ray** (1 of 1) | | | | | |
 | Reef manta ray, *Mobula alfredi* | species | [x] | [x] | [x] | [x] |
 | **Sea pig** (1 of 1) | | | | | |
-| Sea pig, *Scotoplanes globosa* | species | [x] | [x] | [ ] its dive is planned | [x] |
+| Sea pig, *Scotoplanes globosa* | species | [x] | [x] | [x] | [x] |
 | **Sloane's viperfish** (1 of 1) | | | | | |
 | Sloane's viperfish, *Chauliodus sloani* | species | [x] | [x] | [x] | [x] |
-| **Snailfish** (2 of 2) | | | | | |
-| Mariana snailfish, *Pseudoliparis swirei* | species | [x] | [x] | [ ] its dive is planned | [x] |
+| **Snailfish** (3 of 3) | | | | | |
+| Mariana snailfish, *Pseudoliparis swirei* | species | [x] | [x] | [x] | [x] |
 | Japan Trench snailfish, *Pseudoliparis belyaevi* | species | [x] | [x] | [ ] needs a dive at Japan | [x] |
+| Ethereal snailfish, *Liparidae (not yet named)* | species | [x] | [ ] | [x] | [x] |
+| **Spiderfishes** (3 of 3) | | | | | |
+| Abyssal spiderfish, *Bathypterois longipes* | species | [x] | [ ] | [x] | [x] |
+| Tripodfish, *Bathypterois grallator* | species | [x] | [ ] | [x] | [x] |
+| Grideye fish, *Ipnops meadi* | species | [x] | [ ] | [x] | [x] |
+| **Swimming sea cucumber** (1 of 1) | | | | | |
+| Swimming sea cucumber, *Enypniastes eximia* | species | [x] | [ ] | [x] | [x] |
 | **Trench jellyfish** (1 of 1) | | | | | |
-| Trench jellyfish, *Ulmaridae (family)* | species | [x] | [x] | [ ] its dive is planned | [x] |
+| Trench jellyfish, *Ulmaridae (family)* | species | [x] | [x] | [x] | [x] |
+| **Trench leviathan** (1 of 1) | | | | | |
+| Trench leviathan, *not a real species* | species | [x] | [x] | [x] | [x] |
 | **Trench sea cucumber** (1 of 1) | | | | | |
-| Trench sea cucumber, *Elpidiidae (family)* | species | [x] | [x] | [ ] its dive is planned | [x] |
+| Trench sea cucumber, *Elpidiidae (family)* | species | [x] | [x] | [x] | [x] |
 | **Vampire squid** (1 of 1) | | | | | |
 | Vampire squid, *Vampyroteuthis infernalis* | species | [x] | [x] | [x] | [x] |
 | **Vent mussel** (1 of 1) | | | | | |
-| Vent mussel, *Bathymodiolus septemdierum* | species | [x] | [x] | [ ] its dive is planned | [x] |
+| Vent mussel, *Bathymodiolus septemdierum* | species | [x] | [x] | [x] | [x] |
 | **Vent shrimp** (1 of 1) | | | | | |
-| Vent shrimp, *Rimicaris loihi* | species | [x] | [x] | [ ] its dive is planned | [x] |
+| Vent shrimp, *Rimicaris loihi* | species | [x] | [x] | [x] | [x] |
 | **Xenophyophore** (1 of 1) | | | | | |
-| Xenophyophore, *Syringammina (genus)* | species | [x] | [x] | [ ] its dive is planned | [x] |
+| Xenophyophore, *Syringammina (genus)* | species | [x] | [x] | [x] | [x] |
 | **Yellow and blueback fusilier** (1 of 1) | | | | | |
 | Yellow and blueback fusilier, *Caesio teres* | species | [x] | [x] | [x] | [x] |
 

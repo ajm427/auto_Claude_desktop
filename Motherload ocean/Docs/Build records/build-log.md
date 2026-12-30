@@ -355,7 +355,7 @@ The owner asked to keep building. Restore points: `Restore/2026-12-25-before-ree
 
 
 ## 2026-12-25, 7:30 to 7:40 AM Detroit: new look for the map, menus, shops and readouts (asked for by the owner, done on Fable)
-**One shared style:** `Assets/Ocean/Scripts/Ui.cs`. Every screen now draws with it, so a change there changes them all. It has dark glass panels with a brass edge and a shadow, a serif face for names and a plain face for figures, brass buttons, key caps for the hints (`Ui.Keys(middle, y, "E|dive", "M|map")`), a coin for money, bars, and dark patches behind words that lie over the game. All pictures are drawn in code; there are no image files. Screens are still laid out for a window 720 high.
+**One shared style:** `Assets/Ocean/Scripts/Ui.cs`. Every screen now draws with it, so a change there changes them all. It has dark glass panels with a brass edge and a shadow, a serif face for names and a plain face for figures, brass buttons, key caps for the hints (`Ui.Keys(middle, y, (message left out))`), a coin for money, bars, and dark patches behind words that lie over the game. All pictures are drawn in code; there are no image files. Screens are still laid out for a window 720 high.
 
 **What changed, screen by screen:** the map is in a frame and has tabs; the shop groups its goods under headings (your ore, diving gear, boats; submarines, parts, gadgets) and shows what you can't afford in dull red; pause and "your look" are panels with brass buttons; in the boat the top left shows where you are heading and the top right the clock, money and a bar for the hold; under water there is a big depth figure with bars for air, health and the bag; the submarine's dials sit on a dark patch. Every key hint is a row of key caps.
 
@@ -543,11 +543,11 @@ Tests: `Sleep` (16 checks), `Crew` (15), `DayShot` (pictures), and the travel te
 - Build 10:40 PM: adds the first recorded transmission and the ferry fare fix. This is the build the owner first played.
 
 ## 2026-12-25, late evening: making it playable (the owner's notes at 10:43, 10:46 and 10:48 PM)
-The owner played the 10:40 PM build: lost at the start, could not leave the boat, no mouse look, the menus overwhelm, (message left out). He asked for this before anything else. Then: start washed up on shore with someone asking if you are okay; docks and walk-in shops at every place; roomier boats you can walk around on, in the opening scene too; a map (message left out), with modes, 2D and 3D, nothing overlapping, tick boxes to show and hide things.
+The owner played the 10:40 PM build: lost at the start, could not leave the boat, no mouse look, the menus overwhelm, (message left out), with modes, 2D and 3D, nothing overlapping, tick boxes to show and hide things.
 - MouseLook.cs: Delta in degrees a frame; locks the pointer in the built game unless a menu is up. In the Editor it needs the right button. Checks set MouseLook.Fake.
 - BoatCamera: the mouse swings the camera round the boat; it drifts back behind after 4 s while moving.
-- Ashore.cs now also serves the home island (a second Ashore, `shop.home`): ground follows the islet's dome, desks have a kind ("" counter, "terminal", "talk"). `Shop.walkHome` is true only in the built game, so the 26 older checks still open the home terminal from the boat with E. It is reset at every play start: a check that turned it on once left it on and broke the home shop checks in a full run.
-- Guide.cs: Tevita (the fourth friend from the Kaimana, also washed up; the story doc does not have this yet) wakes the player on the beach, six lines, then a "NEXT ..." chip at the top walks them through boat, reef, dive, ore, home and first sale. Step in player.relics["Guide"]; absent means done. Starts by itself only for a new saved game in the built game.
+- Ashore.cs now also serves the home island (a second Ashore, `shop.home`): ground follows the islet's dome, desks have a kind ((message left out)). `Shop.walkHome` is true only in the built game, so the 26 older checks still open the home terminal from the boat with E. It is reset at every play start: a check that turned it on once left it on and broke the home shop checks in a full run.
+- Guide.cs: Tevita (the fourth friend from the Kaimana, also washed up; the story doc does not have this yet) wakes the player on the beach, six lines, then a (message left out)]; absent means done. Starts by itself only for a new saved game in the built game.
 - Title.cs: Continue, New game, Quit, in the built game only. An old save skips the new start unless New game is picked.
 - The terminal at home shows only "Your ore" before the first sale, four tabs before the first purchase, then everything (Shop.OpenHome).
 - Lantern Reef moved in Data/places.csv from 5 km to 451 m off the dock (142.90276, 10.003015), as an atoll's outer reef lies. SpeedBoat's timed run now starts 300 m out.
@@ -647,13 +647,13 @@ Restore points: `Restore/2026-12-27-before-zone-words` and `-before-food-screen`
 
 **Zone words (week plan, night 1).** `Zones.cs` names the zone for a depth from `zones.csv` (new column `science_name`; no numbers changed). A line belongs to the zone below it (200 m is the Twilight Zone), but gear rated exactly to a line does not open the zone below (the 1,000 m suit reaches the Twilight Zone). The zone stands beside the depth on every dive, with a banner on crossing a line, silent if the same line was crossed in the last ten seconds. Shops: tanks, suits, hulls and submarines say the zone they reach; boats say which zones' dive sites they are good for (`boat_needed`). Map: zone on every dive site and wreck, tick boxes by zone; a wreck seen only from afar stays a "?" whatever is ticked, so its depth is not given away. Ship's log: deepest dive and deepest zone (saved as `deepest`), a line the first time in each zone. Check `ZoneWords`.
 - Lantern Reef's floor ends at 200 m, so in play nobody crosses a line yet. The check swims the crossings in open water. Night 3's dive site is the first where a player sees the banner.
-- Trawler and bigger say "the Sunlight Zone to the Trenches", because `dive_sites.csv` gives Challenger Deep to the trawler. The map already named Challenger Deep and its depth.
+- Trawler and bigger say (message left out), because `dive_sites.csv` gives Challenger Deep to the trawler. The map already named Challenger Deep and its depth.
 
-**Dials (the owner: (message left out)).** The marks and needles were turned with `GUIUtility.RotateAroundPivot`, whose pivot is in screen pixels, so they left their dials on any window taller than 720. `Gauge.cs` turns them inside the layout instead: lit band, red band for danger, needle that swings to its place, a second line under each reading ((message left out)), a gold notch at the deepest of the dive, a red glow in trouble. Check `Dials` finds each needle in the screenshot. The guide's NEXT line moves below the dials under water, and the small map on the boat screen sits above the row of keys, which it overlapped on a 16:9 screen.
+**Dials (the owner: (message left out)), a gold notch at the deepest of the dive, a red glow in trouble. Check `Dials` finds each needle in the screenshot. The guide's NEXT line moves below the dials under water, and the small map on the boat screen sits above the row of keys, which it overlapped on a 16:9 screen.
 
 **Food and water screen (the owner: (message left out)).** Prompt in `Docs/Prompts/food-and-water-screen.md`; `Stores.cs`. P in the boat, on deck and on foot; E at a galley. Verdict (will the stores last the trip), a tank and a locker with their true levels, fishing line, cooking (at the galley only), the nearest place that sells, and Lately (`Player.larder`, saved). Gone from the ship's log: food, water, fish on the line, cooking. No prices or amounts changed. Check `StoresScreen`; `Galley` changed to match. L still works the line, but its key hint gave its place to P.
 
-**Seen in passing:** boat shops away from home said trips like "326:07 to the reef", because the sum measured from the scene's moving zero (fixed later the same night, `GameData.FromHome`). Not fixed: taking a smaller parked boat keeps stores past her room ("200 of 20 litres"). `Tools/economy_sim.py` would write `zones.csv` without the new column if run again.
+**Seen in passing:** boat shops away from home said trips like (message left out)). `Tools/economy_sim.py` would write `zones.csv` without the new column if run again.
 
 ## 2026-12-27, 2:51 to 3:00 AM Detroit: two new ports, hands and a jump, galley doors and log desks
 The owner, about 2:33 AM: (message left out). Restore points: `Restore/2026-12-27-before-new-ports` and `-before-hands`.
@@ -969,3 +969,174 @@ open water, whole sea Please start no test run or build until it says it is free
 
 
 **Unity free (project thread)**, 2026-12-28, 11:53 PM.
+
+
+## 2026-12-29, 12:17 PM: Unity in use by queue build
+Mariana vents and the Midnight Zone (queue 2.1, Night 4) Please start no test run or build until it says it is free below.
+
+**Mariana vents and the Midnight Zone (queue build session, Dec 29, about 12:15 to 12:50 PM).** Queue 2.1 and Night 4. Dive site on the west-southwest flank of Esmeralda Bank, a real active volcano about 60 km from the Saipan port (depths from NOAA ETOPO 2022, shortened from about 29 km and cut into benches: ESTIMATED; chimneys like these are recorded at other Mariana sites, not at this one). New: `Plume.cs`, `ReefVents.cs`, `Lure.cs`, `Smoke.shader`, Kroyer's deep-sea anglerfish (Blender generator), the gold-rush strongbox (`Tools/Models/strongbox.py`). Heat shields now work.
+Also, asked by the owner the same day: boat engine upgrades (`BoatParts.cs`, `boat_parts.csv`; PROPOSED numbers), cut scene emails (`SceneMail.cs`, `scene_emails.csv`), the NEXT line beside the dials under water.
+Passed: MarianaVents, ZoneMidnight, Engine, SceneMails, DeepSite (all six sites), Emporium, Story, Wildlife, Fuel. All four new checks are in `all.ps1`. Restore: `Restore/2026-12-29-before-mariana-vents`.
+**The 2 AM run did nothing on Dec 28 and Dec 29:** its first PowerShell command waited for a permission that nobody was awake to give, and was cut off at 3:01 AM. The owner has to change that task's permission setting.
+Built, 0 errors, 1,325 MB; the built game's two self-tests ran through. Not played by hand. The full all.ps1 was not run (last: Dec 27, 11:28 PM).
+
+
+**Unity free (queue build)**, 2026-12-29, 12:50 PM.
+
+
+## 2026-12-29, 1:12 PM: Unity in use by queue build
+Toto Island lava (the owner, Dec 29) Please start no test run or build until it says it is free below.
+
+**Lava on Toto Island (queue build session, Dec 29, about 1:15 to 1:35 PM).** the owner: (message left out), after the looks of the store packs (message left out) and (message left out) (looked at on the store's pages only; nothing bought, downloaded or copied). New: `Lava.cs`, `Data/lava.csv`, shaders `Lava`, `Ember`, `Blast`, `Ring` in `Resources/Shaders`; one hook in `Island.Walk` and `Island.Clear`. A lake in the crater, two rivers to the sea, fountains with a fire-lit cloud and a pressure wave, sparks, steam at the sea, no trees in the lava, nobody can walk into it. Restore: `Restore/2026-12-29-before-lava`. Passed: LavaToto. IslandToto gave low frame rates while six builders were using the PC: to be measured again. The owner on the pictures: fire and lava good, the ground and rock are what look poor. `Templates/README.md` started for reuse in later games.
+
+
+**Unity free (queue build)**, 2026-12-29, 1:29 PM.
+
+
+## 2026-12-29, 1:30 PM: Unity in use by graphics
+rock and terrain Please start no test run or build until it says it is free below.
+
+**Rock and terrain from photographs (graphics session, Dec 29, about 1:30 to 2:10 PM).** the owner, comparing Toto Island with the store pack (message left out): (message left out) The technique of those tools was rebuilt from general knowledge of them; no store page was opened this session, nothing was bought, and nothing was copied from a pack.
+New: `Shaders/Terrain.hlsl` (the template: photograph sets packed two pictures a layer, rock along three axes, four sizes of each photograph by distance, two lays so a crack is not seen beside itself, mixing by height, hollows darkened, a small highlight). `IslandGround.shader` written again on it with five layers: sand, grass, leaf litter, rock, ash or scree. The sine "layers" stripes on Toto's cone are gone. `Island.Maps` (Island.cs) now writes the kinds of ground and the facing of the ground into three pictures the shader reads per pixel, so the far, coarse grades of the ground and every 96 m piece are drawn alike (before, colour and light came from the mesh corners and were coarse far off). A volcano (an island with dark sand) gets black rock and ash; the others the same rock photograph in a pale colour. `IslandPlant.shader`: boulders, slabs and stacks wear the rock photograph in the island's rock colour. `OceanModels.Packed` and `OceanModels.Terrain` (editor), `AgentScripts/PackTerrain.cs` (packs the sets, about 25 s the first time; a scene rebuild does it too), `AgentScripts/RockLook.cs` (pictures `Screenshots/rock-<island>-*.png`, and the frame rate of old and new turn about). The old shader is kept for that comparison only, as `Shaders/Old/IslandGroundOld.shader` (hidden, in no build). Write-up: `Templates/README.md`, "Rock and terrain".
+Downloaded (Poly Haven, CC0, 2k JPG, 18 files, 48,176,268 bytes, into `Tools/Downloads/polyhaven-rock-terrain-2026-12-29`, copied into `Game/Assets/Ocean/Textures/PolyHaven`): dark_rock, rock_ground, forrest_ground_01, forest_leaves_03 (each diff, nor_gl, arm, disp) and arm and disp of coast_sand_01. Also 24 small preview pictures of candidate sets, looked at and left in the session's temp folder, not in the project. Made from them: ten packed pictures in `Textures/Terrain` (109 MB of PNG; the build grew from 1,325 to 1,379 MB).
+Passed, each in its own play session: LavaToto ALL PASSED; IslandRoute ALL PASSED; Islands ALL PASSED; IslandToto failed only its known line (the dive reached 3.3 m, 3.5 wanted), frame rates there 93 from the boat, 101 on the pier, 112 at the lookout, 89 under water. RockLook ALL PASSED on Toto, Lookout and Bunaken. Frame rate, old shader and new turn about in the same minute, the game's view and a second 1600 x 900 view both drawn, new / old: Toto rock from 100 m 79.2 / 79.3, cliff 77.2 / 76.9, from the sea 79.6 / 79.8, beach 78.5 / 78.4; Lookout 67.7 / 71.8, 81.3 / 82.1, 87.4 / 87.6, 85.4 / 86.7; Bunaken 78.8 / 82.0, 80.5 / 81.2, 83.6 / 82.3, 77.2 / 81.8. Worst 94%, and repeat runs of the same view differ by about 5%. The editor ran at about 80 whichever shader was on, so something other than the ground sets its pace there; the built game was not measured view by view.
+Built, 0 errors, 1,379 MB; the built game's two self-tests ran through. Not played by hand; the islands were not looked at in the built game. IslandBunaken and the full all.ps1 were not run.
+Not done: the boulder, slab and stack meshes were not reshaped (they are the same smooth lumps, now in rock); `Triplanar.shader` (port cliffs) was left as it was; the pale green boxes on grass are the far grade of the scrub and fern models, not ground, and were left. Short of the pack: no overhangs or broken edges (the ground is a height map with a post every 2 m), relief is light only, grass is a picture.
+Restore: `Restore/2026-12-29-before-rock-terrain` (the shaders, Island.cs, BuildRowing.cs, OceanModels.cs, the READMEs, and the six lava pictures as they were). To go back: copy those files over, delete `Shaders/Terrain.hlsl`, `Shaders/Old` and `Textures/Terrain`.
+
+
+**Unity free (graphics)**, 2026-12-29, 2:07 PM.
+
+
+## 2026-12-29, 2:08 PM: Unity in use by queue build
+Installing dive sites, Abyss, Sunlight, 62 sharks, graphics settings Please start no test run or build until it says it is free below.
+
+**Ten jobs in at once (queue build session, Dec 29, 2:10 to 2:45 PM).** Marshall deep plain with the Abyss; New Guinea vent field; Micronesia wreck slope with the San Francisco Maru; Raja Ampat and Manado; the Sunlight Zone; DeepOre in two halves; graphics settings (Esc, Graphics); 62 sharks, a mud star and a vent snail. 339 animals in 143 types.
+Mended after looking at the pictures and the first runs: (1) sea animals seen from above the water were drawn black (`Creature.shader`: no water to look through counts as air); (2) animals near the surface could swim up into the air, dolphins stood 5 m above the sea (`Life.Steer` has a lid now); (3) no silt cloud when a submarine lands on a ship's deck (`SiltDown.Landed`); (4) deep sites with a ship get wider ground in front for the far view (`ReefBerth`, `ReefDeep.AcrossBroad`); (5) the first look of each ore used up the numbers that lay the ore, so a first dive was laid otherwise than later ones (`ReefOre.Look` has its own numbers). Faults of the checks: WreckSlope swam up under the tween deck; DeepOre called FromRow with one argument too few; NewGuineaVents took a picture before the ground was made.
+Passed, last run of each: DeepPlain, ZoneAbyss, ZoneSunlight, NewGuineaVents, WreckSlope, RajaManado, GraphicsPage, WildKinds, DeepSite 1 to 4, DeepOre, DeepOre2, ControlsPage, Wildlife+Reef. After the lid (2) only ZoneSunlight and Wildlife were run again. DeepSite once read 46 pictures a second at Sagami Bay while the PC was busy, and passed with it quiet.
+Speed (Logs/perf.txt; in the editor, RX 5700 XT, 2055 x 865, nothing else running), at High: Toto pier 87, Japan port 86, Lantern Reef 134, Mariana vents 104 a second; slowest single pictures 54 to 73. Low to Ultra differ little here: neither processor (6 to 10 ms) nor card (4 to 9 ms) is the limit, so the presets still have to be tried on a weaker PC.
+Not run: the full all.ps1 (last Dec 27, 11:28 PM: due), the opaque-texture test. Nothing played by hand. Restore: `Restore/2026-12-29-before-sites-wave`.
+
+Built after this: 0 errors, 1,554 MB; both self-tests of the built game ran through, 143 pictures a second under water. The full all.ps1 was started right after, by the same session.
+
+**Full all.ps1, Dec 29, 2:45 to 4:00 PM: did NOT all pass.** 11 checks failed; rerun each alone about 4:05: LavaToto, NewGuineaVents, SpeedBoat, WreckHatch and ZoneMidnight passed. Still failing: DeepFast (lands 3 m above a 4,000 m floor), DeepSite3 (Micronesia: rests at 795.5 m, floor 800 m), GraphicsPage (null error in Dive.End; all.ps1 ran it without -Reef, now added, not rerun), Walk (hands not in view), WaterLook (87 a second, 100 wanted), ZoneWords (expects only one site to hide with Sunlight unticked; probably stale since the new sites). Causes not confirmed. Full-run logs: Game/Logs/full-2026-12-29. The Unity turn was freed. A usage limit ended the session here.
+
+
+**Unity free (queue build)**, 2026-12-29, 4:14 PM.
+
+
+## 2026-12-29, 7:50 PM: Unity in use by the nightly job
+Night 6, the Trenches, with queue 2.9 Please start no test run or build until it says it is free below.
+
+**Challenger Deep and the Trenches (nightly job, Dec 29, 7:50 to 8:50 PM).** Night 6 with queue 2.9 and most of 2.10. The owner, during the run: he had asked to talk before the trenches, to hear the plans, (message left out). It stays in.
+Built: the wall and floor from 3,000 to 10,935 m on a lane 7.4 km long (`Tools/DeepSites/profile_challenger.py`; true depths, about 12 times shorter than the real wall north of the pin in ETOPO 2022: ESTIMATED); crusts, nodules, abyssite and trench heartstone in their bands; the trench leviathan (`Leviathan.cs`, made up, body from the animal generator); amphipods that swarm to a submarine lying on the bottom, with the view easing in on them (`Bait.cs`); a word at 8,849 m (`DepthMarks.cs`, `marks.csv`); the sunken lander, $250,000 once (`Tools/Models/lander.py`).
+Changed besides: `Reef.shader` (rounding drew ribs on cliffs kilometres down; within 512 m of the marker and the surface nothing changes); `ReefSites.cs` (sites are read afresh each time play starts); the hadal amphipod and trench sea cucumber now live down to the 10,935 m floor; `Sites.cs` puts the trench site away while it runs. No sources for these, so PROPOSED: `leviathan_ram_points` 40, `leviathan_hears_seconds` 6, `leviathan_quiet_seconds` 12.
+Alignment with the design doc: site depths 3,000 to 10,935 m, ore bands, hull level 5 good to 6,500 m, leviathan 8,000 to 10,935 m that hunts by sound and is lost by cutting thrusters: match. The doc asks for the $250,000 ship below 6,500 m; `dive_sites.csv` says Salvage trawler, and that is what the game does: a question for the owner.
+Passed, last run of each: ZoneTrench, Leviathan, Lander, DeepSite4, Sites. ZoneTrench now also holds that only the full-depth submarine can reach the bottom. Built, 0 errors, 1,558 MB; both self-tests ran through. After the build only a check was changed.
+Watch: Manado Tua wall gave 57 to 61 pictures a second in DeepSite4 (71 this afternoon); the new line in `Reef.shader` or a busy PC, not found out. Not run: the full all.ps1, FullDepth, SubDrive, SubEmergency, DeepOre2. Nobody has played the trench by hand, or gone all the way down and back in one dive. The two story thoughts at 7,000 and 10,800 m, and after them the ending, can now be reached for the first time: not tested. The five other checks that failed this afternoon were not looked at. The run took no second job: it waits for the owner's pick of submarines (`Docs/Submarine plan.md`).
+Restore: `Restore/2026-12-29-before-trenches`.
+
+
+**Unity free (the nightly job)**, 2026-12-29, 8:36 PM.
+
+
+## 2026-12-29, 8:41 PM: Unity in use by the nightly job
+Submarines: one that upgrades, several to own (Docs/Submarine plan.md) Please start no test run or build until it says it is free below.
+
+
+**Submarines, paused (nightly job, Dec 29, 8:41 to 9:05 PM).** the owner asked for a pause to give his own ideas. Nothing of it is in the game; the files were put back and compile. The game to play is still the 8:29 PM build. Where the work lies and what he asked: `Docs/Submarine plan.md`.
+
+
+**Unity free (the nightly job)**, 2026-12-29, 9:03 PM.
+
+
+## 2026-12-29, 9:34 PM: Unity in use by Ocean game: animals
+ten abyss and trench animals Please start no test run or build until it says it is free below.
+
+**Ten animals of the abyss and the trenches (animals chat), 2026-12-29, 9:35 to 10:20 PM.** Nine fish and a swimming sea cucumber; the game now has 350 animals. Two fish stand on stilts (`"stands": true` and `"rays"` in `fish.py`). Passed: DeepFish (new), ZoneAbyss twice (105 to 110 pictures a second), ZoneTrench, WildKinds, Wildlife+Reef. A first ZoneAbyss gave 58 pictures a second while tests overlapped. Built: 0 errors, 1,588 MB, both self-tests ran through. Restore: `Restore/2026-12-29-before-abyss-animals`. More: `Docs/Animals/LOG.md`. The animals task now runs daily at noon.
+
+
+**Unity free (Ocean game: animals)**, 2026-12-29, 10:20 PM.
+
+
+## 2026-12-29, 10:20 PM: Unity in use by the nightly job
+Submarine fleet, carrying rule and right-click look Please start no test run or build until it says it is free below.
+
+**Submarine fleet, the carrying rule and right-click look (nightly job, Dec 29, 10:20 to 10:35 PM).** All from the owner the same evening (`Docs/Submarine plan.md`, JOBS.md).
+In: today's three submarines are three frames of one work submarine (hull to 6,500 m); six new ones owned beside it, U chooses (Bubble, Manta glider, Long-range explorer, Upright diver, Ore hauler, Sovereign), each a row in `Data/Proposed/submarine_proposed.csv` with its shape measured from its model; only the Upright diver takes the two deepest hulls, so only it reaches the bottom. A boat must be big enough to carry a submarine (`carries_sub_m` in `boats.csv`): speed boat 4 m, trawler 10, ferry 16, research ship 30. Held F beside the boat passes ore up into the hold and the dive goes on. Old saves keep their depth and are told once (`SubNews.cs`). The view turns only while the right mouse button is held, everywhere, and goes all the way round under water too; V is the side view there. Sea floor is now built on the near side of every lane.
+PROPOSED, for the owner: every price and number of the six new ones, what each boat carries, 3 seconds to pass ore up.
+Passed: SubFleet+Reef, Carrying+Reef, LookRound (all new), SubDrive, SubShop, ZoneTrench, DeepSite4. SaveTest gave its figures. Walk failed its one known line (hands -0.03, -0.01 this afternoon). Built, 0 errors, 1,596 MB; both self-tests ran through, 162 pictures a second under water. Manado Tua wall 91 a second: the 57 to 61 earlier was a busy PC.
+Not run: the full all.ps1, and about 35 older checks that were changed for the carrying rule (SubDrill, SubGrab, SubParts, FullDepth, Islands, DeepSubs, HeatShield, Launch, Tape, Wrecks, Squid, Sonar, Swarm, the deep sites 1 to 3 and the other zones). They are due with the next full run.
+Known: a carried submarine is not seen on the boat's deck; nobody is seen inside the new submarines; the heat shield shows on the work submarine only; a real right-button drag was tried by the check only if Unity was in front. Three boats (Interceptor, Glass-keel boat, Deep-sea cargo ship) are modelled and planned, not in the game: `Staged/submarines/boats-plan/PLAN.md`.
+The PC crashed at 9:27 PM while ten agents were making models at once (bugcheck 0xA0000001, usually the graphics driver): one Blender at a time from now on.
+Restore: `Restore/2026-12-29-before-fleet`; the work: `Staged/submarines/2-fleet-and-carrying`.
+
+**Cargo trunks (nightly job, Dec 29, 10:35 to 10:41 PM).** the owner: (message left out)cargo trunks(message left out). `BoatTrunks.cs`, `Data/Proposed/boat_trunks_proposed.csv`, `Tools/Models/trunk.py`, prefabs in `Resources/Trunks` (made by `SubPrefabs.cs`). An ore trunk adds 150 to 5,000 kg by the size of boat; a submarine trunk lets the speed boat take 6.5 m, the trawler 14.5 m, the ferry 20.5 m. Bought on the shop's Hold page, one of each for a kind of boat, 6 to 15% slower in tow, off and on for nothing. The submarine is seen riding on its trunk. PROPOSED: every number in the table.
+Passed: Trunks+Reef (new), Carrying+Reef again. Built, 0 errors, 1,596 MB; both self-tests ran through. Not tried: trunks at a pier (they are hidden where they would touch it), in a storm, or seen from the bigger boats. Restore: `Restore/2026-12-29-before-trunks`.
+
+**After the build, 10:41 to 10:47 PM (nightly job):** FullDepth, DeepSubs+Reef, Islands, SubDrill+Reef, SubGrab+Reef and Derelict passed with the fleet and the trunks in. Still not run since the change: SubParts, HeatShield, Launch, Tape, Wrecks, WreckHatch, Squid, Sonar, Swarm, DeepSite 1 to 3, the other zones, SceneMails and the rest of all.ps1 (next full run). The game to play is the 10:41 PM build. Next: WEEK-PLAN Night 7 (the depth chart), or the three new boats (`Staged/submarines/boats-plan/PLAN.md`), whichever the owner prefers.
+
+
+**Unity free (the nightly job)**, 2026-12-29, 10:47 PM.
+
+
+## 2026-12-29, 11:55 PM: Unity in use by the nightly job
+ Please start no test run or build until it says it is free below.
+**Nightly job, Dec 29 11:55 PM to Dec 30 about 2 AM, at the owner's word (he asked for each of these).**
+1. **Shop in stats.** the owner: "don't use prose". Sentences are gone from shop pages; `SubStats.cs` draws ten bars for every submarine (now, and fully upgraded) in the shop and the catalogue. `ShopView.cs`: a comment had swallowed the line that aims the picture's camera, so pictures of submarines not yet in the scene were black; mended.
+2. **Three boats in the game** (plan: `Staged/submarines/boats-plan/PLAN.md`, steps 1 to 3 and 6): Glass-keel boat ($1,800, home), Interceptor ($60,000, Japan, 162 km/h), Deep-sea cargo ship ($1,200,000, Japan, 60,000 kg, crew of 20, decks to walk). `BoatRig.Class` beside `Size` (which hull, and how big, are two things now). NOT built: going below in the glass-keel boat; submarines seen on the cargo ship, her trolley and cranes. Check `NewBoats`.
+3. **Every submarine has its own parts** (`OwnParts.cs`): bought for one, spares kept, compatible parts move (Swap parts page), never on two at once. Boats: tuning and mileage parts swap between like boats (`BoatParts.From`). Older saves give each submarine a copy of what it could use. Check `OwnParts`.
+4. **Two walk-in submarines** (`Tools/Models/sub_walkin.py`, `SubWalk.cs`): Reef gallery ($9,000, Palau, 120 m, 3 times as tough) and Patrol submarine ($16,000, Guam, 610 m, 5 times as tough). G walks about inside while it hangs still. Check `SubWalkIn`. The Sovereign now stops at 4,500 m, so only the heavy frame and the Upright diver reach the Trenches.
+5. **Parts page**: headed columns (PART, number, FITS, PERKS, COST), a Tune-up line, four classes, 24 extras and seven perks (`SubExtras.cs`, `Data/Proposed/sub_extras_proposed.csv`). Check `PartsPage`.
+Every new number is PROPOSED. Restore points: `Restore/2026-12-29-before-shop-stats`, `2026-12-30-before-three-boats`, `-before-own-parts`, `-before-parts-page`.
+**The same job, 1 to 1:40 AM.**
+6. **Wording.** the owner: (message left out). The submarine's Speed page is Engine (group "Sub engine" in code). Every parts page has three groups: one at a time, upgrade yours, add-ons. The work submarine's own frame upgrades are add-ons on the page of the part they help; the Upgrades page is gone.
+7. **Audit of every shop page** (`ShopAudit.cs` photographs them all): engines sold as boats now say "fits your trawler, replaces her engine"; $0 reads Free; Rebuilt reads Owned; the boat's engine rows name the part first; `HEAT BLOCKED`; hints for what works together.
+8. **Tabs along the top** (Trade, Scuba, Boat, Harbour, Submarine). Food, water, fuel, crew and freighter moved out of Boat. "Diving gear" reads Cameras.
+9. **Depth chart** (`DepthChart.cs`, key Y, also the map's Depths page), drawn twice: he said the first (message left out). Now one picture to scale, submarines hanging at their depth, zoom, drag, Tab for the whole ocean, layers on and off. Pictures of submarines: `SubIcons.cs` makes `Resources/Icons` (run it after a model changes). An animal is drawn at the depth it keeps to, not where it was met: that is not saved. The second version waits for his word.
+10. **The real ocean** compared with the game: `Docs/Real ocean check.md`. Jobs R1 to R10 in BUILD-QUEUE.md; a one-time run at 5:00 AM Dec 30 takes R1 to R7.
+Passed on the last code each touches: DepthChart, MapKeys, Map, SubDrive, ShopTabs, SubBars, PartsPage, Emporium, Launch, OwnParts, HeatShield, FullDepth, DeepSubs, Trawler, SubShop, SubParts, Engine, Fuel, SubFleet, Carrying, SubWalkIn, NewBoats, Trunks, Islands, SmallBoat, Ports, LookRound, Gear, ZoneTrench. Walk: the one known failure (hands low). Not run: the full all.ps1, SceneMails, Squid, Sonar, Swarm, Tape, Wrecks, DeepSite 1 to 3, the other zones. Not played by hand. Build 1:39 AM: 0 errors, 1,606 MB, both self-tests ran through.
+
+
+**Unity free (the nightly job)**, 2026-12-30, 1:39 AM.
+
+
+## 2026-12-30, 1:40 AM: Unity in use by Ocean game: animals
+Installing camera mode and the camera range. Please start no test run or build until it says it is free below.
+
+
+**Camera mode and the camera range (animals chat), 2026-12-30, 1:40 to 2:04 AM.** the owner asked for a camera you look through, (message left out), then for dearer cameras and a camera of its own for each submarine. `PhotoMode.cs` (Q raises it; aim, zoom, focus square, shutter, flash, print, one to three stars), `SubCamera.cs` with `Data/sub_cameras.csv` (nine submarines, three levels each), four new hand cameras and two new columns in `Data/gadgets.csv`. The best picture of each kind is its card in the wildlife log, kept in a folder beside the save (`Save.Album`). `WildLog.Shoot` is gone: checks use `PhotoMode.One.Raise/Take/Lower`, and must place things by `SeenFrom` and `Seen`, because outside of drawing the game's camera is back where it was.
+PROPOSED, for the owner: every price, range, zoom and flash time of the new cameras.
+Passed: CameraMode and CameraShop (new), Wildlife+Reef, WildKinds, SubFleet+Reef, ShopTabs, SubBars, ControlsPage, LookRound+Reef, SubWalkIn+Reef; SaveTest gave its figures. ControlsPage had crashed half way once and left E and F swapped in the editor; put right. Not run: the full all.ps1. Not tried: a real mouse in the built game, walking on a ship's deck with the camera up, storms, night ashore. Built: 0 errors, 1,606 MB, both self-tests ran through. Restore: `Restore/2026-12-30-before-camera-mode`.
+
+
+**Unity free (Ocean game: animals)**, 2026-12-30, 2:04 AM.
+
+
+## 2026-12-30, 2:04 AM: Unity in use by main build chat
+P4 model parts check, about ten minutes Please start no test run or build until it says it is free below.
+
+
+**Unity free (main build chat)**, 2026-12-30, 2:04 AM.
+
+**P4, the parts and pivots code needs (main build chat, Dec 30, 1:45 to 2:06 AM).** 96 named parts in 26 models, with how each moves, who uses it, its pivot and size: `Tools/Models/parts_needed.csv`, written by `parts_needed.py`, measured in Unity by `ModelParts.Learn`. `Game/AgentScripts/model-parts.ps1` checks them in about ten seconds without play, and that every part the code asks for is in the list. Passed; tried with a wrong name and a wheel moved half a metre, and it caught both. Guide: `Docs/MODEL-PARTS.md`. Not covered: animals (their bones are made by `Tools/Creatures`), islands and shops. No change to the game, so no new build. The depth chart has the owner's word: (message left out).
+
+
+## 2026-12-30, 2:05 AM: Unity in use by main build chat
+A2, the squid cut scene Please start no test run or build until it says it is free below.
+
+**A2, the squid cut scene, and Inés's accent (main build chat, Dec 30, 2:05 to 2:22 AM).** The staged scene is in: `SquidFilm.cs`, hooked into `Squid.cs`; check `SquidScene`. It plays on the first attack only, hands back to the play view with the squid holding on, and closes when it lets go. Mended while looking at the pictures: water colour given in the wrong colour space (a pale band across nearly every shot, and a grey squid body); the pilot's head in the way in the two cockpit shots; the camera side when the player has turned the view; the check's boat. Only in the work submarine: the arms were drawn for its hull, so in any other the attack stays in the play view. `Resources/Keep/Glow.mat` keeps glowing materials in the build. NOT compared with the approved test video: it is in the project files and not on this PC; and the scene has not been watched in the built game.
+Inés: `8-ines-accent` installed. `StoryDeep` (new) shows the end of the story works on a real dive: recorder, bottom, choice at Guam.
+Passed: SquidScene, Squid, SubGrab, Story, SceneMails, Opening, StoryDeep. SceneMails had failed because "hide next" was switched on in the editor; it now sets that itself and puts it back. Build 2:22 AM: 0 errors, 1,606 MB.
+
+
+**Unity free (main build chat)**, 2026-12-30, 2:22 AM.
+
+
+## 2026-12-30, 2:22 AM: Unity in use by sound weather story
+Ines accent and the deep story check. Please start no test run or build until it says it is free below.
+
+**Inés's accent and the end of the story, looked over (sound, weather and story run, Dec 30, 2:22 to 2:30 AM).** The main build chat had already put the accent in, so nothing in the game was changed. The é is drawn properly. StoryDeep run again: passed. No new build: the 2:22 AM one has it all. Found in the pictures, not mended: at 7,000 m the story says Sub One is there and no wreck is to be seen, and "The bottom" is said 135 m above the floor. Both are in `Docs/Threads/sound-weather-story.md`. Not checked: the late story played by hand, or in the built game.
+
+
+**Unity free (sound weather story)**, 2026-12-30, 2:25 AM.

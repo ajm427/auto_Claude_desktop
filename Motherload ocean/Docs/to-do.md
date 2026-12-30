@@ -4,15 +4,8 @@ Everything still open, in the order it is likely to be built. Small faults are a
 
 ## Dive sites and zones
 
-- [ ] Marshall deep plain, 3,500 to 6,000 m, with a whale skeleton and the lost probe (built, not in yet)
-- [ ] New Guinea vent field, 1,000 to 2,000 m (built, not in yet)
-- [ ] Micronesia wreck slope with the San Francisco Maru (built, not in yet)
-- [ ] Waigeo reef at Raja Ampat, with mantas (built, not in yet)
-- [ ] Manado Tua wall at Bunaken, with coelacanth caves (built, not in yet)
-- [ ] Sunlight Zone: light shafts, tight schools and dolphins beside the boat (built, not in yet)
 - [ ] Ternate: island, shop and dive
-- [ ] 62 sharks: Philippines, Papua New Guinea and Indonesia (built, not in yet)
-- [ ] The trenches: Challenger Deep to 10,935 m (waits for our talk)
+- [ ] The trenches: the cut scene at the bottom and the walk on the floor (the dive itself is built)
 
 ## Graphics
 
@@ -26,7 +19,7 @@ Everything still open, in the order it is likely to be built. Small faults are a
 - [ ] 8\. The diver and people
 - [ ] 9\. Boat wakes and splashes
 - [ ] 10\. Overall finish
-- [ ] Graphics settings, Low to Ultra, and Adaptive (built, not in yet)
+- [ ] Try the graphics settings on a weaker PC
 
 ## Things to do in the game
 
@@ -38,6 +31,7 @@ Everything still open, in the order it is likely to be built. Small faults are a
 - [ ] Dive catamaran, and Bunaken’s shop and fuel
 - [ ] The abyss suit: nine parts and nine tasks
 - [ ] Favourite ores shown at each market
+- [ ] Three new boats: the fastest boat, a glass-keel boat and a cargo ship (designed, not in the game yet)
 
 ## Story
 

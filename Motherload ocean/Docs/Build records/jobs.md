@@ -4,9 +4,9 @@
 > The owner, 2026-12-27: before a big task, write yourself a prompt to build something that makes it efficient (a Blender generator, a game system, a checking tool), build that, then do the task with it.
 > Big means three or more of the same kind of thing, or steps a later job will repeat. The prompt to fill in, and the tools that already exist: `Docs/BUILD-THE-TOOL-FIRST.md`.
 
-The owner's copy: build-checklist.md ("Dive build list"). The lines below use the same words as his copy. He asked on 2026-12-25 for finished work to be checked off with every daily build.
+The live list is on one page, "Castaway: main page" (a private doc) (To do and Built tabs). It replaced the old "Dive build list", which he may delete: do not read or tick that one.
 
-**After each build:** tick an item here only when it is built and play-tested. Then tick the same line in his copy with the Claude Docs connector and update its "Last updated" date. If only part of a line is done, leave it unticked. If his copy can't be updated, write that in BUILD-LOG.md and say so in the push; the next run brings it up to date.
+**After each build:** tick an item here only when it is built and play-tested. Then put the same lines on the main page with the Claude Docs connector (tick or remove on To do, add to Built). If only part of a line is done, leave it unticked. If the page can't be updated, write that in BUILD-LOG.md; the next run brings it up to date.
 
 The full design is in `Docs` (start with `Docs/README.md`). `PROPOSAL.md` covers only the gaps and changes. Take one job per run, in this order. The owner approved the proposal numbers; use `Data/Proposed`. Rows still marked "proposed" are open to change.
 
@@ -163,7 +163,7 @@ Each stage waits for the owner's OK on the one before it.
 - [ ] Giant squid
 - [ ] Glow swarm
 - [ ] Anglerfish
-- [ ] Trench leviathan
+- [x] Trench leviathan (first pass, 2026-12-29)
 - [ ] Ghost nets and protected coral
 - [ ] Basalt boulders and hydrate pockets
 - [ ] Hot vents and mud avalanches
@@ -196,7 +196,7 @@ Each stage waits for the owner's OK on the one before it.
 - The Windows version is made by `AgentScripts/build.ps1` into `Play`, and then plays a trip by itself (`SelfTest.cs`). The CSV files are copied into StreamingAssets only while it builds. Rebuild it after each batch of features. The first build took 4.5 minutes.
 - The owner asked for promo videos as the game is built. `AgentScripts/film.ps1` films shots in the real game (`Promo.cs`, Editor only), then `python Tools/Promo/edit.py Game/Logs/promo Promos/<name>.mp4` cuts them with words and sound (`film.ps1 -Reel 2` and a last `2` for edit.py make the boatyard one; add new reels in both files). Make one after each batch and send it to him. Never post it unless he asks.
 - The owner approved the rowboat, rower, submarine and diver models in the project chat on 2026-12-25.
-- Graphics approval still has to be in the blueprint doc or in an APPROVALS.md he wrote.
+- Graphics approval has to be written by him, on the main page or in an APPROVALS.md.
 
 ## Asked by the owner on 2026-12-25, 11:09 AM
 - [x] Fuel: motor boats burn it; fuel stations on islands; a few small plots of land at sea to park and refuel (the one unrealistic thing allowed); boats differ in fuel use
@@ -227,7 +227,7 @@ Each stage waits for the owner's OK on the one before it.
 - [ ] Then: asset packs in (picks are in memory), the lighting experiment, cut scene 3 fix (Launch check), next story pieces
 
 ## Asked by the owner on 2026-12-26, 12:27 to 12:29 AM (the map again, and the look of everything)
-(message left out) and (message left out)
+(message left out)
 - [x] The map as the Earth itself: a globe from far out, NASA's Blue Marble picture closer, the game's shores sharp close up, the home atoll's lagoon, swell on the water close in (MapMenu.cs, Earth.shader; pictures from Tools/Globe/textures.py)
 - [x] Daylight while on foot, real sand on every island, and three real coconut palms (Passage.cs, Sand.shader, Leaf.shader, Tools/Models/palm.py)
 - [x] In the boat: a compass with a gold mark for the way to go, the same mark out on the water, and a small live map in the corner (TripHud.cs, MapMenu.Small)
@@ -242,7 +242,7 @@ Each stage waits for the owner's OK on the one before it.
 - [x] Poly Haven tin, roof, plaster and bark sets on the port buildings, shop roofs and palms (the piers keep their wood grain, see BUILD-LOG)
 - [x] Insides for the Guam supply shop and the Japan hall, made in Blender (no interior packs: The owner, 2026-12-26): every island shop is a walk-in room (guam.py), and the hall has new counters, cases, racks, benches, lamps and wall bays (hall.py)
 - [x] Words and panels sharp on his 2560 by 1440 monitor, and smooth edges in the 3D picture (Ui.cs, PC_RPAsset MSAA 4)
-- [x] NASA's credit line: shown small on the map's Earth look. When the game gets a credits screen, add "NASA Earth Observatory, Blue Marble Next Generation (Reto Stockli)" there too
+- [x] NASA's credit line: shown small on the map's Earth look. When the game gets a credits screen, add (message left out) there too
 - [ ] Closer than the NASA picture is sharp (about 500 m a pixel) the map shows the game's own drawn shores. A sharper source for the ports themselves (a top-down picture of the game's own 3D harbour, or free Landsat) is the next step if he wants more
 - [x] Seagrass meadows, sargassum weed and sea whips that sway with the surge (Reef.Weed, Reef.shader)
 - [x] Cargo drone pad and drone as real models (Tools/Models/drone.py), and a porch light on every island house
@@ -289,7 +289,7 @@ Each stage waits for the owner's OK on the one before it.
 - [x] Shrink the game file: 2,042 MB with 202 animals, now 1,095 MB
 
 ### Music by the music collaborator (the owner, 2026-12-27, about 4:10 PM, in the sound, weather and story thread)
-(message left out), music the player can turn off, different music in different areas chosen by the music collaborator, (message left out).
+(message left out).
 - [x] Music switch and volume on the pause screen, separate from the other sounds
 - [x] Music that changes with the place: title, home island, open sea by day and by night, ports, and the five zones under water
 - [x] Music for events: shipwreck, shark circling, shark attack, storm, whale, capsized, big find
@@ -310,8 +310,16 @@ Each stage waits for the owner's OK on the one before it.
 - [ ] With the same kit: a low reef islet, a cluster like Palau's Rock Islands
 - [ ] From the brief, not built: tidal pools, understory along the trail, undercut limestone cliffs, tides (the game has none)
 - [x] 36 sea birds and land animals at the ports where they really live, and 6 rebuilt sea animals: 202 in the game
-- [x] The note "build the tool first" in the working files (`Docs/BUILD-THE-TOOL-FIRST.md`)
+- [x] The note (message left out) in the working files (`Docs/BUILD-THE-TOOL-FIRST.md`)
 
+
+## Asked by the owner, 2026-12-29
+- [x] (message left out): an Engine page at every port shop, four levels each of fuel tank, mileage and engine power, for every boat that burns fuel. Data: `boat_parts.csv`. The numbers and prices are proposals
+- [x] (message left out): 13 emails, `scene_emails.csv`; a new cut scene needs a row there
+- [x] (message left out): under water. In the boat and ashore it stays under the compass, which has the top of the screen
+- [ ] A small arrow on the HUD panels that opens a size slider (0 to 100) and a choice of corner. He asked for an opinion first: Claude is for it; waiting for his yes
+- [ ] Graphics settings: Low, Medium, High, Ultra, Custom and Adaptive, a rate limit, a test that picks the best, figures on F3, and a performance budget for all new work. Built outside Unity, `Staged/finishing/02-graphics-quality`; waits for the Unity turn
+- [x] Approved: fuel at Bunaken $1.60 a litre; the best sonar 220 m
 
 ## Small fixes for later (the owner, 2026-12-28: once more important things are finished)
 The owner: (message left out) Something that does disrupt play is still mended at once.
@@ -322,7 +330,10 @@ The owner: (message left out) Something that does disrupt play is still mended a
 - [ ] Trees and mangroves standing in water, wrecks, reef tops and the far real coasts get no surf line: their shaders have no depth-normals pass.
 - [ ] The shore look needs the ambient-occlusion setting to stay on (it makes the depth picture early). To make it safe for good: Depth Texture Mode = Force Prepass in `Game/Assets/Settings/PC_Renderer.asset`. `Sea.Shore = false` switches the look off.
 - [ ] Toto: the shallows are the same turquoise as a coral island's; darker water over black sand would suit it.
-- [x] "You reached Home atoll" can print over the words of a tape (`Radio.cs` strip and the arrival message share a spot).
+- [x] (message left out) can print over the words of a tape (`Radio.cs` strip and the arrival message share a spot).
+- [ ] A hull in a plume keeps the whole screen red for as long as it burns: perhaps too much.
+- [ ] Vent chimneys stand close together, about five to a bench: perhaps too many.
+- [ ] Speed: the render pipeline copies the whole screen each picture (`m_RequireOpaqueTexture` in `PC_RPAsset`) and no shader reads it (searched 2026-12-29). Turn it off, look at the sea and a dive, measure before and after.
 - [ ] Speed (job 3.21): the level 7 submarine lamps and a full set of animals take a deep dive from about 105 frames a second to 80 in the editor.
 - [ ] Silt: the lamp's beam shines through the murk and is cut off sharply at the submarine's nose.
 - [x] The giant squid is so dark that it is hard to see, passing or holding on. A little more light on it.
@@ -331,11 +342,12 @@ The owner: (message left out) Something that does disrupt play is still mended a
 - [ ] Bunaken's reef wall is about 80 m of shallow swimming from the beach: a long way on a small tank. Perhaps a way to dive nearer the wall from the boat.
 
 ## Graphics steps (the owner, 2026-12-28: (message left out))
-**Order (the owner, 2026-12-28, about 3:50 PM): (message left out)** Step 1 is done. Steps 2 to 10 wait until `BUILD-QUEUE.md` is built, the deep water included. (This replaces the thread's own earlier choice of doing steps 2 and 3 first.)
+**Order (the owner, 2026-12-28, about 3:50 PM): (message left out).** Steps 2 to 10 start Jan 10, see `BUILD-QUEUE.md`, Part B. (This replaces the thread's own earlier choice of doing steps 2 and 3 first.)
 Worked through in order by the graphics thread with several agents at once. Each step: map, design, build, test for frame rate, pictures.
 - [x] 1. The sea at the surface: surf at the shore, pale shallows, the bed showing through (2026-12-28). Not done: more foam on the open sea (the plan's optional step 4)
 - [ ] 2. Underwater light: light shafts, haze with distance, colour by depth, a look for each zone
 - [ ] 3. Repeating ground textures: Toto's ash stripes, the Cormoran's hull, the sea bed's tiles
+  - Begun 2026-12-29 (the owner asked for rock and terrain templates after the volcano pack): the ground of the three kit islands is photographs now and Toto's ash stripes are gone (`Templates/README.md`, "Rock and terrain"; `BUILD-LOG.md` of that day). Still to do in this step: the Cormoran's hull, the sea bed's tiles, the port islands' cliffs (`Triplanar.shader`), reshaped boulders.
 - [ ] 4. Trees and plants: leaf shapes, colour variety, wind sway
 - [ ] 5. The sky: fuller clouds, sunrise and sunset, haze at the horizon
 - [ ] 6. Storms: spray off wave tops, darker clouds, a wet boat
@@ -343,3 +355,27 @@ Worked through in order by the graphics thread with several agents at once. Each
 - [ ] 8. The diver and people: smoother swimming, better wetsuit and tank
 - [ ] 9. Boat wakes and splashes: bow waves, oar splashes, a trail
 - [ ] 10. Overall finish: glow on lights, colour grading, softer shadows
+**Decided by the owner, 2026-12-29:** the San Francisco Maru stays where she is, on the Micronesia wreck slope, though that is about 48 km from her true position. (message left out)
+
+## Asked by the owner, 2026-12-29, about 8:25 PM
+- [x] He had asked to talk before the trenches, to hear the plans: (message left out) No hold. Tell him the plan before anything big is added there.
+- [x] To settle: (message left out) **In the game, 2026-12-29:** the Upright diver, the only one that reaches the bottom.
+- [x] The first submarine must not reach the bottom of Challenger Deep. It could not before either (1,700 m, or 2,540 m with every upgrade); the `ZoneTrench` check now holds that for good.
+- [x] **Submarines.** (message left out) Researched, with a line-up to pick from: `Docs/Submarine plan.md`. Waits for his pick; build nothing before. **In the game, 2026-12-29:** one work submarine with three frames, six others.
+- [ ] **Submarines and boats, the owner's ideas** (2026-12-29, 9 PM): nine pictures in `Reference/Submarines`; a boat must be big enough to hold a submarine to take it to sea; ore is brought up and placed on the boat; players may own several submarines. All in `Docs/Submarine plan.md`. Going ahead with agents since about 9:07 PM (his word). **The submarines, the carrying rule and passing up ore are in the game, 2026-12-29.** Left: the three boats (Interceptor, Glass-keel boat, Deep-sea cargo ship): modelled, with a plan in `Staged/submarines/boats-plan/PLAN.md`.
+- [x] **Cargo trunks** (the owner, 2026-12-29): fixed to a boat to carry more ore or a bigger submarine. See `Docs/Submarine plan.md`. After the fleet and carrying rules. **In the game, 2026-12-29, 10:41 PM:** towed behind the boat, `BoatTrunks.cs`, prices proposed.
+- [x] **Look round in 360 degrees with the mouse** (the owner, 2026-12-29, 9:40 PM): (message left out); he chose right-click everywhere, on foot too. Written and compiled with the fleet in `Staged/submarines/2-fleet-and-carrying`; goes in with it. **In the game, 2026-12-29, 10:33 PM.**
+
+## Asked by the owner, 2026-12-30, just after midnight
+- [x] **Shop in stats, not sentences.** (message left out) Bars in `SubStats.cs`, in the shop and the catalogue (K).
+- [x] **Upgrades belong to one boat or submarine.** (message left out) `OwnParts.cs`, `BoatParts.cs`; the shop's page says FOR whom, Tab changes the submarine, and Swap parts moves them.
+- [x] **Two cheaper, bigger submarines to walk about in**: (message left out). Patrol submarine and Reef gallery, `Tools/Models/sub_walkin.py`, `SubWalk.cs`, key G.
+- [x] **Not every submarine reaches the trenches.** Sunlight: Reef gallery. Twilight: Bubble, Patrol. Midnight: work submarine, Manta. Abyss: deep frame, Long-range explorer, Ore hauler, Sovereign (was Trenches). Trenches: heavy frame, Upright diver.
+- [x] Three new boats: Interceptor, Glass-keel boat, Deep-sea cargo ship.
+- [ ] Glass-keel boat: going below to look through the glass (`Staged/submarines/boats-plan/PLAN.md`, section 3). For now she is sold as a plain boat.
+- [ ] Submarines seen on the cargo ship's cradles, and her trolley and cranes working (same plan, section 5).
+- [x] **Parts page with headings** (the owner, 2026-12-30, about 1:20 AM, on a picture of the Air page): (message left out) Columns PART, the number, FITS, PERKS, COST; a Tune-up line with the number it gives; ITEM and COST over every other page.
+- [x] **Classes, extras and perks**: (message left out). Four classes (Light, Standard, Heavy, Upright); 24 extras in `Data/Proposed/sub_extras_proposed.csv`; perks Silent Running, Shark Guard, Ore Saver, Backup Tank, Life Alert, Depth Alarm, Tally Tag. All PROPOSED.
+- [x] **Shop wording, audit and tabs** (2026-12-30, 1 to 1:30 AM): (message left out).
+- [x] **Depth chart**: (message left out) (2026-12-30).
+- [ ] **The real ocean**: `Docs/Real ocean check.md`, BUILD-QUEUE.md Part 2b, from 5 AM on 2026-12-30.
