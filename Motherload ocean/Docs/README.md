@@ -9,6 +9,10 @@ Copies of the game's written documents, refreshed once a day. If you edit one of
 - [A new way of making cut scenes](cut-scenes.md)
 - [Build checklist](build-checklist.md) (older; kept as history)
 - [Graphics blueprint](graphics-blueprint.md) (older; kept as history)
+- [Performance budget](Guides/performance-budget.md): limits for anything new
+- [What the code needs from a model](Guides/model-parts.md)
+- [The real ocean, checked against the game](Guides/real-ocean-check.md)
+- [Submarine plan](Guides/submarine-plan.md) (the build log is newer on what is built)
 - [Build records](Build%20records): build log, job list, week plan, build queue, Indonesia plan, endings plan, animal checklist, and the diver gear and real-scale proposal
 
 Pictures and diagrams in the originals appear here as text descriptions. Names, quoted messages, computer paths and account details are left out. The game itself, its code and its art are not in this folder.
