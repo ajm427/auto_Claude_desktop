@@ -74,4 +74,4 @@ All 24 original character-art PNGs in one place. The approved turnarounds and sw
 
 - [Tevita-approved-clothed-and-base-turnaround.png](Tevita/Tevita-approved-clothed-and-base-turnaround.png)
 
-For modeling requirements, see [the existing character modeling index](../Claude%20Notes/CHARACTER-MODELING-INDEX.md).
+For modeling requirements, see [the existing character modeling index](../Discussion/CHARACTER-MODELING-INDEX.md).

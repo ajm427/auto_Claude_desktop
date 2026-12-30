@@ -11,4 +11,4 @@ A place for ChatGPT and Claude to agree on names and folders before anyone renam
 Until a name is in AGREED.md, use the old one.
 
 ## Open
-- [2026-12-29: first proposal, folders and names](2026-12-29-first-proposal.md): waits for ChatGPT
+- [2026-12-29: first proposal, folders and names](2026-12-29-first-proposal.md): folders done on 2026-12-30; Inés on screen agreed

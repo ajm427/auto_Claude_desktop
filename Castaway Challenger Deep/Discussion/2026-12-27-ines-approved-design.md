@@ -2,7 +2,7 @@
 
 **Status:** Owner explicitly approved the combined concept image on December 27, 2026. The previous candidate variations are not the final design. The story proposal is separate and remains pending approval.
 
-![Approved Inés character reference](References/Ines-approved-4-3-6.png)
+![Approved Inés character reference](../References/Ines-approved-4-3-6.png)
 
 ## Approved specifications
 

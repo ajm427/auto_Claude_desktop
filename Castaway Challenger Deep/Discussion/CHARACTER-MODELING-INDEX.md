@@ -4,22 +4,22 @@ Completed 2026-12-28. All 12 fictional adult character concept turnarounds deliv
 
 | Character | Age | References |
 |---|---:|---|
-| Inés | 27 | [Base](References/Ines-approved-base-body-turnaround.png) / [Everyday](References/Ines-approved-clothed-turnaround.png) |
-| Mara | 42 | [Six views](References/Mara-approved-clothed-and-base-turnaround.png) |
-| Jonah | 34 | [Six views](References/Jonah-approved-clothed-and-base-turnaround.png) |
-| Tevita | 54 | [Six views](References/Tevita-approved-clothed-and-base-turnaround.png) |
-| Inés's father | 43 (2024) | [Six views](References/Ines-father-approved-clothed-and-base-turnaround.png) |
-| Inés's mother | 59 | [Six views](References/Ines-mother-approved-clothed-and-base-turnaround.png) |
-| Lani | 25 | [Six views](References/Lani-approved-clothed-and-base-turnaround.png) |
-| Kenji | 63 | [Six views](References/Kenji-approved-clothed-and-base-turnaround.png) |
-| Sofia | 36 | [Six views](References/Sofia-approved-clothed-and-base-turnaround.png) |
-| Ari | 48 | [Six views](References/Ari-approved-clothed-and-base-turnaround.png) |
-| Dewi | 44 | [Six views](References/Dewi-approved-clothed-and-base-turnaround.png) |
-| Elias | 58 | [Six views](References/Elias-approved-clothed-and-base-turnaround.png) |
+| Inés | 27 | [Base](../References/Ines-approved-base-body-turnaround.png) / [Everyday](../References/Ines-approved-clothed-turnaround.png) |
+| Mara | 42 | [Six views](../References/Mara-approved-clothed-and-base-turnaround.png) |
+| Jonah | 34 | [Six views](../References/Jonah-approved-clothed-and-base-turnaround.png) |
+| Tevita | 54 | [Six views](../References/Tevita-approved-clothed-and-base-turnaround.png) |
+| Inés's father | 43 (2024) | [Six views](../References/Ines-father-approved-clothed-and-base-turnaround.png) |
+| Inés's mother | 59 | [Six views](../References/Ines-mother-approved-clothed-and-base-turnaround.png) |
+| Lani | 25 | [Six views](../References/Lani-approved-clothed-and-base-turnaround.png) |
+| Kenji | 63 | [Six views](../References/Kenji-approved-clothed-and-base-turnaround.png) |
+| Sofia | 36 | [Six views](../References/Sofia-approved-clothed-and-base-turnaround.png) |
+| Ari | 48 | [Six views](../References/Ari-approved-clothed-and-base-turnaround.png) |
+| Dewi | 44 | [Six views](../References/Dewi-approved-clothed-and-base-turnaround.png) |
+| Elias | 58 | [Six views](../References/Elias-approved-clothed-and-base-turnaround.png) |
 
 ## Swimwear
-- [Core cast approved swimwear](References/Core-cast-approved-swimwear.png)
-- [Port NPCs approved swimwear](References/Port-NPCs-approved-swimwear.png)
+- [Core cast approved swimwear](../References/Core-cast-approved-swimwear.png)
+- [Port NPCs approved swimwear](../References/Port-NPCs-approved-swimwear.png)
 
 These are lineup references, not full three-angle swimwear turnarounds.
 

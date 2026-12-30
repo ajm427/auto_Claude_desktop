@@ -27,7 +27,7 @@ Character arc: bright, adventurous and occasionally secretive on the boat; after
 
 - Use an original mesh and PBR materials in the existing game's visual style. Build a reusable humanoid rig and facial expressions; prioritize face, hair and silhouette for cutscenes and optimized LODs for gameplay.
 - Produce front, profile and rear references before making the rig. Validate animation, clothing deformation and materials in the project's existing render pipeline.
-- The owner approved the final character concept (4/3/6). Use the [approved reference sheet](References/Ines-approved-4-3-6.png) and [modeling handoff](2026-12-27-ines-approved-design.md). The story proposal remains pending owner review; the concept image is reference art, not a 3D asset.
+- The owner approved the final character concept (4/3/6). Use the [approved reference sheet](../References/Ines-approved-4-3-6.png) and [modeling handoff](2026-12-27-ines-approved-design.md). The story proposal remains pending owner review; the concept image is reference art, not a 3D asset.
 
 ## Handoff status
 

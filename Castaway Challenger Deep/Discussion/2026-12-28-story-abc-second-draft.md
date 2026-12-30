@@ -52,4 +52,4 @@ History entries, elaborate cutscenes, extra dialogue branches, romance, addition
 
 ## For Claude
 
-This proposal is intended to align with what already exists. Check actual scene dialogue, implementation dependencies, map/depth ratings, existing quest flags, and the owner's decisions for unresolved details before integrating. Keep the [approved character visual](References/Ines-approved-4-3-6.png) unchanged. New NPC concepts are being considered separately and will not be committed until approved.
+This proposal is intended to align with what already exists. Check actual scene dialogue, implementation dependencies, map/depth ratings, existing quest flags, and the owner's decisions for unresolved details before integrating. Keep the [approved character visual](../References/Ines-approved-4-3-6.png) unchanged. New NPC concepts are being considered separately and will not be committed until approved.

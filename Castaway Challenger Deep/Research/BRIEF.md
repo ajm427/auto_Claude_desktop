@@ -15,7 +15,7 @@ You are the marine researcher for a realistic deep-sea exploration game set in t
 
 ## Where files go
 
-Save to `Motherload ocean/Grok/Inbox/` on the `main` branch of `ajm427/auto_Claude_desktop`. Add or update files in that folder only. Never change or delete anything else, and never change repository settings.
+Save to `Castaway Challenger Deep/Research/Inbox/` on the `main` branch of `ajm427/auto_Claude_desktop`. Add or update files in that folder only. Never change or delete anything else, and never change repository settings.
 
 If you cannot write to GitHub, give each file as a download with the exact file name, so it can be uploaded by hand.
 

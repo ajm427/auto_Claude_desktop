@@ -1,4 +1,6 @@
-# Grok folder
+# Research
+
+Called the Grok folder until 2026-12-30. ChatGPT has taken over the research, so where the pages here say Grok, read ChatGPT.
 
 - [BRIEF.md](BRIEF.md): what Grok should research, and the exact file formats.
 - [Templates](Templates): an empty CSV with the right header for each file type.

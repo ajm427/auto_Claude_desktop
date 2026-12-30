@@ -4,7 +4,7 @@ Status: The owner approved both swimwear lineup images. These are original visua
 
 ## Core cast
 
-![Approved core cast swimwear concept](References/Core-cast-approved-swimwear.png)
+![Approved core cast swimwear concept](../References/Core-cast-approved-swimwear.png)
 
 | Character | Age | Role | Approved visual direction |
 |---|---:|---|---|
@@ -19,7 +19,7 @@ Tevita already exists in the game as a guide. Validate against the current imple
 
 ## Recurring port NPCs
 
-![Approved port NPC swimwear concept](References/Port-NPCs-approved-swimwear.png)
+![Approved port NPC swimwear concept](../References/Port-NPCs-approved-swimwear.png)
 
 | Character | Age | Proposed role/location | Approved swimwear |
 |---|---:|---|---|
@@ -34,7 +34,7 @@ Port NPC roles and story implementation are proposed; do not invent existing sys
 
 ## Modeling and wardrobe instructions
 
-- Keep each approved identity, age, body type, hairstyle and silhouette recognizable. Treat the reference sheet as a visual target, not measured orthographic geometry. For Inés, use [her approved technical turnaround](References/Ines-approved-4-3-6.png) where the lineup differs.
+- Keep each approved identity, age, body type, hairstyle and silhouette recognizable. Treat the reference sheet as a visual target, not measured orthographic geometry. For Inés, use [her approved technical turnaround](../References/Ines-approved-4-3-6.png) where the lineup differs.
 - Create an original underlying character mesh with age-appropriate appearance and one humanoid rig. Share topology/rig architecture where suitable, allowing body-specific shape and skinning adjustments rather than identical bodies.
 - Use interchangeable clothing meshes and materials. Avoid unnecessary hidden body geometry and test for clipping, garment seams, correct normals, deformation in walking and swimming poses, and when equipment is attached. Use clothing and protective gear suitable for hazardous dives separately from recreational swimming outfits.
 - Maintain face and body appearance in all wardrobe variants, with appropriate LODs and efficient hair geometry.

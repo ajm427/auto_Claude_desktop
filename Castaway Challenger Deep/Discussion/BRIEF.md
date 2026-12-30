@@ -4,15 +4,15 @@ You are the research and development assistant on *Castaway: Challenger Deep*. C
 
 ## What you can see
 
-- `Motherload ocean/Docs/`: copies of the game's documents, refreshed once a day. **The build records say what is really in the game.** `story.md` and `design.md` are older and are wrong in places. Search `Build records/build-log.md` before proposing anything about a character, date, place or number.
-- `Motherload ocean/Grok/`: the research files, brief and templates.
+- `Castaway Challenger Deep/Docs/`: copies of the game's documents, refreshed once a day. **The build records say what is really in the game.** `story.md` and `design.md` are older and are wrong in places. Search `Build records/build-log.md` before proposing anything about a character, date, place or number.
+- `Castaway Challenger Deep/Research/`: the research files, brief and templates.
 - **Not here:** the game's code, Unity project, art and live data files. Do not guess how the code works, and do not say you changed or tested the game. Put those questions in your note.
 
 ## Where to write
 
 - **Notes, proposals, scripts and reviews:** new files in this folder, directly on `main`. Add a line to the README for each.
-- **Research data:** `Motherload ocean/Grok/Inbox/`, following its brief and templates. Say in your note which rows you changed and why.
-- **Not in `Motherload ocean/Docs/`.** Those files come from originals kept elsewhere. If you edit one, your version is kept, but that doc stops updating until the owner picks a version. Put your suggested wording in a note.
+- **Research data:** `Castaway Challenger Deep/Research/Inbox/`, following its brief and templates. Say in your note which rows you changed and why.
+- **Not in `Castaway Challenger Deep/Docs/`.** Those files come from originals kept elsewhere. If you edit one, your version is kept, but that doc stops updating until the owner picks a version. Put your suggested wording in a note.
 - **Anything else in the repository**, only when the owner directly asks: use a new branch and a pull request, and do not merge it.
 
 Start each commit message with `ChatGPT:`, because your commits appear under the owner's name. Never force-push, rewrite history, change settings or delete other people's files.

@@ -3,9 +3,9 @@
 Austin approved proceeding after reviewing the Inés and Mara sheets. These supersede the earlier Inés side silhouette for reference modeling while retaining the approved face 4 / torso 3 / lower body 6 and outfit. Earlier references remain available for identity and approved swimwear.
 
 ## References
-- [Inés clothed — front, side, back](References/Ines-approved-clothed-turnaround.png)
-- [Inés base body — front, side, back](References/Ines-approved-base-body-turnaround.png)
-- [Mara clothed and base body — front, side, back](References/Mara-approved-clothed-and-base-turnaround.png)
+- [Inés clothed — front, side, back](../References/Ines-approved-clothed-turnaround.png)
+- [Inés base body — front, side, back](../References/Ines-approved-base-body-turnaround.png)
+- [Mara clothed and base body — front, side, back](../References/Mara-approved-clothed-and-base-turnaround.png)
 
 ## Blender handoff
 1. Set orthographic front, side and rear image planes; normalize scale and align physical landmarks (head, shoulders, waist, hips, knees, ankles). Remove shoes from height calculations. Mara's 168 cm and printed measurements are provisional estimates, not measured body dimensions; use canonical story height if specified.
