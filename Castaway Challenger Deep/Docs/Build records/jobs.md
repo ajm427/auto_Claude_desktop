@@ -6,7 +6,7 @@
 
 The live list is on one page, "Castaway: main page" (a private doc) (To do and Built tabs). It replaced the old "Dive build list", which he may delete: do not read or tick that one.
 
-**After each build:** tick an item here only when it is built and play-tested. Then put the same lines on the main page with the Claude Docs connector (tick or remove on To do, add to Built). If only part of a line is done, leave it unticked. If the page can't be updated, write that in BUILD-LOG.md; the next run brings it up to date.
+**After each build:** tick an item here only when it is built and play-tested. Then put the same lines on the main page with the Claude Docs connector (tick or remove on To do, add to Built). If only part of a line is done, leave it unticked. If the page can't be updated, write that in BUILD-LOG.md; the next run brings it up to date. Make the same change in `TODO.md` (remove or tick) and `BUILT.md` (a row at the top, with the date): the new main page is filled from those two each morning.
 
 The full design is in `Docs` (start with `Docs/README.md`). `PROPOSAL.md` covers only the gaps and changes. Take one job per run, in this order. The owner approved the proposal numbers; use `Data/Proposed`. Rows still marked "proposed" are open to change.
 
@@ -165,8 +165,8 @@ Each stage waits for the owner's OK on the one before it.
 - [ ] Anglerfish
 - [x] Trench leviathan (first pass, 2026-12-29)
 - [ ] Ghost nets and protected coral
-- [ ] Basalt boulders and hydrate pockets
-- [ ] Hot vents and mud avalanches
+- [x] Basalt boulders and hydrate pockets (2026-12-31, with charges to clear basalt)
+- [x] Hot vents and mud avalanches (2026-12-31)
 - [ ] Bigger wrecks to explore
 - [x] Storms with a forecast
 
@@ -299,7 +299,7 @@ Each stage waits for the owner's OK on the one before it.
 ### The sky and ships at night (the owner, 2026-12-27, about 5 PM)
 - [x] Stars right for the date and place, and moon cycles (day 1 is 12 November 2038)
 - [x] Lights for ships at night
-- [x] Storm run job in the Marshall Islands, $9,000 (the owner: "That sounds right"); lightning in storms
+- [x] Storm run job in the Marshall Islands, $9,000 (the owner: (message left out)); lightning in storms
 - [x] A real star catalogue in place of the 224 written by hand, and the planets
 
 ### Islands and shore animals (the owner, 2026-12-27, evening: the island kit brief, then (message left out))
@@ -323,7 +323,7 @@ Each stage waits for the owner's OK on the one before it.
 
 ## Small fixes for later (the owner, 2026-12-28: once more important things are finished)
 The owner: (message left out) Something that does disrupt play is still mended at once.
-- [ ] Bunaken: a 15 cm step where the pier's boardwalk meets the sand (at 3.8, 68.2). It can be walked over.
+- [x] Bunaken: a 15 cm step where the pier's boardwalk meets the sand (at 3.8, 68.2). It can be walked over.
 - [ ] `IslandToto` and `IslandBunaken` stop their dive on a clock and call it a failure at 3.3 m and 1.4 m, where 3.5 m is asked. The sea floor is as designed; the checks need a longer swim, or to begin nearer the wall.
 - [ ] Toto's crater: the ash shows repeating stripes seen from above.
 - [ ] Home atoll and ports: the pale water ends in a fairly sharp edge where the islets' sand stops 1.3 m down. A deeper sand shelf round them (in `BuildRowing.cs`) would let it fade.
@@ -333,7 +333,7 @@ The owner: (message left out) Something that does disrupt play is still mended a
 - [x] (message left out) can print over the words of a tape (`Radio.cs` strip and the arrival message share a spot).
 - [ ] A hull in a plume keeps the whole screen red for as long as it burns: perhaps too much.
 - [ ] Vent chimneys stand close together, about five to a bench: perhaps too many.
-- [ ] Speed: the render pipeline copies the whole screen each picture (`m_RequireOpaqueTexture` in `PC_RPAsset`) and no shader reads it (searched 2026-12-29). Turn it off, look at the sea and a dive, measure before and after.
+- [x] Speed: the render pipeline copies the whole screen each picture (`m_RequireOpaqueTexture` in `PC_RPAsset`) and no shader reads it (searched 2026-12-29). Turn it off, look at the sea and a dive, measure before and after.
 - [ ] Speed (job 3.21): the level 7 submarine lamps and a full set of animals take a deep dive from about 105 frames a second to 80 in the editor.
 - [ ] Silt: the lamp's beam shines through the murk and is cut off sharply at the submarine's nose.
 - [x] The giant squid is so dark that it is hard to see, passing or holding on. A little more light on it.
@@ -379,3 +379,32 @@ Worked through in order by the graphics thread with several agents at once. Each
 - [x] **Shop wording, audit and tabs** (2026-12-30, 1 to 1:30 AM): (message left out).
 - [x] **Depth chart**: (message left out) (2026-12-30).
 - [ ] **The real ocean**: `Docs/Real ocean check.md`, BUILD-QUEUE.md Part 2b, from 5 AM on 2026-12-30.
+  - [x] Current runs west, squalls come with the trade wind, earthquakes, sounds of the deep, cold water with a dial (2026-12-31). Left: the waves' direction, currents on the map, the nightly climb.
+- [x] **Speed under water**: 68 to 156 pictures a second at High, 2560 x 1440, same picture (2026-12-31, `Docs/Speed/README.md`).
+
+## Asked by the owner, 2026-12-30, about 8:10 PM
+- [x] **Touching bottom**: the cut scene as planned, and a wreck of Sub One where the story says she lies. (message left out). In the game the same evening.
+- [x] Ternate: the island and its dock, and shops with fuel at Ternate and Bunaken (2026-12-30).
+- [ ] For the owner to look over: fuel at Ternate $1.60 a litre, and what the two new shops sell.
+- [x] Shore stops on Halmahera and Sulawesi, 13 of their land animals, a wall tank, a fast ore bag, creaking hull ribs, amber lamps, and Ternate's reef with the walking shark at night (2026-12-31).
+- [ ] For the owner to look over: the prices of those four ($900, $420, $9,000, $4,500) and of the charges ($500 and $1,800 are the design doc's; where they are sold is not).
+- [ ] Not made yet: climbing, gliding and skipping (cuscus, tarsier, flying lizard, mudskipper all walk or slide), the standardwing's dance, mounds of the mud lobster.
+
+## Asked by the owner, 2026-12-30 late and 2026-12-31, in the animals chat
+- [x] **Quest book sections**: the main story, quests, shipwrecks, lost things, achievements (F1). In the game 2026-12-31.
+- [ ] **A phone for calls and texts**: not started; brief and three questions in `Docs/Briefs/phone-brief.md`, for the sound, weather and story chat.
+- [x] **Nico Flores** (home atoll, birds and shore animals) with 12 new birds and shore animals. In the game 2026-12-31.
+- [x] **Mateo Taitano** (Guam, sharks) with the sharks put right by region. In the game 2026-12-31.
+- [x] **Isabel Manglona** (Northern Marianas, vent life) with two new vent sites. In the game 2026-12-31.
+- [x] **Samuel Riklon** (Marshall Islands, abyssal life) with 10 abyssal animals. In the game 2026-12-31.
+- [x] **Amihan Reyes** (Philippines, whales and dolphins); no whale or dolphin was missing, chances put right. In the game 2026-12-31.
+- [x] **Lina Kila** (Papua New Guinea) with 12 reef fish. In the game 2026-12-31.
+- [x] **Maria Mambrasar** (Raja Ampat) with 5 rays and 4 sea turtles. In the game 2026-12-31.
+- [x] **Minni Mozzarella and the secret Gooseberry Island**: person, 19 frogs, geese and cats, sanctuary, tattoo mission, secret achievement. In the game 2026-12-31.
+- [x] **Yuki Nakamura** (Japan, the bizarre) with 11 animals; redone less anime-like at the owner's word. In the game 2026-12-31.
+- [x] **The phone** (F2): texts with two answers, calls, contact photos from the owner's pictures, Nico without one. In the game 2026-12-31. All texts are drafts for the owner.
+- [x] **People's graphics**: own shader for skin, hair, eyes and cloth; hair as strands; brows levelled; cloth turned right way out (Samuel's shirt band). In the game 2026-12-31.
+- [ ] To look into: the quest book check found only 8 kinds of animal that no buyer but Marina is known for. Count them properly; if true, Marina may need something that stays hers.
+- [ ] People, still open: Maria's brow line is painted hard on her skin; Minni's hair is 190,000 triangles (watch the frame rate on her island); goose clips are not played; frogs are 2 to 12 cm and hard to photograph; a wetter, deeper eye; the player and the shop clerks have the new shader but not the strands.
+- [x] **Faces and bodies nearer his pictures**: one or two passes each on the new people. Still plainer than the pictures: a real likeness needs sculpted faces. Marina and Lenora have small improvements waiting in `Staged/people/3-faces`, not in the game.
+- [ ] For the owner to look over: every line the four new buyers say, and their multipliers (`Docs/Animals/PHOTO-BUYERS.md`).

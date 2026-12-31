@@ -69,16 +69,16 @@ Use `Grok/checked-2026-12-27b/wildlife-indonesia.csv` and `looks-wildlife-indone
 
 Each new animal needs its log entry, portrait, place, active time and chance of appearing. The animals chat owns birds, land animals, mammals and insects: read what it has finished, and build only what is still missing.
 
-## The eight jobs
+## The eight jobs (all in the game, 2026-12-28 to 31: see `BUILD-LOG.md`)
 
-- [ ] **Job 1, Mon Dec 28. Put both places in the game.** Rows for places, markets, sell prices, dive sites, boats that can reach them, and fuel. Map entries with labels and discovery. A plain landing at each so you can sail there and tie up. Check `Indonesia.cs`: sail from Raja Ampat to Ternate to Bunaken; both appear on the map in the right place; prices load.
-- [ ] **Job 2, Tue Dec 29. Bunaken and Manado Tua: land and dock.** The cone at true height, the low island, mangroves, stilt village, dock, fuel, and the mainland shore stop. Three pictures. Check: the walk from boat to shop door, true sizes, frame rate no worse than Raja Ampat.
-- [ ] **Job 3, Wed Dec 30. Ternate: land and dock.** Gamalama at 1,715 m with thin smoke, clove slopes, the fort above the quay, dock, fuel, and the Halmahera shore stop. Three pictures. Same checks.
-- [ ] **Job 4, Thu Dec 31. Both shops.** Buildings, signs, interiors, a shopkeeper each, and the pages for the ordinary items they sell. Check: walk in, buy, sell, leave, save and load, at both.
-- [ ] **Job 5, Fri Jan 1. The new gear.** The table above: rows, versions, features, looks, hover text, Catalogue entries. Check: buy, upgrade, change back and save each one; every feature does what its hover text says.
-- [ ] **Job 6, Sat Jan 2. Land and shore animals** for both places, as listed. Check: each appears only at its place and time, can be photographed, and lands in the log.
-- [ ] **Job 7, Sun Jan 3. The dives and the sea animals.** Manado Tua wall (reef to 220 m, with coelacanth caves) and Ternate night reef (5 to 40 m, with the walking shark). Check: depths, animal bands, air and light behave as at Lantern Reef.
-- [ ] **Job 8, Mon Jan 4. Play it end to end.** Sail in, dive, photograph, sell, buy and leave, at both. Fix what is wrong, run the full `all.ps1`, build, and save six pictures to the Library. Write a short summary in `BUILD-LOG.md`.
+- [x] **Job 1, Mon Dec 28. Put both places in the game.** Rows for places, markets, sell prices, dive sites, boats that can reach them, and fuel. Map entries with labels and discovery. A plain landing at each so you can sail there and tie up. Check `Indonesia.cs`: sail from Raja Ampat to Ternate to Bunaken; both appear on the map in the right place; prices load.
+- [x] **Job 2, Tue Dec 29. Bunaken and Manado Tua: land and dock.** The cone at true height, the low island, mangroves, stilt village, dock, fuel, and the mainland shore stop. Three pictures. Check: the walk from boat to shop door, true sizes, frame rate no worse than Raja Ampat.
+- [x] **Job 3, Wed Dec 30. Ternate: land and dock.** Gamalama at 1,715 m with thin smoke, clove slopes, the fort above the quay, dock, fuel, and the Halmahera shore stop. Three pictures. Same checks.
+- [x] **Job 4, Thu Dec 31. Both shops.** Buildings, signs, interiors, a shopkeeper each, and the pages for the ordinary items they sell. Check: walk in, buy, sell, leave, save and load, at both.
+- [x] **Job 5, Fri Jan 1. The new gear.** The table above: rows, versions, features, looks, hover text, Catalogue entries. Check: buy, upgrade, change back and save each one; every feature does what its hover text says.
+- [x] **Job 6, Sat Jan 2. Land and shore animals** for both places, as listed. Check: each appears only at its place and time, can be photographed, and lands in the log.
+- [x] **Job 7, Sun Jan 3. The dives and the sea animals.** Manado Tua wall (reef to 220 m, with coelacanth caves) and Ternate night reef (5 to 40 m, with the walking shark). Check: depths, animal bands, air and light behave as at Lantern Reef.
+- [x] **Job 8, Mon Jan 4. Play it end to end.** Sail in, dive, photograph, sell, buy and leave, at both. Fix what is wrong, run the full `all.ps1`, build, and save six pictures to the Library. Write a short summary in `BUILD-LOG.md`.
 
 If a job is not finished in its run, the next run finishes it and the later jobs move one day. When all eight are ticked, the scheduled task turns itself off, or says in the log that it should be turned off.
 

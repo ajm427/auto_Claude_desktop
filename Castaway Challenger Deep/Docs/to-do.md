@@ -4,8 +4,8 @@ Everything still open, in the order it is likely to be built. Small faults are a
 
 ## Dive sites and zones
 
-- [ ] Ternate: island, shop and dive
-- [ ] The trenches: the cut scene at the bottom and the walk on the floor (the dive itself is built)
+- [ ] Ternate: the dive, and a shore stop on Halmahera (the island, dock and shop are built)
+- [ ] The trenches: the walk on the floor (the dive and the cut scene are built)
 
 ## Graphics
 
@@ -28,10 +28,10 @@ Everything still open, in the order it is likely to be built. Small faults are a
 - [ ] Six consumables, and the last relics
 - [ ] Charges for basalt boulders, hydrate gas blasts and mud avalanches
 - [ ] Ghost nets and protected coral
-- [ ] Dive catamaran, and Bunaken’s shop and fuel
+- [ ] Dive catamaran
 - [ ] The abyss suit: nine parts and nine tasks
 - [ ] Favourite ores shown at each market
-- [ ] Three new boats: the fastest boat, a glass-keel boat and a cargo ship (designed, not in the game yet)
+- [x] Three new boats: the fastest boat, a glass-keel boat and a cargo ship (in the game)
 
 ## Story
 
@@ -53,6 +53,6 @@ Everything still open, in the order it is likely to be built. Small faults are a
 
 - [ ] The screen stays red the whole time the hull is in a vent’s smoke
 - [ ] Vent chimneys may stand too close together
-- [ ] A 15 cm step on Bunaken’s boardwalk
+- [x] A 15 cm step on Bunaken’s boardwalk
 - [ ] A sharp pale edge in the shallows round the home atoll
 - [ ] The lamp beam cuts off sharply in silt

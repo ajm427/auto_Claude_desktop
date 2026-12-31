@@ -2,11 +2,11 @@
 
 Written by `python Tools/Creatures/kinds.py --list Docs/ANIMAL-CHECKLIST.md`; do not edit by hand. Run it again after any animal job.
 
-**357 animals listed.** 340 have a model and a log entry in the game, 333 can be met in a dive or on a shore that is built now, 350 have checked facts. **0 more are wanted** (`Tools/Creatures/wanted.csv`).
+**447 animals listed.** 427 have a model and a log entry in the game, 419 can be met in a dive or on a shore that is built now, 437 have checked facts. **0 more are wanted** (`Tools/Creatures/wanted.csv`).
 
 *Model*: built and in the game. *Log*: has its page in the wildlife log. *Can be met*: a dive or shore is built now where it lives, at its depth. If not, the list says what it waits for.
 
-## Sharks: 194 made, 0 to make, 42 types
+## Sharks: 197 made, 0 to make, 42 types
 
 | Animal | Kind | Model | Log | Can be met | Facts checked |
 |---|---|---|---|---|---|
@@ -55,7 +55,7 @@ Written by `python Tools/Creatures/kinds.py --list Docs/ANIMAL-CHECKLIST.md`; do
 | Bigeyed sixgill shark, *Hexanchus nakamurai* | species | [x] | [x] | [x] | [x] |
 | **Crocodile shark** (1 of 1) | | | | | |
 | Crocodile shark, *Pseudocarcharias kamoharai* | species | [x] | [x] | [x] | [x] |
-| **Deep-water catsharks** (21 of 21) | | | | | |
+| **Deep-water catsharks** (22 of 22) | | | | | |
 | Fedorov's catshark, *Apristurus fedorovi* | species | [x] | [x] | [x] | [x] |
 | Longfin catshark, *Apristurus herklotsi* | species | [x] | [x] | [x] | [x] |
 | Japanese catshark, *Apristurus japonicus* | species | [x] | [x] | [ ] needs a dive at Japan | [x] |
@@ -77,6 +77,7 @@ Written by `python Tools/Creatures/kinds.py --list Docs/ANIMAL-CHECKLIST.md`; do
 | Spongehead catshark, *Apristurus spongiceps* | species | [x] | [x] | [ ] needs a dive at Raja Ampat | [x] |
 | Velvet catshark, *Parmaturus lanatus* | species | [x] | [x] | [ ] needs a dive at Raja Ampat | [x] |
 | Indonesian filetail catshark, *Dichichthys nigripalatum* | species | [x] | [x] | [ ] needs a dive at Raja Ampat | [x] |
+| Milk-eye catshark, *Apristurus nakayai* | species | [x] | [x] | [x] | [x] |
 | **Finback catsharks** (5 of 5) | | | | | |
 | Graceful catshark, *Proscyllium habereri* | species | [x] | [x] | [x] | [x] |
 | Magnificent catshark, *Proscyllium venustum* | species | [x] | [x] | [x] | [x] |
@@ -89,7 +90,7 @@ Written by `python Tools/Creatures/kinds.py --list Docs/ANIMAL-CHECKLIST.md`; do
 | Goblin shark, *Mitsukurina owstoni* | species | [x] | [x] | [x] | [x] |
 | **Great white shark** (1 of 1) | | | | | |
 | Great white shark, *Carcharodon carcharias* | species | [x] | [x] | [x] | [x] |
-| **Gulper sharks** (12 of 12) | | | | | |
+| **Gulper sharks** (13 of 13) | | | | | |
 | Dwarf gulper shark, *Centrophorus atromarginatus* | species | [x] | [x] | [x] | [x] |
 | Gulper shark, *Centrophorus granulosus* | species | [x] | [x] | [x] | [x] |
 | Smallfin gulper shark, *Centrophorus moluccensis* | species | [x] | [x] | [x] | [x] |
@@ -102,6 +103,7 @@ Written by `python Tools/Creatures/kinds.py --list Docs/ANIMAL-CHECKLIST.md`; do
 | Lowfin gulper shark, *Centrophorus lusitanicus* | species | [x] | [x] | [x] | [x] |
 | Arrowhead dogfish, *Deania profundorum* | species | [x] | [x] | [x] | [x] |
 | Longfin gulper shark, *Centrophorus longipinnis* | species | [x] | [x] | [ ] needs a dive at Papua New Guinea, Raja Ampat | [x] |
+| Longsnout dogfish, *Deania quadrispinosa* | species | [x] | [x] | [x] | [x] |
 | **Hammerheads** (4 of 4) | | | | | |
 | Scalloped hammerhead, *Sphyrna lewini* | species | [x] | [x] | [x] | [x] |
 | Great hammerhead, *Sphyrna mokarran* | species | [x] | [x] | [x] | [x] |
@@ -179,7 +181,7 @@ Written by `python Tools/Creatures/kinds.py --list Docs/ANIMAL-CHECKLIST.md`; do
 | Pacific spadenose shark, *Scoliodon macrorhynchos* | species | [x] | [x] | [x] | [x] |
 | Australian sharpnose shark, *Rhizoprionodon taylori* | species | [x] | [x] | [x] | [x] |
 | Borneo broadfin shark, *Lamiopsis tephrodes* | species | [x] | [x] | [x] | [x] |
-| **Spurdogs** (12 of 12) | | | | | |
+| **Spurdogs** (13 of 13) | | | | | |
 | Shortspine spurdog, *Squalus mitsukurii* | species | [x] | [x] | [x] | [x] |
 | Mandarin dogfish, *Cirrhigaleus barbifer* | species | [x] | [x] | [x] | [x] |
 | Longnose spurdog, *Squalus blainville* | species | [x] | [x] | [x] | [x] |
@@ -192,6 +194,7 @@ Written by `python Tools/Creatures/kinds.py --list Docs/ANIMAL-CHECKLIST.md`; do
 | Philippines spurdog, *Squalus montalbani* | species | [x] | [x] | [x] | [x] |
 | Edmunds' spurdog, *Squalus edmundsi* | species | [x] | [x] | [ ] needs a dive at Raja Ampat | [x] |
 | Indonesian shortsnout spurdog, *Squalus hemipinnis* | species | [x] | [x] | [x] | [x] |
+| Fatspine spurdog, *Squalus crassispinus* | species | [x] | [x] | [x] | [x] |
 | **Swellsharks** (4 of 4) | | | | | |
 | Japanese swellshark, *Cephaloscyllium umbratile* | species | [x] | [x] | [x] | [x] |
 | Stevens' swellshark, *Cephaloscyllium stevensi* | species | [x] | [x] | [ ] needs a dive at Papua New Guinea | [x] |
@@ -288,7 +291,7 @@ Written by `python Tools/Creatures/kinds.py --list Docs/ANIMAL-CHECKLIST.md`; do
 | **Sperm whale** (1 of 1) | | | | | |
 | Sperm whale, *Physeter macrocephalus* | species | [x] | [x] | [x] | [x] |
 
-## Dolphins: 24 made, 0 to make, 15 types
+## Dolphins: 25 made, 0 to make, 15 types
 
 | Animal | Kind | Model | Log | Can be met | Facts checked |
 |---|---|---|---|---|---|
@@ -297,9 +300,10 @@ Written by `python Tools/Creatures/kinds.py --list Docs/ANIMAL-CHECKLIST.md`; do
 | **Bottlenose dolphins** (2 of 2) | | | | | |
 | Common bottlenose dolphin, *Tursiops truncatus* | species | [x] | [x] | [x] | [x] |
 | Indo-Pacific bottlenose dolphin, *Tursiops aduncus* | species | [x] | [x] | [x] | [x] |
-| **Common dolphins** (2 of 2) | | | | | |
+| **Common dolphins** (3 of 3) | | | | | |
 | Common dolphin, *Delphinus delphis delphis* | subspecies | [x] | [x] | [x] | [x] |
-| Indo-Pacific common dolphin, *Delphinus delphis tropicalis* | subspecies | [x] | [x] | [x] | [x] |
+| Indo-Pacific common dolphin, *Delphinus delphis tropicalis* | subspecies | [x] | [x] | [ ] needs a dive at South China Sea | [x] |
+| Long-beaked common dolphin, *Delphinus delphis (long-beaked form)* | regional form | [x] | [x] | [x] | [x] |
 | **Fraser's dolphin** (1 of 1) | | | | | |
 | Fraser's dolphin, *Lagenodelphis hosei* | species | [x] | [x] | [x] | [x] |
 | **Killer whales** (3 of 3) | | | | | |
@@ -322,8 +326,8 @@ Written by `python Tools/Creatures/kinds.py --list Docs/ANIMAL-CHECKLIST.md`; do
 | Pygmy killer whale, *Feresa attenuata* | species | [x] | [x] | [x] | [x] |
 | Melon-headed whale, *Peponocephala electra* | species | [x] | [x] | [x] | [x] |
 | **Snubfin dolphins** (2 of 2) | | | | | |
-| Irrawaddy dolphin, *Orcaella brevirostris* | species | [x] | [x] | [x] | [x] |
-| Australian snubfin dolphin, *Orcaella heinsohni* | species | [x] | [x] | [x] | [x] |
+| Irrawaddy dolphin, *Orcaella brevirostris* | species | [x] | [x] | [ ] needs a dive at Malampaya Sound | [x] |
+| Australian snubfin dolphin, *Orcaella heinsohni* | species | [x] | [x] | [ ] needs a dive at Gulf of Papua | [x] |
 | **Spinner dolphins** (2 of 2) | | | | | |
 | Gray's spinner dolphin, *Stenella longirostris longirostris* | subspecies | [x] | [x] | [x] | [x] |
 | Dwarf spinner dolphin, *Stenella longirostris roseiventris* | subspecies | [x] | [x] | [x] | [x] |
@@ -341,14 +345,16 @@ Written by `python Tools/Creatures/kinds.py --list Docs/ANIMAL-CHECKLIST.md`; do
 | Dall's porpoise (truei type), *Phocoenoides dalli truei* | subspecies | [x] | [x] | [x] | [x] |
 | **Finless porpoises** (2 of 2) | | | | | |
 | East Asian finless porpoise (sunameri), *Neophocaena asiaeorientalis sunameri* | subspecies | [x] | [x] | [x] | [x] |
-| Indo-Pacific finless porpoise, *Neophocaena phocaenoides* | species | [x] | [x] | [x] | [x] |
+| Indo-Pacific finless porpoise, *Neophocaena phocaenoides* | species | [x] | [x] | [ ] needs a dive at Java Sea | [x] |
 | **Harbour porpoise, Pacific subspecies** (1 of 1) | | | | | |
 | Harbour porpoise, Pacific subspecies, *Phocoena phocoena vomerina* | subspecies | [x] | [x] | [x] | [x] |
 
-## Other sea animals: 56 made, 0 to make, 43 types
+## Other sea animals: 98 made, 0 to make, 74 types
 
 | Animal | Kind | Model | Log | Can be met | Facts checked |
 |---|---|---|---|---|---|
+| **Abyssal brittle star** (1 of 1) | | | | | |
+| Abyssal brittle star, *Ophiosphalma glabrum* | species | [x] | [x] | [x] | [x] |
 | **Abyssal mud star** (1 of 1) | | | | | |
 | Abyssal mud star, *Eremicaster pacificus* | species | [x] | [x] | [x] | [x] |
 | **Abyssal squat lobster** (1 of 1) | | | | | |
@@ -357,10 +363,15 @@ Written by `python Tools/Creatures/kinds.py --list Docs/ANIMAL-CHECKLIST.md`; do
 | Abyssal amphipod, *Eurythenes gryllus* | species | [x] | [x] | [x] | [x] |
 | Hadal amphipod, *Hirondellea gigas* | species | [x] | [x] | [x] | [x] |
 | Supergiant amphipod, *Alicella gigantea* | species | [x] | [x] | [x] | [x] |
+| **Angelfish** (2 of 2) | | | | | |
+| Emperor angelfish, *Pomacanthus imperator* | species | [x] | [x] | [x] | [x] |
+| Regal angelfish, *Pygoplites diacanthus* | species | [x] | [x] | [x] | [x] |
 | **Anglerfish** (3 of 3) | | | | | |
 | Humpback anglerfish (black seadevil), *Melanocetus johnsonii* | species | [x] | [x] | [x] | [x] |
 | Murray's abyssal anglerfish, *Melanocetus murrayi* | species | [x] | [x] | [x] | [x] |
 | Krøyer's deep-sea anglerfish, *Ceratias holboelli* | species | [x] | [x] | [x] | [x] |
+| **Barreleye** (1 of 1) | | | | | |
+| Barreleye, *Macropinna microstoma* | species | [x] | [x] | [x] | [x] |
 | **Bigeye tuna** (1 of 1) | | | | | |
 | Bigeye tuna, *Thunnus obesus* | species | [x] | [x] | [x] | [x] |
 | **Bigfin squid** (1 of 1) | | | | | |
@@ -369,38 +380,63 @@ Written by `python Tools/Creatures/kinds.py --list Docs/ANIMAL-CHECKLIST.md`; do
 | Black dragonfish (ribbon sawtail fish), *Idiacanthus fasciola* | species | [x] | [x] | [x] | [x] |
 | **Black vent snail** (1 of 1) | | | | | |
 | Black vent snail, *Ifremeria nautilei* | species | [x] | [x] | [x] | [x] |
+| **Blob sculpin** (1 of 1) | | | | | |
+| Blob sculpin, *Psychrolutes phrictus* | species | [x] | [x] | [x] | [x] |
+| **Butterflyfish** (2 of 2) | | | | | |
+| Threadfin butterflyfish, *Chaetodon auriga* | species | [x] | [x] | [x] | [ ] |
+| Raccoon butterflyfish, *Chaetodon lunula* | species | [x] | [x] | [x] | [x] |
+| **Casper octopus** (1 of 1) | | | | | |
+| Casper octopus, *Incirrata, not yet named* | species | [x] | [x] | [x] | [x] |
 | **Chambered nautilus** (1 of 1) | | | | | |
 | Chambered nautilus, *Nautilus pompilius* | species | [x] | [x] | [x] | [x] |
 | **Clown anemonefish** (1 of 1) | | | | | |
 | Clown anemonefish, *Amphiprion ocellaris* | species | [x] | [x] | [x] | [x] |
+| **Coffinfish (sea toad)** (1 of 1) | | | | | |
+| Coffinfish (sea toad), *Chaunax abei* | species | [x] | [x] | [x] | [x] |
 | **Common fangtooth** (1 of 1) | | | | | |
 | Common fangtooth, *Anoplogaster cornuta* | species | [x] | [x] | [x] | [x] |
 | **Cusk eels** (4 of 4) | | | | | |
 | Bassozetus cusk eel, *Bassozetus normalis* | species | [x] | [x] | [x] | [x] |
-| Faceless cusk, *Typhlonus nasus* | species | [x] | [ ] | [x] | [x] |
-| Galathea cusk eel, *Abyssobrotula galatheae* | species | [x] | [ ] | [x] | [x] |
-| Bony-eared assfish, *Acanthonus armatus* | species | [x] | [ ] | [x] | [x] |
+| Faceless cusk, *Typhlonus nasus* | species | [x] | [x] | [x] | [x] |
+| Galathea cusk eel, *Abyssobrotula galatheae* | species | [x] | [x] | [x] | [x] |
+| Bony-eared assfish, *Acanthonus armatus* | species | [x] | [x] | [x] | [x] |
+| **Damselfish** (1 of 1) | | | | | |
+| Blue-green chromis, *Chromis viridis* | species | [x] | [x] | [x] | [ ] |
+| **Deep-sea hagfish** (1 of 1) | | | | | |
+| Deep-sea hagfish, *Eptatretus okinoseanus* | species | [x] | [x] | [x] | [x] |
 | **Deep-sea prawn** (1 of 1) | | | | | |
 | Deep-sea prawn, *Benthesicymus crenatus* | species | [x] | [x] | [x] | [x] |
 | **Deep-water arrowtooth eel** (1 of 1) | | | | | |
-| Deep-water arrowtooth eel, *Histiobranchus bathybius* | species | [x] | [ ] | [x] | [x] |
+| Deep-water arrowtooth eel, *Histiobranchus bathybius* | species | [x] | [x] | [x] | [x] |
 | **Dumbo octopus** (1 of 1) | | | | | |
 | Dumbo octopus, *Grimpoteuthis (genus)* | species | [x] | [x] | [x] | [x] |
+| **Eagle rays** (1 of 1) | | | | | |
+| Spotted eagle ray, *Aetobatus ocellatus* | species | [x] | [x] | [x] | [x] |
 | **Endo's anglerfish** (1 of 1) | | | | | |
 | Endo's anglerfish, *Lophiodes endoi* | species | [x] | [x] | [x] | [x] |
+| **Flapjack octopus (mendako)** (1 of 1) | | | | | |
+| Flapjack octopus (mendako), *Opisthoteuthis depressa* | species | [x] | [x] | [x] | [x] |
 | **Giant isopod** (1 of 1) | | | | | |
 | Giant isopod, *Bathynomus (western Pacific species such as B. doederleini, B. kensleyi, B. jamesi)* | species | [x] | [x] | [x] | [x] |
+| **Giant oarfish** (1 of 1) | | | | | |
+| Giant oarfish, *Regalecus russelii* | species | [x] | [x] | [x] | [x] |
+| **Giant sea spider** (1 of 1) | | | | | |
+| Giant sea spider, *Colossendeis colossea* | species | [x] | [x] | [x] | [x] |
+| **Giant siphonophore** (1 of 1) | | | | | |
+| Giant siphonophore, *Praya dubia* | species | [x] | [x] | [x] | [x] |
 | **Giant squid** (1 of 1) | | | | | |
 | Giant squid, *Architeuthis dux* | species | [x] | [x] | [x] | [x] |
-| **Green sea turtle** (1 of 1) | | | | | |
-| Green sea turtle, *Chelonia mydas* | species | [x] | [x] | [x] | [x] |
+| **Glass octopus** (1 of 1) | | | | | |
+| Glass octopus, *Vitreledonella richardi* | species | [x] | [x] | [x] | [x] |
 | **Grenadiers** (2 of 2) | | | | | |
 | Rough abyssal grenadier, *Coryphaenoides yaquinae* | species | [x] | [x] | [x] | [x] |
 | Abyssal grenadier, *Coryphaenoides armatus* | species | [x] | [x] | [x] | [x] |
 | **Gulper eel (pelican eel)** (1 of 1) | | | | | |
 | Gulper eel (pelican eel), *Eurypharynx pelecanoides* | species | [x] | [x] | [x] | [x] |
+| **Gummy squirrel** (1 of 1) | | | | | |
+| Gummy squirrel, *Psychropotes longicauda (group)* | species | [x] | [x] | [x] | [x] |
 | **Highfin lizardfish** (1 of 1) | | | | | |
-| Highfin lizardfish, *Bathysaurus mollis* | species | [x] | [ ] | [x] | [x] |
+| Highfin lizardfish, *Bathysaurus mollis* | species | [x] | [x] | [x] | [x] |
 | **Humphead wrasse** (1 of 1) | | | | | |
 | Humphead wrasse, *Cheilinus undulatus* | species | [x] | [x] | [x] | [x] |
 | **Indonesian coelacanth** (1 of 1) | | | | | |
@@ -410,55 +446,103 @@ Written by `python Tools/Creatures/kinds.py --list Docs/ANIMAL-CHECKLIST.md`; do
 | **Lanternfish** (2 of 2) | | | | | |
 | Parr's lanternfish, *Diaphus parri* | species | [x] | [x] | [x] | [x] |
 | Japanese lanternfish, *Diaphus watasei* | species | [x] | [x] | [x] | [x] |
+| **Long-spined abyssal urchin** (1 of 1) | | | | | |
+| Long-spined abyssal urchin, *Plesiodiadema globulosum* | species | [x] | [x] | [x] | [x] |
+| **Manta and devil rays** (3 of 3) | | | | | |
+| Reef manta ray, *Mobula alfredi* | species | [x] | [x] | [x] | [x] |
+| Oceanic manta ray, *Mobula birostris* | species | [x] | [x] | [x] | [x] |
+| Bentfin devil ray, *Mobula thurstoni* | species | [x] | [x] | [x] | [x] |
 | **Moon jellyfish** (1 of 1) | | | | | |
 | Moon jellyfish, *Aurelia (species complex; A. coerulea around Japan)* | species | [x] | [x] | [x] | [x] |
+| **Moorish idol** (1 of 1) | | | | | |
+| Moorish idol, *Zanclus cornutus* | species | [x] | [x] | [x] | [x] |
 | **Pacific hatchetfish** (1 of 1) | | | | | |
 | Pacific hatchetfish, *Argyropelecus affinis* | species | [x] | [x] | [x] | [x] |
+| **Parrotfish** (1 of 1) | | | | | |
+| Pacific steephead parrotfish, *Chlorurus microrhinos* | species | [x] | [x] | [x] | [x] |
 | **Pricklefish** (1 of 1) | | | | | |
 | Pricklefish, *Acanthochaenus luetkenii* | species | [x] | [x] | [x] | [x] |
-| **Reef manta ray** (1 of 1) | | | | | |
-| Reef manta ray, *Mobula alfredi* | species | [x] | [x] | [x] | [x] |
 | **Sea pig** (1 of 1) | | | | | |
 | Sea pig, *Scotoplanes globosa* | species | [x] | [x] | [x] | [x] |
+| **Sea turtles** (5 of 5) | | | | | |
+| Green sea turtle, *Chelonia mydas* | species | [x] | [x] | [x] | [x] |
+| Hawksbill turtle, *Eretmochelys imbricata* | species | [x] | [x] | [x] | [x] |
+| Olive ridley turtle, *Lepidochelys olivacea* | species | [x] | [x] | [x] | [x] |
+| Leatherback turtle, *Dermochelys coriacea* | species | [x] | [x] | [x] | [x] |
+| Loggerhead turtle, *Caretta caretta* | species | [x] | [x] | [x] | [x] |
+| **Six-armed abyssal star** (1 of 1) | | | | | |
+| Six-armed abyssal star, *Freyastera sp.* | species | [x] | [x] | [x] | [x] |
+| **Slender snipe eel** (1 of 1) | | | | | |
+| Slender snipe eel, *Nemichthys scolopaceus* | species | [x] | [x] | [x] | [x] |
 | **Sloane's viperfish** (1 of 1) | | | | | |
 | Sloane's viperfish, *Chauliodus sloani* | species | [x] | [x] | [x] | [x] |
 | **Snailfish** (3 of 3) | | | | | |
 | Mariana snailfish, *Pseudoliparis swirei* | species | [x] | [x] | [x] | [x] |
 | Japan Trench snailfish, *Pseudoliparis belyaevi* | species | [x] | [x] | [ ] needs a dive at Japan | [x] |
-| Ethereal snailfish, *Liparidae (not yet named)* | species | [x] | [ ] | [x] | [x] |
+| Ethereal snailfish, *Liparidae (not yet named)* | species | [x] | [x] | [x] | [x] |
 | **Spiderfishes** (3 of 3) | | | | | |
-| Abyssal spiderfish, *Bathypterois longipes* | species | [x] | [ ] | [x] | [x] |
-| Tripodfish, *Bathypterois grallator* | species | [x] | [ ] | [x] | [x] |
-| Grideye fish, *Ipnops meadi* | species | [x] | [ ] | [x] | [x] |
+| Abyssal spiderfish, *Bathypterois longipes* | species | [x] | [x] | [x] | [x] |
+| Tripodfish, *Bathypterois grallator* | species | [x] | [x] | [x] | [x] |
+| Grideye fish, *Ipnops meadi* | species | [x] | [x] | [x] | [x] |
+| **Stalked glass sponge** (1 of 1) | | | | | |
+| Stalked glass sponge, *Hyalonema sp.* | species | [x] | [x] | [x] | [x] |
+| **Stilt shrimp** (1 of 1) | | | | | |
+| Stilt shrimp, *Bathystylodactylus cf. bathyalis* | subspecies | [x] | [x] | [x] | [x] |
+| **Stingrays** (2 of 2) | | | | | |
+| Bluespotted ribbontail ray, *Taeniura lymma* | species | [x] | [x] | [x] | [x] |
+| Blotched fantail ray, *Taeniurops meyeni* | species | [x] | [x] | [x] | [x] |
+| **Surgeonfish and unicornfish** (3 of 3) | | | | | |
+| Palette surgeonfish (blue tang), *Paracanthurus hepatus* | species | [x] | [x] | [x] | [x] |
+| Convict tang, *Acanthurus triostegus* | species | [x] | [x] | [x] | [x] |
+| Orangespine unicornfish, *Naso lituratus* | species | [x] | [x] | [x] | [x] |
 | **Swimming sea cucumber** (1 of 1) | | | | | |
-| Swimming sea cucumber, *Enypniastes eximia* | species | [x] | [ ] | [x] | [x] |
+| Swimming sea cucumber, *Enypniastes eximia* | species | [x] | [x] | [x] | [x] |
+| **Trailing-arm anemone** (1 of 1) | | | | | |
+| Trailing-arm anemone, *Relicanthus sp.* | species | [x] | [x] | [x] | [x] |
 | **Trench jellyfish** (1 of 1) | | | | | |
 | Trench jellyfish, *Ulmaridae (family)* | species | [x] | [x] | [x] | [x] |
 | **Trench leviathan** (1 of 1) | | | | | |
 | Trench leviathan, *not a real species* | species | [x] | [x] | [x] | [x] |
 | **Trench sea cucumber** (1 of 1) | | | | | |
 | Trench sea cucumber, *Elpidiidae (family)* | species | [x] | [x] | [x] | [x] |
+| **Triggerfish** (1 of 1) | | | | | |
+| Clown triggerfish, *Balistoides conspicillum* | species | [x] | [x] | [x] | [x] |
+| **Umbellula sea pen** (1 of 1) | | | | | |
+| Umbellula sea pen, *Umbellula sp.* | species | [x] | [x] | [x] | [x] |
 | **Vampire squid** (1 of 1) | | | | | |
 | Vampire squid, *Vampyroteuthis infernalis* | species | [x] | [x] | [x] | [x] |
 | **Vent mussel** (1 of 1) | | | | | |
 | Vent mussel, *Bathymodiolus septemdierum* | species | [x] | [x] | [x] | [x] |
 | **Vent shrimp** (1 of 1) | | | | | |
 | Vent shrimp, *Rimicaris loihi* | species | [x] | [x] | [x] | [x] |
+| **Venus' flower basket** (1 of 1) | | | | | |
+| Venus' flower basket, *Euplectella aspergillum* | species | [x] | [x] | [x] | [x] |
+| **White spiny sea cucumber** (1 of 1) | | | | | |
+| White spiny sea cucumber, *Oneirophanta mutabilis* | species | [x] | [x] | [x] | [x] |
+| **Wrasses** (1 of 1) | | | | | |
+| Bluestreak cleaner wrasse, *Labroides dimidiatus* | species | [x] | [x] | [x] | [ ] |
 | **Xenophyophore** (1 of 1) | | | | | |
 | Xenophyophore, *Syringammina (genus)* | species | [x] | [x] | [x] | [x] |
 | **Yellow and blueback fusilier** (1 of 1) | | | | | |
 | Yellow and blueback fusilier, *Caesio teres* | species | [x] | [x] | [x] | [x] |
 
-## Birds: 33 made, 0 to make, 20 types
+## Birds: 53 made, 0 to make, 26 types
 
 | Animal | Kind | Model | Log | Can be met | Facts checked |
 |---|---|---|---|---|---|
+| **Birds of paradise** (1 of 1) | | | | | |
+| Wallace's standardwing (male), *Semioptera wallacii halmaherae* | subspecies | [x] | [ ] | [x] | [x] |
 | **Black-tailed gull (umineko)** (1 of 1) | | | | | |
 | Black-tailed gull (umineko), *Larus crassirostris* | species | [x] | [x] | [x] | [x] |
 | **Boobies** (3 of 3) | | | | | |
 | Brown booby, *Sula leucogaster* | species | [x] | [x] | [x] | [x] |
 | Red-footed booby (white form), *Sula sula* | species | [x] | [x] | [x] | [x] |
 | Masked booby, *Sula dactylatra* | species | [x] | [x] | [x] | [x] |
+| **Cockatoos** (1 of 1) | | | | | |
+| White cockatoo, *Cacatua alba* | species | [x] | [ ] | [x] | [x] |
+| **Curlews** (2 of 2) | | | | | |
+| Whimbrel (Siberian form), *Numenius phaeopus variegatus* | subspecies | [x] | [x] | [x] | [x] |
+| Bristle-thighed curlew, *Numenius tahitiensis* | species | [x] | [x] | [x] | [x] |
 | **Doves and pigeons** (4 of 4) | | | | | |
 | Mariana fruit dove, *Ptilinopus roseicapilla* | species | [x] | [x] | [x] | [x] |
 | Black wood pigeon (karasubato), *Columba janthina* | species | [x] | [x] | [x] | [x] |
@@ -473,17 +557,30 @@ Written by `python Tools/Creatures/kinds.py --list Docs/ANIMAL-CHECKLIST.md`; do
 | **Frigatebirds** (2 of 2) | | | | | |
 | Great frigatebird (male), *Fregata minor* | species | [x] | [x] | [x] | [x] |
 | Lesser frigatebird (male), *Fregata ariel* | species | [x] | [x] | [x] | [x] |
+| **Geese** (7 of 7) | | | | | |
+| Embden goose, *Anser anser domesticus* | subspecies | [x] | [x] | [x] | [x] |
+| Toulouse goose, *Anser anser domesticus* | subspecies | [x] | [x] | [x] | [x] |
+| Chinese goose, *Anser cygnoides domesticus* | subspecies | [x] | [x] | [x] | [x] |
+| African goose, *Anser cygnoides domesticus* | subspecies | [x] | [x] | [x] | [x] |
+| Greater white-fronted goose (magan), *Anser albifrons* | species | [x] | [x] | [x] | [x] |
+| Bean goose (Middendorff's form, ohishikui), *Anser fabalis middendorffii* | subspecies | [x] | [x] | [x] | [x] |
+| Pacific brent goose (kokugan), *Branta bernicla nigricans* | subspecies | [x] | [x] | [x] | [x] |
 | **Hornbills** (2 of 2) | | | | | |
 | Visayan hornbill (tarictic), *Penelopides panini* | species | [ ] | [ ] | [ ] no port where it lives | [ ] |
 | Blyth's hornbill, *Rhyticeros plicatus* | species | [x] | [x] | [x] | [x] |
 | **Japanese cormorant (umiu)** (1 of 1) | | | | | |
 | Japanese cormorant (umiu), *Phalacrocorax capillatus* | species | [x] | [x] | [x] | [x] |
+| **Kingfishers** (3 of 3) | | | | | |
+| New Britain kingfisher, *Todiramphus albonotatus* | species | [x] | [x] | [x] | [x] |
+| Mariana kingfisher (sihek), *Todiramphus albicilla* | species | [x] | [x] | [x] | [x] |
+| Collared kingfisher, *Todiramphus chloris* | species | [x] | [ ] | [x] | [x] |
 | **Mariana crow (åga)** (1 of 1) | | | | | |
 | Mariana crow (åga), *Corvus kubaryi* | species | [ ] | [ ] | [ ] no port where it lives | [ ] |
-| **Micronesian megapode** (1 of 1) | | | | | |
+| **Megapodes** (2 of 2) | | | | | |
 | Micronesian megapode, *Megapodius laperouse* | species | [x] | [x] | [x] | [x] |
-| **New Britain kingfisher** (1 of 1) | | | | | |
-| New Britain kingfisher, *Todiramphus albonotatus* | species | [x] | [x] | [x] | [x] |
+| Maleo, *Macrocephalon maleo* | species | [x] | [ ] | [x] | [x] |
+| **Micronesian starling (sali)** (1 of 1) | | | | | |
+| Micronesian starling (sali), *Aplonis opaca* | species | [x] | [x] | [x] | [x] |
 | **Noddies** (2 of 2) | | | | | |
 | Brown noddy, *Anous stolidus* | species | [x] | [x] | [x] | [x] |
 | Black noddy, *Anous minutus* | species | [x] | [x] | [x] | [x] |
@@ -494,15 +591,21 @@ Written by `python Tools/Creatures/kinds.py --list Docs/ANIMAL-CHECKLIST.md`; do
 | **Rails** (2 of 2) | | | | | |
 | Guam rail (ko'ko'), *Hypotaenidia owstoni* | species | [x] | [x] | [x] | [x] |
 | Okinawa rail (Yanbaru kuina), *Hypotaenidia okinawae* | species | [ ] | [ ] | [ ] no port where it lives | [ ] |
+| **Sandpipers and plovers** (4 of 4) | | | | | |
+| Pacific golden plover, *Pluvialis fulva* | species | [x] | [x] | [x] | [x] |
+| Ruddy turnstone, *Arenaria interpres* | species | [x] | [x] | [x] | [x] |
+| Grey-tailed tattler, *Tringa brevipes* | species | [x] | [x] | [x] | [x] |
+| Sanderling, *Calidris alba* | species | [x] | [x] | [x] | [x] |
 | **Shearwaters** (2 of 2) | | | | | |
 | Wedge-tailed shearwater, *Ardenna pacifica* | species | [x] | [x] | [x] | [x] |
 | Streaked shearwater, *Calonectris leucomelas* | species | [x] | [x] | [x] | [x] |
 | **Short-tailed albatross** (1 of 1) | | | | | |
 | Short-tailed albatross, *Phoebastria albatrus* | species | [x] | [x] | [x] | [x] |
-| **Terns** (3 of 3) | | | | | |
+| **Terns** (4 of 4) | | | | | |
 | White tern (fairy tern), *Gygis alba* | species | [x] | [x] | [x] | [x] |
 | Sooty tern, *Onychoprion fuscatus* | species | [x] | [x] | [x] | [x] |
 | Black-naped tern, *Sterna sumatrana* | species | [x] | [x] | [x] | [x] |
+| Greater crested tern, *Thalasseus bergii* | species | [x] | [x] | [x] | [x] |
 | **Tropicbirds** (2 of 2) | | | | | |
 | White-tailed tropicbird, *Phaethon lepturus* | species | [x] | [x] | [x] | [x] |
 | Red-tailed tropicbird, *Phaethon rubricauda* | species | [x] | [x] | [x] | [x] |
@@ -525,18 +628,36 @@ Written by `python Tools/Creatures/kinds.py --list Docs/ANIMAL-CHECKLIST.md`; do
 | Mariana monitor (hilitai), *Varanus tsukamotoi* | species | [x] | [x] | [x] | [x] |
 | Mindanao water monitor, *Varanus cumingi* | species | [x] | [x] | [x] | [x] |
 
-## Land and shore: 15 made, 0 to make, 15 types
+## Land and shore: 39 made, 0 to make, 27 types
 
 | Animal | Kind | Model | Log | Can be met | Facts checked |
 |---|---|---|---|---|---|
 | **Banded sea krait** (1 of 1) | | | | | |
 | Banded sea krait, *Laticauda colubrina* | species | [x] | [x] | [x] | [x] |
+| **Barred mudskipper** (1 of 1) | | | | | |
+| Barred mudskipper, *Periophthalmus argentilineatus* | species | [x] | [ ] | [x] | [x] |
+| **Brown land crab** (1 of 1) | | | | | |
+| Brown land crab, *Cardisoma carnifex* | species | [x] | [x] | [x] | [x] |
 | **Brown tree snake** (1 of 1) | | | | | |
 | Brown tree snake, *Boiga irregularis* | species | [x] | [x] | [x] | [x] |
+| **Cats** (4 of 4) | | | | | |
+| The Mayor, *Felis catus* | species | [x] | [x] | [x] | [x] |
+| Orange tabby cat, *Felis catus* | species | [x] | [x] | [x] | [x] |
+| Calico cat, *Felis catus* | species | [x] | [x] | [x] | [x] |
+| Grey tabby cat, *Felis catus* | species | [x] | [x] | [x] | [x] |
 | **Coconut crab** (1 of 1) | | | | | |
 | Coconut crab, *Birgus latro* | species | [x] | [x] | [x] | [x] |
 | **Fiddler crab** (1 of 1) | | | | | |
 | Fiddler crab, *Uca (genus, in the wide sense)* | species | [x] | [x] | [x] | [x] |
+| **Frogs** (8 of 8) | | | | | |
+| Palau frog, *Cornufer pelewensis* | species | [x] | [x] | [x] | [x] |
+| White-lipped tree frog, *Nyctimystes infrafrenatus* | species | [x] | [x] | [x] | [x] |
+| Cane toad, *Rhinella marina* | species | [x] | [x] | [x] | [x] |
+| Eastern dwarf tree frog, *Litoria fallax* | species | [x] | [x] | [x] | [x] |
+| Greenhouse frog, *Eleutherodactylus planirostris* | species | [x] | [x] | [x] | [x] |
+| Mindanao horned frog, *Pelobatrachus stejnegeri* | species | [x] | [x] | [x] | [x] |
+| Japanese tree frog, *Dryophytes japonicus* | species | [x] | [x] | [x] | [x] |
+| Eastern Japanese toad (azuma-hikigaeru), *Bufo formosus* | species | [x] | [x] | [x] | [x] |
 | **Ghost crab** (1 of 1) | | | | | |
 | Ghost crab, *Ocypode ceratophthalmus (group)* | species | [x] | [x] | [x] | [x] |
 | **Green birdwing butterfly (male)** (1 of 1) | | | | | |
@@ -545,17 +666,35 @@ Written by `python Tools/Creatures/kinds.py --list Docs/ANIMAL-CHECKLIST.md`; do
 | Habu, *Protobothrops flavoviridis* | species | [ ] | [ ] | [ ] no port where it lives | [ ] |
 | **Japanese giant salamander** (1 of 1) | | | | | |
 | Japanese giant salamander, *Andrias japonicus* | species | [ ] | [ ] | [ ] no port where it lives | [ ] |
-| **Japanese macaque** (1 of 1) | | | | | |
+| **Lightfoot rock crab** (1 of 1) | | | | | |
+| Lightfoot rock crab, *Grapsus tenuicrustatus* | species | [x] | [x] | [x] | [x] |
+| **Lowland anoa (bull)** (1 of 1) | | | | | |
+| Lowland anoa (bull), *Bubalus depressicornis* | species | [x] | [ ] | [x] | [x] |
+| **Monkeys** (2 of 2) | | | | | |
 | Japanese macaque, *Macaca fuscata* | species | [x] | [x] | [x] | [x] |
+| Crested black macaque (yaki), *Macaca nigra* | species | [x] | [ ] | [x] | [x] |
 | **Mourning gecko** (1 of 1) | | | | | |
 | Mourning gecko, *Lepidodactylus lugubris* | species | [x] | [x] | [x] | [x] |
+| **Mud lobster** (1 of 1) | | | | | |
+| Mud lobster, *Thalassina anomala* | species | [x] | [ ] | [x] | [x] |
+| **North Sulawesi babirusa (boar)** (1 of 1) | | | | | |
+| North Sulawesi babirusa (boar), *Babyrousa celebensis* | species | [x] | [ ] | [x] | [x] |
 | **Pacific blue-tailed skink** (1 of 1) | | | | | |
 | Pacific blue-tailed skink, *Emoia caeruleocauda* | species | [x] | [x] | [x] | [x] |
 | **Philippine cobra** (1 of 1) | | | | | |
 | Philippine cobra, *Naja philippinensis* | species | [ ] | [ ] | [ ] no port where it lives | [ ] |
-| **Philippine tarsier** (1 of 1) | | | | | |
-| Philippine tarsier, *Carlito syrichta* | species | [x] | [x] | [x] | [x] |
+| **Pythons** (1 of 1) | | | | | |
+| Reticulated python, *Malayopython reticulatus* | species | [x] | [ ] | [x] | [x] |
 | **Saltwater crocodile** (1 of 1) | | | | | |
 | Saltwater crocodile, *Crocodylus porosus* | species | [x] | [x] | [x] | [x] |
 | **Sika deer (stag, summer coat)** (1 of 1) | | | | | |
 | Sika deer (stag, summer coat), *Cervus nippon* | species | [x] | [x] | [x] | [x] |
+| **Strawberry hermit crab** (1 of 1) | | | | | |
+| Strawberry hermit crab, *Coenobita perlatus* | species | [x] | [x] | [x] | [x] |
+| **Sulawesi bear cuscus** (1 of 1) | | | | | |
+| Sulawesi bear cuscus, *Ailurops ursinus* | species | [x] | [ ] | [x] | [x] |
+| **Sulawesi lined gliding lizard (male)** (1 of 1) | | | | | |
+| Sulawesi lined gliding lizard (male), *Draco spilonotus* | species | [x] | [ ] | [x] | [x] |
+| **Tarsiers** (2 of 2) | | | | | |
+| Philippine tarsier, *Carlito syrichta* | species | [x] | [x] | [x] | [x] |
+| Gursky's spectral tarsier, *Tarsius spectrumgurskyae* | species | [x] | [ ] | [x] | [x] |

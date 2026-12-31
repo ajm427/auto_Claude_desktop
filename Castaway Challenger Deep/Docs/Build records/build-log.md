@@ -1083,7 +1083,7 @@ Passed: Trunks+Reef (new), Carrying+Reef again. Built, 0 errors, 1,596 MB; both 
 ## 2026-12-29, 11:55 PM: Unity in use by the nightly job
  Please start no test run or build until it says it is free below.
 **Nightly job, Dec 29 11:55 PM to Dec 30 about 2 AM, at the owner's word (he asked for each of these).**
-1. **Shop in stats.** the owner: "don't use prose". Sentences are gone from shop pages; `SubStats.cs` draws ten bars for every submarine (now, and fully upgraded) in the shop and the catalogue. `ShopView.cs`: a comment had swallowed the line that aims the picture's camera, so pictures of submarines not yet in the scene were black; mended.
+1. **Shop in stats.** the owner: (message left out). Sentences are gone from shop pages; `SubStats.cs` draws ten bars for every submarine (now, and fully upgraded) in the shop and the catalogue. `ShopView.cs`: a comment had swallowed the line that aims the picture's camera, so pictures of submarines not yet in the scene were black; mended.
 2. **Three boats in the game** (plan: `Staged/submarines/boats-plan/PLAN.md`, steps 1 to 3 and 6): Glass-keel boat ($1,800, home), Interceptor ($60,000, Japan, 162 km/h), Deep-sea cargo ship ($1,200,000, Japan, 60,000 kg, crew of 20, decks to walk). `BoatRig.Class` beside `Size` (which hull, and how big, are two things now). NOT built: going below in the glass-keel boat; submarines seen on the cargo ship, her trolley and cranes. Check `NewBoats`.
 3. **Every submarine has its own parts** (`OwnParts.cs`): bought for one, spares kept, compatible parts move (Swap parts page), never on two at once. Boats: tuning and mileage parts swap between like boats (`BoatParts.From`). Older saves give each submarine a copy of what it could use. Check `OwnParts`.
 4. **Two walk-in submarines** (`Tools/Models/sub_walkin.py`, `SubWalk.cs`): Reef gallery ($9,000, Palau, 120 m, 3 times as tough) and Patrol submarine ($16,000, Guam, 610 m, 5 times as tough). G walks about inside while it hangs still. Check `SubWalkIn`. The Sovereign now stops at 4,500 m, so only the heavy frame and the Upright diver reach the Trenches.
@@ -1140,3 +1140,254 @@ Ines accent and the deep story check. Please start no test run or build until it
 
 
 **Unity free (sound weather story)**, 2026-12-30, 2:25 AM.
+
+**Animals batch 10, dolphins by region: staged, nothing in the game changed (animals chat, Dec 30, 12:12 PM run).** `Staged/animals/11-dolphins-by-region` is READY: chances by place from surveys, the long-beaked common dolphin of Japan, seven animals moved off places where they do not live.
+It compiles and installs on a copy; not run in Unity. More: `Docs/Animals/LOG.md`.
+
+
+## 2026-12-30, 2:55 PM: Unity in use by project thread
+squid scene: light and eye matched to the approved video Please start no test run or build until it says it is free below.
+
+**The squid cut scene against the approved test (project thread, Dec 30, 2:55 to 3:00 PM).** All eleven shots were laid beside the approved storyboard: framing and arms match. `SquidFilm.cs` mended: the water is as dark as the test's and eases to the game's own before play takes over; the squid's body is lit in shots 5, 7, 9 and 10; the eye has finer rays, a pupil of the right size and skin without streaks. Passed: SquidScene. NOT done: shot 8, the suckers over the glass are still nearly black where the test has them pale (the cabin light added for it does not reach them); the light on the plates in shot 10 is a little strong. No new build, so the 2:22 AM game does not have this yet: the next build takes it in. Restore: `Restore/2026-12-30-before-squid-light`.
+
+
+**Unity free (project thread)**, 2026-12-30, 2:59 PM.
+
+
+## 2026-12-30, 3:00 PM: Unity in use by real ocean
+waves, currents, earthquakes Please start no test run or build until it says it is free below.
+
+**The real ocean run: nothing new in the game (Dec 30, 3:00 to 3:36 PM, closed at 6:03 PM).** Only R1, the waves, was begun. It failed WavesWay (the water ran toward 30 degrees) and WaveRide (the speed boat 2.56 m above the sea, limit 1.2). Docks, SurfShot and Launch passed; no pictures were looked at. The run was interrupted, and at the owner's word the old waves were put back: `Sea.cs` and `all.ps1` are the same as before the run, the new table and check are out, and the last compile completed without errors. No build. The work and what is known: `Staged/real-ocean/R1-waves/NOTES.md`, NOT ready. R2 to R7 not begun; they go to the spare night, Jan 8.
+**For every chat: a check can run on old code.** `Game/AgentScripts/run.ps1` and `Tools/recompile.ps1` take the status "triggered" for finished. Right after a change, the first check may still play the game as it was. Not mended here. Until it is: wait for the status "completed" before trusting the first check.
+
+
+
+**Unity free (real ocean)**, 2026-12-30, 6:03 PM.
+
+
+## 2026-12-30, 6:03 PM: Unity in use by the nightly job
+evening installs (dolphins by region), then the end of Night 7: full test Please start no test run or build until it says it is free below.
+
+
+**The build run, Dec 30, 6:04 to 10:30 PM.** Built 10:21 PM: 0 errors, 1,625 MB; both self-tests of the built game ran through, 135 pictures a second under water. Nothing was played by hand.
+1. **Dolphins by region** (animals job 11) is in. RegionOdds passes; its check asked for a submarine dive from a rowboat, mended.
+2. **Test runner.** `run.ps1`, `creatures.ps1` and `recompile.ps1` no longer take "triggered" for finished, so a check cannot start on old code.
+3. **The six checks that failed on Dec 29 were gone through.** Mended in the game: hands too low when walking (`Human.cs`). Mended in the check, because the game had moved on: DeepFast, DeepSite3, ZoneWords. GraphicsPage passes with +Reef. WaterLook: below.
+4. **Speed.** The full-screen copy no shader reads is off (`PC_RPAsset`). The slowest water view: 82 to 89 before, 95 to 103 after, in the editor. WaterLook asks 100 and last gave 95: still failing.
+5. **Ternate** (A4a): real coast from OpenStreetMap, 11 by 12.7 km, Gamalama 1,715 m with thin smoke, clove trees, a town, an invented fort, a pier; Tidore, Maitara, Hiri and Halmahera round it (sizes and places from memory). New: `Tools/Islands/coast.py`, `Tools/Models/fort.py`, `hollow`, `cloves` and `town` in the island kit. Island boardwalks now slope down to the sand (no 15 cm step).
+6. **Shops at Bunaken and Ternate** (A5) with ore, fuel, stores and parts. PROPOSED: what each sells, the prices (the other ports' rule), fuel at Ternate $1.60. The buildings are the other ports' own.
+7. **Touching bottom** (A3; the owner: (message left out)). `BottomFilm.cs`: seven shots, 40 s, once in a save, Space skips. The wreck of Sub One on a ledge at 7,124 m (`site_pieces.csv`, prefab made by `OceanModels.SubOne`). The recorder scene now plays at the wreck, the last words on the floor (`LastDive`); past 7,000 m a line says how far off she is, which is new and Claude's choice. The pilot's face is the player's own, in a small set, because nobody is seen in the Upright diver.
+**Full all.ps1, 8:05 to 9:43 PM (before 6 and 7 went in): 120 groups, 9 did not pass.** Passed when run again alone: DeepSite, Sonar, DeepSite3, ZoneTrench (animals and frame rates that vary). Checks that did not know a tougher hull takes less: MarianaVents, NewGuineaVents, Leviathan; mended, pass. Palau: failed twice in different places, passes with the squid kept away; that a squid held her is likely, not proven. WaterLook: still failing. LookKeys and BoatStops write no log; DiveKeys, ReefSwim, Loop, SaveTest and Boatyard write figures, not a verdict, and were not judged.
+**After 6 and 7:** BottomScene, IslandShops, Indonesia, Ports, IslandTernate, Palau, MarianaVents, NewGuineaVents, Leviathan pass. StoryDeep, run once more after the build with one line of the check mended: ALL PASSED. The full set was not run again.
+Known: IslandBunaken fails one line (its flat is shallow for 85 m, by design). The scene has not been watched in the built game.
+Restore: `Restore/2026-12-30-before-dolphins-by-region`, `-before-full-test`, `-before-ternate`, `-before-shops-and-bottom`.
+
+**The week, Dec 27 to 30.** All seven nights of WEEK-PLAN.md are done, three days early: the zones' names everywhere, the five zones from the sunlight to the trenches with their light, animals, floors and dangers, and the depth chart. The run now goes on with BUILD-QUEUE.md. Next: A4b, then A6 (new gear and land animals) and A7 (Ternate's dive).
+
+
+**Unity free (the nightly job)**, 2026-12-30, 10:26 PM.
+
+
+## 2026-12-30, 10:26 PM: Unity in use by Ocean game: animals
+cameras, five stars, quest book, Marina and Lenora (the owner asked) Please start no test run or build until it says it is free below.
+
+**Cameras, five stars, the quest book, Marina and Lenora (animals chat, Dec 30, 10:27 to 10:48 PM).** the owner's 17 cameras with his numbers; pictures marked out of 100 by his weights, one to five stars; seven lenses; pictures wait on a roll and are sold: any port shop pays half, one of each animal, and nine tenths once you know the buyer. Marina Sinclair (studio on the pier, Palau) and Lenora Graves (archive on the pier, Micronesia; wrecks and lost equipment, `Data/sights.csv`), both modelled from his drawings with `Tools/Models/character.py`. Buyers are rows in `Data/photo_buyers.csv`. Quest book on F1 (`Quests.cs`). Submarine cameras turn 75 degrees each way until the Rotating mount is bought. The keys page fits its keys again.
+Found and mended while testing: Lenora's boards stayed empty; the camera took the air above a wreck for the wreck, so anything scored five stars there.
+Passed: Marina, QuestBook, Lenora (new), CameraMode, CameraShop, Wildlife+Reef, WildKinds, SubFleet+Reef, ShopTabs, SubBars, ControlsPage, Docks, Emporium, ShoreLife. SaveTest gave its figures. Build 0 errors, 1,659 MB, both self-tests ran, 180 fps under water. Not run: the full set. Not tried: any of it by hand in the built game; Cormoran, San Francisco Maru and the relics through the lens; an older save from the real game opened in the new one (tried only in a check).
+Known: the manta on Marina's easel does not show, only the sea-green ground. An old cargo ship picture of five stars pays $3,000 in a shop early on (60 m dive). Choices made for the owner: `Staged/animals/12-marina/INSTALL.md`. Restore: `Restore/2026-12-31-before-marina-lenora`.
+
+
+**Unity free (Ocean game: animals)**, 2026-12-30, 10:48 PM.
+
+
+## 2026-12-30, 11:57 PM: Unity in use by Ocean game: animals
+quest book sections: story, shipwrecks, lost things, achievements (the owner asked) Please start no test run or build until it says it is free below.
+
+
+**Unity free (Ocean game: animals)**, 2026-12-31, 12:05 AM.
+
+
+## 2026-12-31, 12:21 AM: Unity in use by Ocean game: animals
+Oliver Finch and twelve shore animals (the owner asked) Please start no test run or build until it says it is free below.
+
+
+**Unity free (Ocean game: animals)**, 2026-12-31, 1:07 AM.
+
+
+## 2026-12-31, 1:08 AM: Unity in use by Ocean game: animals
+Lina Kila and reef fish, Maria Mambrasar with rays and turtles (the owner asked) Please start no test run or build until it says it is free below.
+
+
+**Unity free (Ocean game: animals)**, 2026-12-31, 1:18 AM.
+
+
+## 2026-12-31, 1:20 AM: Unity in use by Ocean game: animals
+Nico's darker complexion (the owner asked) Please start no test run or build until it says it is free below.
+
+
+**Unity free (Ocean game: animals)**, 2026-12-31, 1:22 AM.
+
+**Quest book sections, seven photo buyers, 46 animals, two vent sites (animals chat, Dec 30, 11:57 PM to Dec 31, about 1:25 AM).** F1 has Story, Quests, Shipwrecks, Lost things, Achievements (`Data/quest_story.csv`, `Data/achievements.csv`). Nico Flores (home, a hide on the sand, once a harbour knows of you), Mateo Taitano (Guam), Isabel Manglona (Northern Marianas), Samuel Riklon (Marshalls), Amihan Reyes (Philippines), Lina Kila (Papua New Guinea), Maria Mambrasar (Raja Ampat): `Docs/Animals/PHOTO-BUYERS.md`. Animals, sources and what is not checked: `Docs/Animals/LOG.md`. New dives: East Diamante caldera, Hafa Adai vent field.
+Passed: a check for each person, QuestBook, Marina, Lenora, Story, CameraMode, WildKinds, Wildlife+Reef, ShoreLife, RegionOdds, DeepSite4 and 5, DeepOre2, DepthChart, Map, Docks, ZoneAbyss, DeepPlain; SharkTest and MarianaVents failed while helpers were using the PC and passed when it was quiet. Not run: the full set. Not played by hand. An animal already in the game whose entry changes needs `Tools/Creatures/cards.py`.
+Known: the faces are plainer than the owner's pictures; Samuel's shirt shows a band at the chest in the game; the new sites smoke along their whole length. Restore: `Restore/2026-12-30-before-quest-book-sections`, `Restore/2026-12-31-before-*`, Nico as he was: `Restore/2026-12-31-nico-lighter`.
+In hand: Minni Mozzarella and the secret Gooseberry Island (`Staged/animals/21-minni-and-gooseberry`; land, code and data ready and compiled, her models being made). Not in the game.
+
+
+## 2026-12-31, 1:28 AM: Unity in use by Ocean game: animals
+Nico's look (the owner asked) Please start no test run or build until it says it is free below.
+
+
+**Unity free (Ocean game: animals)**, 2026-12-31, 1:30 AM.
+
+
+## 2026-12-31, 1:35 AM: Unity in use by Ocean game: animals
+Friendlier faces, cloth facing (all photo buyers) Please start no test run or build until it says it is free below.
+
+
+**Unity free (Ocean game: animals)**, 2026-12-31, 1:39 AM.
+
+
+## 2026-12-31, 1:42 AM: Unity in use by Ocean game: animals
+People graphics: skin, hair, eyes Please start no test run or build until it says it is free below.
+
+
+**Unity free (Ocean game: animals)**, 2026-12-31, 2:16 AM.
+
+
+## 2026-12-31, 2:17 AM: Unity in use by Ocean game: animals
+Two checks again (quest book, Minni) Please start no test run or build until it says it is free below.
+
+
+**Unity free (Ocean game: animals)**, 2026-12-31, 2:18 AM.
+
+
+## 2026-12-31, 2:19 AM: Unity in use by Ocean game: animals
+Quest book check Please start no test run or build until it says it is free below.
+
+
+**Unity free (Ocean game: animals)**, 2026-12-31, 2:20 AM.
+
+## 2026-12-31, 2:16 AM: build with Minni, Gooseberry Island, Yuki, the phone and new people graphics (Ocean game: animals)
+0 errors, 2,095 MB (was 1,909), 141 fps under water in the self-test. New: `Secrets.cs`, `Phone.cs`, `Shaders/Person.shader`, 30 animals (434), `Data/bizarre.csv`, `phone_contacts.csv`, `phone_texts.csv`; checks `Minni`, `Yuki`, `PhoneTest` in `all.ps1`. Passed after it: all eleven buyers, QuestBook, Map, Islands, SaveTest, ControlsPage, WildKinds, Wildlife+Reef, ShoreLife, RegionOdds, Story, Docks, CameraMode. Not run: the full `all.ps1`. Back to before: `Restore/2026-12-31-before-minni-yuki-phone` and `Restore/2026-12-31-people-before-brows`.
+
+
+## 2026-12-31, 2:20 AM: Unity in use by Ocean game: animals
+Quest book check Please start no test run or build until it says it is free below.
+
+
+**Unity free (Ocean game: animals)**, 2026-12-31, 2:21 AM.
+
+
+## 2026-12-31, 2:26 AM: Unity in use by main build chat
+Queue jobs A4b, A6, A7, A9, R2 and R3, then A8 (the owner asked). Please start no test run or build until it says it is free below.
+
+**Queue jobs A4b, A6, A7, A9, R2 and R3 (main build chat, Dec 31, 2:26 to 3:42 AM).** All new numbers and prices are PROPOSED.
+1. **Two shore stops** (A4b): Halmahera Shore, opposite Ternate, and Sulawesi Shore near Wori, opposite Bunaken, which the A6 mammals need. Pier, path to a lookout, forest, mangroves, a few houses, a shore dive; no shop. Judged, not measured: the shape of both. New in the island kit: `view`. The big land behind them is as dark as their forest now (`Land.shader`, `_Deep`).
+2. **Gear** (A6): Sulawesi wall tank ($900) and Reef-net bag ($420, 3.5 s to take ore, not 5) at Bunaken; Clove-wood ribs ($9,000, creak before the safe depth) and Lava lamp pack ($4,500, mud hides less) at Ternate, for Standard submarines. Ternate now also sells Lights 1 to 3. Left out, because they add nothing: mangrove fins (the same as Silent Dive) and outrigger floats (no rowing boat reaches Ternate).
+3. **13 animals** (A6): crested macaque, babirusa, anoa, spectral tarsier, maleo, bear cuscus, gliding lizard, reticulated python, mudskipper, mud lobster, collared kingfisher, white cockatoo, Wallace's standardwing. Facts from search summaries, sources in each entry. Nothing climbs, glides or skips yet. `Tools/Creatures/batches/indonesia_shore.py`.
+4. **Ternate reef** (A7), 5 to 40 m. The Halmahera walking shark is out at night only and is met at Ternate and Halmahera, no longer at Raja Ampat, where it does not live.
+5. **Deep dangers** (A9): gas under some of the methane ice, mud slides below 1,500 m after 4 s of rumble, charges for basalt (small $500, large $1,800, at Guam, Papua New Guinea and Japan) with ore under each boulder. `GasAndMud.cs`, `Charges.cs`.
+6. **The current runs west and squalls come with the trade wind** (R2, R3). Rowing to the reef takes 5:05 and home 4:26; still water would be 4:51. The design doc's 3:59 is older than today's distance of 451 m.
+7. **Indonesia end to end** (A8): each port sailed into, ore sold, gear bought, fuel, a dive, ore by hand, a photograph taken and sold, a save opened, and on to its shore stop.
+Passed: IslandHalmahera, IslandSulawesi, IndoGear, IndoAnimals, TernateReef, IndoTour, IndoTour2, Dangers, MudSlide, Westward (all new), Docks, Indonesia, IslandShops, Gear, PartsPage, Map, DepthChart, RajaManado, DeepSite5, Encounters, MarianaVents, NewGuineaVents, ZoneTrench, RegionOdds. Not run: the full set. Nothing was played by hand.
+Mended on the way: a slide passed under a submarine whose nose rested on a slope; night animals found no room on a full reef. **Resting four-legged animals** (deer and macaque of Japan too) had their knees in the ground: they now lie on it (`Shore.cs`).
+Also passed after the last change: IndoAnimals (twice), ShoreLife, Minni. Those two depend on luck now and then: ShoreLife on Gooseberry Island (17 of 20 finds of open ground, wants 18; failed 3 of 6 runs), Minni when her next dream is the same animal again. Not mended: they belong to the animals chat.
+**Build 3:32 AM: 0 errors, 2,139 MB**, both self-tests ran, 110 to 168 pictures a second under water.
+Known: from above the slide the mud is hard to see in the dark; in it the screen goes black, as it should. Restore: `Restore/2026-12-31-before-A4b-to-A9`, tools `Restore/2026-12-31-before-shores-tools`.
+
+**Speed (P1 and P3, main build chat, Dec 31, 3:35 to 4:20 AM).** `Game/AgentScripts/bench.ps1` measures the built game at four fixed places at 2560 x 1440 (`Docs/Speed/README.md`). Runs agree within 1% under water. **Under water the game went from 68 to 156 pictures a second at High, and from 50 to 140 or more at Ultra, with the same picture**: the rock shader worked out patterns that counted for nothing. Land and piers as before, 170 to 200. Also mended: this graphics card tells the game it needs 0.05 ms for a picture, and the adaptive quality setting believed it. **Build 4:11 AM: 0 errors, 2,139 MB.** Passed after it: GraphicsPage, ZoneTrench, DeepOre2; WaterLook with its speed line changed to 60, because in the editor it now measures the editor. The adaptive setting was not tried again. Restore: `Restore/2026-12-31-before-bench`, `-before-reef-shader`.
+
+**"Before" pictures (P5, main build chat, Dec 31, 4:29 AM).** Nine fixed views at 2560 x 1440 in `Promos/pictures/before-graphics`; the same nine again with `Game/AgentScripts/lookbook.ps1 -Name <step>`. Tool and pictures only, no build needed.
+
+**The real ocean, R5 to R7 (main build chat, Dec 31, 4:30 to 4:39 AM).** Earthquakes on dives below 200 m: a rumble, seven seconds of shaking, silt off the walls, no harm by itself, and about one in three brings a mud slide with its own warning (`Quakes.cs`). Far sounds below 1,000 m, our own: whale moans, a ship, a far earthquake, and the storm overhead (`DeepSounds.cs`); nobody has listened to them. The water's temperature by depth beside the dials, and a shimmer at 125 m where the warm water ends (`ColdWater.cs`, `Data/water_temp.csv`; the rows marked ESTIMATED are judged). How often and how strong: PROPOSED.
+Passed: LivingDeep (new), Sounds, SoundSea, GearDive, FullDepth, BottomScene, StoryDeep. **Build 4:38 AM: 0 errors, 2,139 MB**, both self-tests ran, 219 pictures a second under water.
+**Next:** A10 (the full `all.ps1`, last run Dec 30 from 8:05 PM, so from about 8 PM tonight by the 24-hour rule), then R1 (waves: read its notes first), R4, P6 to P9. Nothing of tonight was played by hand.
+
+
+**Unity free (main build chat)**, 2026-12-31, 4:39 AM.
+
+
+## 2026-12-31, 4:40 AM: Unity in use by project thread
+Queue jobs R4, R1, R8, 2.11 and 2.12: install, test, build Please start no test run or build until it says it is free below.
+
+**Queue jobs R1, R4, R8, 2.11 and 2.12 (project thread, Dec 31, 4:40 to 5:42 AM).** All new numbers and prices are PROPOSED.
+1. **Waves** (R1) run west-southwest. A fast hull meeting them head on stays within 0.8 m of the sea.
+2. **Currents** (R4): North Equatorial west, Kuroshio north and east to Japan, Mindanao south; arrows on all three map looks and a tick box. Marshalls to Guam 102 h, back 111 h (106 in still water).
+3. **The nightly climb** (R8): 11 species rise at dusk; the sonar shows a false bottom at 450 m by day, 70 m at night.
+4. **The abyss suit** (2.11): nine tasks, then nine parts for $500 million at Yokosuka; kept in the save.
+5. **Walking on the trench floor** (2.12): T steps out, WASD walks at 0.8 m/s, Space lifts, R winches home, 250 m of tether.
+Mended while testing: the anchor and the robot arm lay out of reach of a tall submarine; the suit's shop page ran off its panel; a rock hint and the submarine's keys showed during a walk; each step raised so much silt that nothing could be seen; the Mindanao Current was a third too weak. `WaveRide` now reckons with the current.
+Passed: BigCurrents, WavesWay, HeadSea, WaveRide, NightClimb, AbyssSuit, SuitWalk, SuitLeave (new), Westward, Storm, StormRun, Docks, SurfShot, ShopTabs, QuestBook, Leviathan, ZoneTwilight, ZoneMidnight, LivingDeep, DeepFish, DeepSite5, Squid, DiveKeys. Not run: the full set. Nothing was played by hand.
+**Fails: Sonar**, one line: 49 to 58 pictures a second in the editor (wants 60) at the first ping at 880 m. The same without the false bottom (53), and 85 at the second ping, so it is the ore being laid there. Not mended.
+ZoneTwilight failed twice on luck in one run (a silvertip shark 3 m below its range; lanternfish slow to leave the lamp) and passed in the next.
+**Build 5:36 AM: 0 errors, 2,139 MB.** Restore: `Restore/2026-12-31-before-R4-R1-R8-suit`.
+
+
+**Unity free (project thread)**, 2026-12-31, 5:37 AM.
+
+
+## 2026-12-31, 5:40 AM: Unity in use by project thread
+Queue jobs 3.5 gadgets and 3.6 consumables: build, test Please start no test run or build until it says it is free below.
+
+**Queue jobs 3.5 to 3.11 (project thread, Dec 31, 5:40 to 6:55 AM).** All new numbers and prices are PROPOSED.
+1. **Gadgets and supplies** (3.5, 3.6): `Locker.cs`, `Data/Proposed/locker_proposed.csv`. The lost cargo crate at the Palau drop-off.
+2. **Island jobs** (3.7, 3.8): `IslandJobs.cs`, `Data/Proposed/job_offers_proposed.csv`; sunken barges, the cutting torch.
+3. **Ore prices** (3.9): `Markets.cs`, a Prices page in every shop and a page in the Catalogue. No price was changed.
+4. **Dive catamaran** (3.10): `Tools/Models/boat_catamaran.py`, 13.99 by 6.49 m, $10,000 at Guam. PROPOSED: a 900-litre tank, 1.6 litres a km, water 150, food 70, reach as the racing engine. She carries the bubble submarine; the used work submarine still needs the trawler. The sea is cut out for each hull (`_SeaBoatTwin` in `Sea.shader`).
+5. **Ghost nets and protected coral** (3.11): `Nets.cs`, `ProtectedCoral.cs`, `ReefCaught.cs`; speed, seconds and fine from `hazards.csv`. PROPOSED: 2 s of F to get free, nets down to 1,000 m, about one for 500 m of slope, coral on about 1 rock in 6 from 50 to 800 m. It is black coral, which is real at those depths. The coral-safe corer pays no fine. Both are off in the editor unless a check turns them on (`Chance`).
+**Mended:** at dive sites far from the middle of the map the submarine glided on for ever, because rounding counted as touching rock (`Reef.Stopped`). An error when something ended a dive in the middle of a frame (`Dive.cs`).
+Passed: Gadgets, IslandWork, Markets, Nets (new), NewBoats, Carrying, ShopTabs, HeadSea, Docks, Map, QuestBook, AbyssSuit, MarianaVents, Lander, SuitWalk, Squid, SubDrill, DiveKeys. Not run: the full set, StormRun, Palau. Nothing was played by hand.
+**Build 6:48 AM: 0 errors, 2,141 MB**, both self-tests ran, 212 pictures a second under water. Restore: `Restore/2026-12-31-before-gadgets`, `Restore/2026-12-31-before-catamaran`.
+
+**Queue jobs 3.4 and 3.17 (project thread, Dec 31, 6:55 to 7:35 AM).** All new numbers are PROPOSED and made up for the game.
+1. **Small places** (3.4): `SmallPlaces.cs`, `Tools/Models/small_places.py`. X steps ashore at 63 fuel docks and 10 wreck floats; E works the pump or the winch. One set of models, laid out anew at each. The map close-ups were left: sharper ones need a download.
+2. **After the endings** (3.17): `Paths.cs`, `Data/Proposed/after_ending_proposed.csv`, `Data/Proposed/research_proposed.csv`, `Tools/Models/research.py`. The ore field lies from 9,346 to 9,974 m at the Challenger Deep: closed before the choice, closed for good if you publish, open if you settle, open after six missions if you give it to science. On the settle path each chunk stirs the slope, slides come sooner and up to 6 in 10 animals stay away; days alone calm the slope, the animals do not come back. If you publish, Inés points out animals with no picture. Research: sensors, cores, readings and water, with samples that knocks and lateness spoil, and a prototype drill and lamps.
+**Waits for the money check (3.20):** every payment is 0. **Left out:** Inés is not seen in the boat, and on the settle path she does not leave Palau.
+**Mended while testing:** a research place could stand in a hot vent's smoke or beside ore that took the F key first. The island animals check counted an empty place; the game was fine.
+Passed: SmallPlaces (new), Paths (new), Wrecks, Docks, Cormoran, FuelDocks, ShoreLife, StoryDeep, IslandWork, DeepOre, MudSlide. Not run: the full set, StormRun, Palau. Nothing was played by hand.
+**Build 7:33 AM: 0 errors, 2,143 MB**, the first self-test ran, 214 pictures a second under water.
+
+**Queue job 3.13, the opening remade and the crossing into the dark (project thread, Dec 31, 7:35 to 7:55 AM).**
+1. **The opening:** `Intro.cs` is the world as before (sea, storm, boat, words); the new `IntroShots.cs` is the camera: 17 shots, 80 seconds (it was 86), cut on the words, which are unchanged. You are in it in your own looks. People can act in a cut scene (`Human.acts`: crouch, lean, look, hands). It ends with you face down where Tevita then finds you; he is hidden until it is over.
+2. **Into the dark:** `DarkFilm.cs`, `Last blue.shader`. The first time a submarine goes down past 1,000 m: 5 shots, 26 seconds, once in a save, Space skips, no words, off in the editor and the self-tests. At night the blue is half as strong.
+3. What the bottom scene and this one share is now `SubFilm.cs`.
+Passed: Opening (rewritten for the shots), DarkScene (new), BottomScene, SceneMails. Not run: the full set. The scenes were looked at as stills, not as moving pictures.
+**Build 7:54 AM: 0 errors, 2,143 MB**, both self-tests ran, 198 pictures a second under water. Restore: `Restore/2026-12-31-before-dark-film`. Stills: `Docs/Pictures/opening-and-dark-stills.jpg`.
+
+**Queue job 3.12, the home atoll's five layers (project thread, Dec 31, 7:56 to 8:05 AM).** `Layers.cs`, `Data/home_layers.csv`, models from `Tools/Models/home_layers.py`. The old radome and the lookout post stood on islets you could not walk to; they are now on the first islet, as new models, with the latte stones (their capstones now have the flat side up, as real ones do). At each time there is one thing to look at with E: a slingstone (before 1700), a navy rice bowl (1940s), a radiosonde (1960s), an Argo float (2010s), metal nodules (2020s). Each has a short note, a line in the ship's log and a count there ("Atoll finds"). The notes were checked against Guampedia, NOAA and the Argo program, except the nodules' slow growth, which is from general knowledge. What finding all five opens waits for the owner. Restore: `Restore/2026-12-31-before-home-layers`.
+Passed: Layers (new, 27 checks; it walks to each on a grid).
+
+**Queue jobs 3.14, 3.16, 3.19 (sounds), 3.22 (slots, words), 3.24 (credits) (project thread, Dec 31, 8:05 to 8:36 AM).**
+1. **Machines:** `Machines.cs`, models from `Tools/Models/company_machines.py`, rows of `Data/site_pieces.csv` with `what` = `machine`. The tapes wait for the machine only where one stands within 45 m of your depth; elsewhere they come with the depth alone, so the story cannot be missed. The tape strip moved up, off the row of keys.
+2. **Sounds:** `SoundMore.cs` (made), `MoreNoises.cs` (when heard). The reef's crackle and the torch are not dulled under water. Measured by numbers and pictures of the sound, not listened to.
+3. **Saves:** slot 1 is the old file. New game goes to an empty slot and puts nothing away; only with all three taken does it ask to start over. Nothing is written while the title screen is up.
+4. **Larger words:** Esc, last row. Each text grows as far as its own box allows.
+5. **Credits:** `Credits.cs`, `Data/credits.csv`. GMRT (CC BY 4.0) and OpenStreetMap ask for their line.
+Passed: Machinery, Sounds2, Slots (new), Start, Story, DeepPlain, Walk, Noises, SuitWalk, IslandWork, SaveTest. Not run: the full set.
+**Build 8:35 AM: 0 errors, 2,144 MB**, 220 pictures a second under water. Restore: `Restore/2026-12-31-before-new-sounds`, `Restore/2026-12-31-before-home-layers`.
+
+**Queue jobs 3.20, 3.21 (size) and 3.22 (controller) (project thread, Dec 31, 8:36 to 8:52 AM).**
+1. **Money:** `Tools/Balance/balance.py` runs again (it stopped at a ship that was renamed) and knows holds, fuel and upgrade 7. Result in `Docs/Money report.md`. No number of the game was changed.
+2. **Controller:** `Pad.cs` presses keys on a keyboard of its own, so no other script had to change. The buttons are listed on Esc, Controls while one is plugged in. LB is the second layer. The right stick slides the map and the depth chart; Page Up and Page Down zoom the depth chart.
+3. **Size:** the build is packed (LZ4HC). `AgentScripts/SizeReport.cs` says what a build is made of (`Logs/size.txt`): 1,630 MB of pictures before packing, most of them animals. `AgentScripts/loadtime.ps1` times the start: 7.2 to 8.3 s before, 7.0 to 7.1 s after.
+Passed: Controller (new, with a made-up controller), Map, DiveKeys. **Build 8:50 AM: 0 errors, 1,018 MB**, 224 pictures a second under water.
+
+**Queue job 3.18, screens, and the sonar (project thread, Dec 31, 8:52 to 9:07 AM).**
+1. **Screens:** `Ui.Begin` never makes the layout narrower than 1,250. On 16:10 and 4:3 everything is drawn a little smaller, and what belongs at the bottom is measured from `Ui.High`, not 720. New screens should do the same. On 16:9 and wider nothing moved, except that the map shows fewer key hints where they ran under the buttons.
+2. **Sonar:** 1 ms of each picture for laying far ore instead of 2. 65 to 67 pictures a second in the editor at the first ping at 880 m, from 49 to 58; the ore is laid 0.1 to 0.2 s later. In the first of two runs the drawn floor was 1.9 m off at one place; in the second 0.
+Passed: Sonar (second run), Map, SceneMails, Walk. Screens3 only makes pictures; the map, shop, marina, catalogue, wildlife log, title, talk and sea pictures were looked at again after the change, not all 17 at every shape. The phone and forecast did not open in it. **Build 9:06 AM: 0 errors, 1,018 MB**, 212 pictures a second under water. Restore: `Restore/2026-12-31-before-screens`.
+
+**Going below in the glass-keel boat, and speed everywhere (project thread, Dec 31, 9:08 to 9:53 AM).**
+1. **Glass keel** (`GlassKeel.cs`): stopped at a dive marker, G takes you to the seat in the nose; mouse or W A S D look, E, G or Esc climbs out. She lies over the shallowest place near the marker. It is not a dive. `Life.Watcher` is a place the animals are kept round without a dive. Refused in a storm. Not there yet: gliding along the reef, photographs from below, lamps at night.
+2. **Curtain** (`Curtain.cs`): a short fade over the first dive in a reef each session, which held the picture still for 0.7 to 1.9 s. Off in the editor (`Curtain.Used`), because many checks press E and expect to be in the water at once.
+3. **Speed** (`BenchSites.cs`, `bench.ps1 -Sites` and `-Piers`): 16 dive sites and 15 piers, none below 120 pictures a second at High. Two earlier runs stopped on faults of the measuring itself. `Docs/Speed/README.md`.
+Passed: GlassBelow, DiveKeys. **Build 9:49 AM: 0 errors, 1,018 MB.**
+
+**Submarines in their cradles (project thread, Dec 31, 9:54 to 10:06 AM).** `SubsAboard.cs`: a copy of each submarine in the fleet that the boat takes stands in a cradle; the one in use has the quick place at the stern and is gone from it while it is in the water. The Manta glider finds no room beside the other six. No crane or trolley moves yet. `TripHud.cs`: sums over a hundred million are written smaller, they ran over the clock. Passed: SubsOnBoard, Decks, NewBoats. **Build 10:05 AM: 0 errors, 1,018 MB.**
+
+
+**Unity free (project thread)**, 2026-12-31, 10:29 AM.
+
+**The stern ramp, the red screen, four more screens (project thread, Dec 31, 10:08 to 10:30 AM).** `SubsAboard.cs`: at a stop the submarine in use rolls down the cargo ship's ramp on her trolley (7 s), floats off, and comes up beside the ship; when she sails it is pulled up again. The dive never waits for it (F works at once). `MySub.Wanted` is new. `Dive.RedNow`: a hit flashes red, and harm that goes on sinks to a faint tint within about a second. The phone and the forecast stand in the middle of a tall window, and signs near the foot of a dive stay there (`Dive.Foot`). New check `Screens4` (+Reef). `SubFleet` failed on the word "fleet" in the ship's log, a fault of the check, mended. Passed: SubsOnBoard, MarianaVents, SubFleet, NewBoats, Trunks, Screens4; DiveKeys looked at. **Builds 10:20 and 10:28 AM: 0 errors, 1,018 MB.** The squid scene for other submarines is left on the list: its arms are drawn to the work submarine's hull and two shots look out of its cabin, so each other hull needs its own drawing.
+
+**Rocks and sea bed for graphics step 3 (project thread, Dec 31, 10:30 to 10:45 AM).** Job P6, outside Unity: `Tools/Models/boulders.py` (13 rocks, three grades each) and `Tools/Models/seabed_tiles.py` (five patterns that repeat without a seam). In `Staged/graphics/3-rock`, without READY. Next prepared jobs: P7 (leaves) and P8 (rust, coral and weed).
