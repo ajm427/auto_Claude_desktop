@@ -1,0 +1,85 @@
+place,hours_after_2038_11_12_0000_utc,height_m
+Home atoll,0,0.175
+Home atoll,6,0.076
+Home atoll,12,0.069
+Home atoll,100,0.178
+Home atoll,1000,-0.372
+Home atoll,4321,0.144
+Lantern Reef,0,0.175
+Lantern Reef,6,0.076
+Lantern Reef,12,0.069
+Lantern Reef,100,0.178
+Lantern Reef,1000,-0.372
+Lantern Reef,4321,0.144
+Challenger Deep,0,0.175
+Challenger Deep,6,0.076
+Challenger Deep,12,0.069
+Challenger Deep,100,0.178
+Challenger Deep,1000,-0.372
+Challenger Deep,4321,0.144
+Guam,0,0.172
+Guam,6,0.07
+Guam,12,0.039
+Guam,100,0.174
+Guam,1000,-0.338
+Guam,4321,0.107
+Northern Marianas,0,0.164
+Northern Marianas,6,0.095
+Northern Marianas,12,0.025
+Northern Marianas,100,0.205
+Northern Marianas,1000,-0.344
+Northern Marianas,4321,0.078
+Palau,0,0.41
+Palau,6,-0.171
+Palau,12,0.432
+Palau,100,0.053
+Palau,1000,-0.713
+Palau,4321,0.637
+Micronesia,0,-0.022
+Micronesia,6,0.312
+Micronesia,12,-0.196
+Micronesia,100,0.363
+Micronesia,1000,-0.124
+Micronesia,4321,-0.227
+Papua New Guinea,0,0.038
+Papua New Guinea,6,0.325
+Papua New Guinea,12,-0.215
+Papua New Guinea,100,0.391
+Papua New Guinea,1000,-0.226
+Papua New Guinea,4321,-0.216
+Marshall Islands,0,-0.368
+Marshall Islands,6,0.546
+Marshall Islands,12,-0.467
+Marshall Islands,100,0.189
+Marshall Islands,1000,0.279
+Marshall Islands,4321,-0.558
+Japan,0,-0.107
+Japan,6,0.476
+Japan,12,-0.53
+Japan,100,0.043
+Japan,1000,0.053
+Japan,4321,-0.573
+Bunaken,0,-0.028
+Bunaken,6,0.002
+Bunaken,12,0.364
+Bunaken,100,-0.384
+Bunaken,1000,-0.367
+Bunaken,4321,0.508
+Ternate,0,0.021
+Ternate,6,-0.034
+Ternate,12,0.364
+Ternate,100,-0.326
+Ternate,1000,-0.346
+Ternate,4321,0.442
+Raja Ampat,0,-0.009
+Raja Ampat,6,-0.004
+Raja Ampat,12,0.521
+Raja Ampat,100,-0.438
+Raja Ampat,1000,-0.506
+Raja Ampat,4321,0.638
+Philippines,0,0.302
+Philippines,6,-0.212
+Philippines,12,0.426
+Philippines,100,-0.274
+Philippines,1000,-0.544
+Philippines,4321,0.639

@@ -1,0 +1,15 @@
+place,lat,lon,usual_high_m,usual_low_m,usual_range_m,biggest_daily_range_m,smallest_daily_range_m,year_highest_m,year_lowest_m,form_factor,kind,how_sure,station,note,source_ids
+Home atoll,10.0,142.9,0.3,-0.43,0.73,1.09,0.46,0.4,-0.7,1.02,"two a day, unequal",ESTIMATED,blend,"Made-up island. Weighted average of Guam (428 km), Yap (526 km) and Chuuk (1,024 km)",T1;T2
+Lantern Reef,10.003,142.903,0.3,-0.43,0.73,1.09,0.46,0.4,-0.7,1.02,"two a day, unequal",ESTIMATED,same as Home atoll,Same water as the home atoll,T1;T2
+Challenger Deep,11.35,142.2,0.3,-0.43,0.73,1.09,0.46,0.4,-0.7,1.02,"two a day, unequal",ESTIMATED,same as Home atoll,Open sea; nobody will see it without a shore,T1;T2
+Guam,13.5,144.8,0.28,-0.41,0.69,1.02,0.41,0.37,-0.66,1.01,"two a day, unequal",MEASURED,Apra Harbor 1630000,On the spot,T1
+Northern Marianas,15.2,145.7,0.26,-0.38,0.64,0.96,0.38,0.34,-0.63,1.21,"two a day, unequal",MEASURED,"Tanapag Harbor, Saipan 1633227",5 km,T1
+Palau,7.4,134.5,0.64,-0.76,1.4,2.08,0.68,0.91,-1.19,0.47,"two a day, unequal",MEASURED,Malakal (UHSLC 007),9 km,T2
+Micronesia,7.4,151.8,0.31,-0.26,0.57,0.89,0.21,0.54,-0.38,1.73,mostly one a day,MEASURED,"Chuuk, Moen Island 1840000",7 km,T1
+Papua New Guinea,-4.2,152.2,0.3,-0.32,0.63,0.98,0.21,0.47,-0.55,3.0,one a day,MEASURED,Rabaul (UHSLC 010),3 km,T2
+Marshall Islands,11.5,162.3,0.5,-0.44,0.93,1.4,0.31,0.78,-0.66,0.36,"two a day, unequal",MEASURED,Enewetak (UHSLC 006),12 km,T2
+Japan,35.0,139.7,0.46,-0.66,1.12,1.68,0.56,0.66,-1.05,0.79,"two a day, unequal",MEASURED,Mera (JMA),15 km,T3
+Bunaken,1.62,124.76,0.61,-0.5,1.12,1.68,0.48,0.97,-0.73,0.58,"two a day, unequal",MEASURED NEARBY,Bitung (UHSLC 033),"52 km, other side of the peninsula",T2
+Ternate,0.79,127.39,0.54,-0.44,0.98,1.5,0.41,0.85,-0.66,0.51,"two a day, unequal",MEASURED (short),"Ternate, BMKG, January 2021","On the spot, but only 29 days of record. Q1 copied from Bitung",T4
+Raja Ampat,-0.02,130.9,0.75,-0.62,1.37,2.1,0.61,1.21,-0.9,0.61,"two a day, unequal",ESTIMATED from a measured range,"Waisai port, Waigeo, 2013","Spring range measured at Waisai, form factor from the Mansuar Strait; split between parts and the timing copied from Ternate",T5;T6
+Philippines,8.21,126.36,0.7,-0.71,1.41,2.19,0.48,1.07,-1.12,0.24,two a day,STAND-IN,Davao (UHSLC 372),"149 km, in a gulf; game port is by Bislig on the open coast",T2
