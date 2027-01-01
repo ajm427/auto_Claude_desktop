@@ -97,7 +97,13 @@ The company has incomplete acoustic communications, remote equipment data and it
 
 **CONTROL [UWT]:** Copy your recommendation. Let us know when you're clear.
 
-*Pause, power changes as the sub moves. Surface crew have treated a non-trigger as reassurance even though coverage is limited.*
+*Pause, power changes as the sub moves.*
+
+**PILOT [UWT]:** Control, One. At the revised observation position.
+
+**CONTROL [UWT]:** Copy. Starting the limited pass now.
+
+*Surface crew have treated a non-trigger as reassurance even though coverage is limited.*
 
 ### Clip D — final warning
 
@@ -244,7 +250,7 @@ Use conversational performance and leave space around the revelation. Her initia
 
 *Pause.*
 
-**Inés:** The report said he stayed too long. He told them to stop, and then he got out of there.
+**Inés:** The report said he stayed too long. He told them to stop. He was trying to get out.
 
 **Player:** We have the position data as well. It shows he was trying to leave.
 
@@ -254,7 +260,7 @@ Avoid making her present in a deep sub if the build does not support her physica
 
 ### Challenger Deep touchdown
 
-The player finally reaches the bottom with a full-depth vehicle. The original Kaimana trip's goal is fulfilled after years of real exploration and the player's own progression. Keep the existing BottomFilm and LastDive; trigger touchdown dialogue only when genuinely at the floor, not at a depth threshold above it. Quiet cabin and marine snow, with the lights and instruments doing most of the work.
+The player finally reaches the bottom with a full-depth vehicle. The original Kaimana trip's goal is fulfilled through the player's hard-earned exploration and progression. Keep the existing BottomFilm and LastDive; trigger touchdown dialogue only when genuinely at the floor, not at a depth threshold above it. Quiet cabin and marine snow, with the lights and instruments doing most of the work.
 
 **Player, optional:** We made it.
 
