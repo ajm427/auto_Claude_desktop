@@ -1,0 +1,21 @@
+site,metres_along,depth_m,what
+First steps,0,5600,start
+First steps,300,5610,edge of step 1
+First steps,360,5670,foot of step 1
+First steps,710,5683,edge of step 2
+First steps,820,5793,foot of step 2
+First steps,1170,5805,edge of step 3
+First steps,1260,5895,foot of step 3
+First steps,1610,5907,end
+Great steps,0,8000,start
+Great steps,300,8021,edge of step 1
+Great steps,480,8201,foot of step 1
+Great steps,830,8225,edge of step 2
+Great steps,1150,8545,foot of step 2
+Great steps,1450,8566,edge of step 3
+Great steps,1540,8476,foot of step 3
+Great steps,1890,8501,edge of step 4
+Great steps,2130,8741,foot of step 4
+Great steps,2480,8765,edge of step 5
+Great steps,2630,8915,foot of step 5
+Great steps,2980,8940,end

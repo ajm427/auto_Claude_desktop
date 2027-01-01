@@ -1,0 +1,9 @@
+site,step,faces,height_m,top_depth_m,foot_depth_m,flat_before_m,flat_tilt_deg,face_deg,status
+First steps,1,down toward the trench,60,5610,5670,300,2,45,PROPOSED
+First steps,2,down toward the trench,110,5683,5793,350,2,45,PROPOSED
+First steps,3,down toward the trench,90,5805,5895,350,2,45,PROPOSED
+Great steps,1,down toward the trench,180,8021,8201,300,4,45,PROPOSED
+Great steps,2,down toward the trench,320,8225,8545,350,4,45,PROPOSED
+Great steps,3,"up, facing away from the trench (makes a trough)",90,8566,8476,300,4,45,PROPOSED
+Great steps,4,down toward the trench,240,8501,8741,350,4,45,PROPOSED
+Great steps,5,down toward the trench,150,8765,8915,350,4,45,PROPOSED
