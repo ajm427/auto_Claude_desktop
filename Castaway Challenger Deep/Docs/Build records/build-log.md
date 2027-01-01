@@ -1390,4 +1390,329 @@ Passed: GlassBelow, DiveKeys. **Build 9:49 AM: 0 errors, 1,018 MB.**
 
 **The stern ramp, the red screen, four more screens (project thread, Dec 31, 10:08 to 10:30 AM).** `SubsAboard.cs`: at a stop the submarine in use rolls down the cargo ship's ramp on her trolley (7 s), floats off, and comes up beside the ship; when she sails it is pulled up again. The dive never waits for it (F works at once). `MySub.Wanted` is new. `Dive.RedNow`: a hit flashes red, and harm that goes on sinks to a faint tint within about a second. The phone and the forecast stand in the middle of a tall window, and signs near the foot of a dive stay there (`Dive.Foot`). New check `Screens4` (+Reef). `SubFleet` failed on the word "fleet" in the ship's log, a fault of the check, mended. Passed: SubsOnBoard, MarianaVents, SubFleet, NewBoats, Trunks, Screens4; DiveKeys looked at. **Builds 10:20 and 10:28 AM: 0 errors, 1,018 MB.** The squid scene for other submarines is left on the list: its arms are drawn to the work submarine's hull and two shots look out of its cabin, so each other hull needs its own drawing.
 
-**Rocks and sea bed for graphics step 3 (project thread, Dec 31, 10:30 to 10:45 AM).** Job P6, outside Unity: `Tools/Models/boulders.py` (13 rocks, three grades each) and `Tools/Models/seabed_tiles.py` (five patterns that repeat without a seam). In `Staged/graphics/3-rock`, without READY. Next prepared jobs: P7 (leaves) and P8 (rust, coral and weed).
+**Rocks and sea bed for graphics step 3 (project thread, Dec 31, 10:28 to 10:34 AM).** Job P6, outside Unity: `Tools/Models/boulders.py` (13 rocks, three grades each) and `Tools/Models/seabed_tiles.py` (five patterns that repeat without a seam). In `Staged/graphics/3-rock`, without READY. Next prepared jobs: P7 (leaves) and P8 (rust, coral and weed).
+
+## 2026-12-31, noon: ten animals of the hot vents staged (animals chat)
+`Staged/animals/24-vent-animals`: three hairy snails, three blind crabs, a shrimp, an anemone, a squat lobster and a yellow worm, each only at the vent field where its kind lives. Models, pictures, facts and a new check (VentAnimals); the install was rehearsed dry and nothing has run in Unity.
+
+
+## 2026-12-31, 3:47 PM: Unity in use by project thread
+Home town: the passage home, 3:50 to 5:45 PM Please start no test run or build until it says it is free below.
+
+
+**Queue jobs P7 and P8, plants and wrecks prepared for graphics steps 4 and 7 (main build chat, Dec 31, 3:55 to 4:25 PM).** Outside Unity; nothing in `Game` was changed and there is no READY file, on purpose.
+1. **P7:** `Tools/Islands/leaf_atlas.py` (a sheet of 15 real leaf sprays) and `Tools/Islands/kit_leaves.py` (the island plants wearing it, under the same names). About the same triangles close to, half as many again far off. Check `Staged/graphics/4-plants/check_kit.py` passed. The shader for it is a draft and was never compiled.
+2. **P8:** `Tools/Models/wreck_growth.py`: 32 pieces of growth and rust, and where each stands on the small wreck, the Cormoran, the San Francisco Maru and the barge. Its own check passed on all four. Not measured for speed.
+Seen only as Blender pictures. Next prepared job: P9 (one person, Inés), which the owner sees first.
+
+
+**Unity free (project thread)**, 2026-12-31, 4:48 PM.
+
+**The passage home, a home, and 40 long quests (project thread, Dec 31, 3:50 to 4:50 PM).** Asked for by the owner at 3:45 PM (`APPROVALS.md`). The plan and what was built: `HOME-PLAN.md`.
+- Unity was found closed: it had closed itself at 3:45 PM, before this work. Opened again; the scene backup it offered is in `Restore/2026-12-31-before-home/scene-backup-after-crash`, not in `Assets`.
+- **Checks:** `HomeTown` 29 of 29, `LongQuests` 10 of 10 (new, both in `all.ps1`). `HomeFare` changed to the new price. `QuestBook` failed once because every new quest waited its turn to be told; long quests now tell of themselves, and it passes. Also passed: Quote, Story, Walk, SmallPlaces, SceneMails, ShopTabs, Start.
+- **Build** 4:47 PM: 0 errors, 1,029 MB.
+- **Changed words:** the free rescue seat is out of the story (three lines, two emails), the terminal quotes $1,000,000, and the shop's "Freighter" section is "Travel".
+- **Proposed, not settled:** what the 40 quests pay ($84.7M in all), the $100,000 fare, Mom's $20.
+- Not played through by hand yet; the full set of checks was not run.
+
+
+## 2026-12-31, 6:26 PM: Unity in use by Ocean game: animals
+install reshaped people, run people checks and build Please start no test run or build until it says it is free below.
+
+
+**Unity free (Ocean game: animals)**, 2026-12-31, 6:33 PM.
+
+
+## 2026-12-31, 7:08 PM: Unity in use by Ocean game: animals
+people light and relief in the shader Please start no test run or build until it says it is free below.
+
+
+**Unity free (Ocean game: animals)**, 2026-12-31, 7:19 PM.
+
+
+## 2026-12-31, 7:28 PM: Unity in use by Ocean game: animals
+people walk, sit check Please start no test run or build until it says it is free below.
+
+
+**Unity free (Ocean game: animals)**, 2026-12-31, 7:28 PM.
+
+
+## 2026-12-31, 7:28 PM: Unity in use by Ocean game: animals
+people walk, sit check Please start no test run or build until it says it is free below.
+
+
+**Unity free (Ocean game: animals)**, 2026-12-31, 7:29 PM.
+
+
+## 2026-12-31, 7:50 PM: Unity in use by main build chat
+Ines in an empty scene, a test for the owner; about five minutes, no build. Please start no test run or build until it says it is free below.
+
+
+**Unity free (main build chat)**, 2026-12-31, 7:50 PM.
+
+
+## 2026-12-31, 7:50 PM: Unity in use by main build chat
+Ines in an empty scene, a test for the owner; about five minutes, no build. Please start no test run or build until it says it is free below.
+
+
+**Unity free (main build chat)**, 2026-12-31, 7:51 PM.
+
+
+## 2026-12-31, 7:52 PM: Unity in use by main build chat
+Ines in an empty scene, a test for the owner; about five minutes, no build. Please start no test run or build until it says it is free below.
+
+
+**Unity free (main build chat)**, 2026-12-31, 7:52 PM.
+
+
+## 2026-12-31, 7:53 PM: Unity in use by main build chat
+Ines in an empty scene, a test for the owner; about five minutes, no build. Please start no test run or build until it says it is free below.
+
+
+**Unity free (main build chat)**, 2026-12-31, 7:53 PM.
+
+
+## 2026-12-31, 7:54 PM: Unity in use by main build chat
+Ines in an empty scene, a test for the owner; about five minutes, no build. Please start no test run or build until it says it is free below.
+
+
+**Unity free (main build chat)**, 2026-12-31, 7:55 PM.
+
+
+**Queue job P9, a new Inés as a test (main build chat, Dec 31, 7:27 to 7:55 PM).** the owner: (message left out). Not in the game; nothing in `Game` was changed. `Staged/graphics/8-people/README.md`.
+1. She is made from the approved turnaround with the same tools as the photo buyers, plus two new ones: `fit_drawing.py` (measures a drawing and moves the body to it; 1 to 6 mm off on average) and `curls.py`.
+2. Tested in Unity in an empty preview scene with the game's shader and `Human.cs`: standing, walking, crouching, Isabel beside her. Sitting and swimming in the fitted wetsuit: in Blender with the same sums. Legs never pass through each other. The folder `Assets/TestInes` was taken out again each time.
+3. Faults found: hands sink into her hips at the game's arm angle (5 degrees; she needs 13, Isabel 11), the camera goes into her thigh when she crouches or sits, 199,000 triangles with no plainer grade.
+Not run: any of the game's own checks, and no build, because nothing in the game changed.
+
+
+## 2026-12-31, 8:11 PM: Unity in use by Ocean game: animals
+2010 eyes in, relief trial Please start no test run or build until it says it is free below.
+
+
+**Unity free (Ocean game: animals)**, 2026-12-31, 8:15 PM.
+
+
+## 2026-12-31, 8:15 PM: Unity in use by Ocean game: animals
+people checks and a build, steps 2010 and 2011 Please start no test run or build until it says it is free below.
+
+
+**Unity free (Ocean game: animals)**, 2026-12-31, 8:26 PM.
+
+
+## 2026-12-31, 8:26 PM: Unity in use by main build chat
+Ines in an empty scene, a test for the owner; about five minutes, no build. Please start no test run or build until it says it is free below.
+
+
+**Unity free (main build chat)**, 2026-12-31, 8:26 PM.
+
+
+## 2026-12-31, 8:33 PM: Unity in use by main build chat
+Ines in an empty scene, a test for the owner; about five minutes, no build. Please start no test run or build until it says it is free below.
+
+
+**Unity free (main build chat)**, 2026-12-31, 8:33 PM.
+
+
+## 2026-12-31, 8:33 PM: Unity in use by main build chat
+Ines in an empty scene, a test for the owner; about five minutes, no build. Please start no test run or build until it says it is free below.
+
+
+**Unity free (main build chat)**, 2026-12-31, 8:33 PM.
+
+
+**Inés, second version (main build chat, Dec 31, 8:10 to 8:40 PM).** the owner: (message left out). Still a test outside the game; nothing in `Game` was changed, and `Assets/TestInes` was taken out again. `Staged/graphics/8-people/README.md`.
+- Laid over the drawing (`tools/overlay.py`), her shoulders and arms were 5 cm too wide and the bust flat. Both put right; hips and bust go a little past the drawing. Softer face, finer curls, real hems and relief with copies of `garment.py` and `relief.py`.
+- Checked: legs never pass through each other; standing, walking and crouching seen in Unity. Her hands sink into her hips at the game's arm angle (she needs about 17 degrees, not 5).
+
+
+## 2026-12-31, 8:48 PM: Unity in use by main build chat
+putting the new Ines in the opening film (Human.cs, OceanModels.cs, IntroShots.cs, BuildRowing.cs, Models/People/Ines*), then a build. Please start no test run or build until it says it is free below.
+
+
+**Unity free (main build chat)**, 2026-12-31, 8:56 PM.
+
+
+**The new Inés in the opening film, and why she is not finished (main build chat, Dec 31, 8:46 to 9:00 PM).**
+- In: `Human.cs` (`hang`: how far the arms hang out, per person; `gear`: a carried thing that is put away when its owner crouches or sits), `OceanModels.cs` (Ines, the part Camera), `IntroShots.cs` (soles on the deck), `BuildRowing.cs`, `Models/People/Ines*`, check `AgentScripts/Ines.cs` (in `all.ps1`). Back to before: `Restore/2026-12-31-before-ines`.
+- Passed: `Ines`, `Opening`. Build: 0 errors, 1,071 MB; both self-tests ran to the end, 144 fps under water, though the script itself ended with code 255 (not looked into). She costs 1.4 ms a frame in the film.
+- **The owner, having seen her in the game: not good enough**, hair above all, and people's hands and movement in the cut scenes are odd. True: hands reach for points in the air, nothing checks that they hold anything. Plan, nothing built: `Staged/people-plan/PLAN.md`.
+
+
+## 2026-12-31, 8:57 PM: Unity in use by main build chat
+reading the fishing boat (nothing changes), a minute Please start no test run or build until it says it is free below.
+
+
+**Unity free (main build chat)**, 2026-12-31, 8:57 PM.
+
+
+## 2026-12-31, 8:58 PM: Unity in use by main build chat
+reading the fishing boat (nothing changes), a minute Please start no test run or build until it says it is free below.
+
+
+**Unity free (main build chat)**, 2026-12-31, 8:58 PM.
+
+
+## 2026-12-31, 9:05 PM: Unity in use by main build chat
+people plan, step A: how people act in the opening (Human.cs, HumanActs.cs, IntroShots.cs, PeopleImporter.cs, BuildRowing.cs, *.shapes). Please start no test run or build until it says it is free below.
+
+
+**How people act, step A of `Staged/people-plan/PLAN.md` (main build chat, Dec 31, 9:00 to 9:25 PM).** the owner: (message left out).
+- **New `HumanActs.cs`** (`Human` is partial now): a hand holds a real thing (`Human.Hold`: rail, post, bar, his own hip, the sand), makes a gesture, or hangs; it eases from one to the other. Breath, weight shift, standing up straight on a sloping deck, head before body. Elbows choose the side that wrings the arm least (sleeves tore before). Anyone with `acts` gets it: Mom too.
+- **Shapes for everybody's skin** (`<name>.shapes`, `PeopleImporter` version 3, made by `Staged/people-plan/tools/shapes.py`): hands loose, flat, pointing, gripping; a blink; an open jaw that moves with the words. The six plain bodies and Ines have them, the ten photo buyers not yet.
+- **The opening directed again** (`IntroShots.cs`, Players), two grab bars beside the door (`BuildRowing.cs`), the lamp over the door dimmed in the storm.
+- **New check `Hands`:** every hand that holds touches (within 15 mm, now 0), none is up for more than 4 s, no wrung arm, folded elbow, broken wrist or jump. `FilmClip` films it. Passed: Hands, Opening, Ines, HomeTown (29 of 29). Back to before: `Restore/2026-12-31-before-acting`.
+- Not done: people ashore (Tevita, the buyers), recorded movement (a download, the owner's word first).
+
+
+**Unity free (main build chat)**, 2026-12-31, 9:26 PM.
+
+
+## 2026-12-31, 9:32 PM: Unity in use by main build chat
+Ines in an empty scene, a test for the owner; about five minutes, no build. Please start no test run or build until it says it is free below.
+
+
+**Unity free (main build chat)**, 2026-12-31, 9:32 PM.
+
+
+## 2026-12-31, 9:32 PM: Unity in use by main build chat
+Ines in an empty scene, a test for the owner; about five minutes, no build. Please start no test run or build until it says it is free below.
+
+
+**Unity free (main build chat)**, 2026-12-31, 9:32 PM.
+
+
+## 2026-12-31, 9:33 PM: Unity in use by main build chat
+Ines in an empty scene, a test for the owner; about five minutes, no build. Please start no test run or build until it says it is free below.
+
+
+**Unity free (main build chat)**, 2026-12-31, 9:33 PM.
+
+
+**Inés's new head and skin, step B (main build chat, Dec 31, 9:25 to 9:50 PM).** Seen in Unity in an empty scene from the picture's own angle. Not in the game; waits for his look. `Staged/people-plan/PLAN.md`. The build of 9:25 PM has the new acting (0 errors, 1,072 MB) and still the second Inés.
+
+
+## 2026-12-31, 10:52 PM: Unity in use by main build chat
+Ines in an empty scene, a test for the owner; about five minutes, no build. Please start no test run or build until it says it is free below.
+
+
+**Unity free (main build chat)**, 2026-12-31, 10:52 PM.
+
+
+## 2026-12-31, 10:55 PM: Unity in use by main build chat
+Ines in an empty scene, a test for the owner; about five minutes, no build. Please start no test run or build until it says it is free below.
+
+
+**Unity free (main build chat)**, 2026-12-31, 10:55 PM.
+
+
+## 2026-12-31, 10:58 PM: Unity in use by main build chat
+Ines in an empty scene, a test for the owner; about five minutes, no build. Please start no test run or build until it says it is free below.
+
+
+**Unity free (main build chat)**, 2026-12-31, 10:58 PM.
+
+
+**Inés's face, second round (main build chat, Dec 31, about 10:30 to 11:15 PM).** After the owner's words: lips a brown rose and less shiny, brows drawn hair by hair, a rounder nose with real wings, cheeks and jaw slimmer. Seen in Unity in an empty scene only; not in the game; waits for his look. The method is on his main page, new tab "Proven techniques". Notes: `Staged/people-plan/PLAN.md`.
+
+
+## 2026-12-31, 11:18 PM: Unity in use by main build chat
+Ines in an empty scene, a test for the owner; about five minutes, no build. Please start no test run or build until it says it is free below.
+
+
+**Unity free (main build chat)**, 2026-12-31, 11:18 PM.
+
+
+## 2026-12-31, 11:19 PM: Unity in use by main build chat
+Ines in an empty scene, a test for the owner; about five minutes, no build. Please start no test run or build until it says it is free below.
+
+
+**Unity free (main build chat)**, 2026-12-31, 11:19 PM.
+
+
+## 2026-12-31, 11:21 PM: Unity in use by main build chat
+Ines in an empty scene, a test for the owner; about five minutes, no build. Please start no test run or build until it says it is free below.
+
+
+**Unity free (main build chat)**, 2026-12-31, 11:21 PM.
+
+
+## 2026-12-31, 11:23 PM: Unity in use by Ocean game: animals
+people's light follows the Shadows setting (PeopleLight.cs, PeopleMoves.cs), then people 2012 install (Models/People); short checks, build later Please start no test run or build until it says it is free below.
+
+
+**Unity free (Ocean game: animals)**, 2026-12-31, 11:30 PM.
+
+
+## 2026-12-31, 11:35 PM: Unity in use by main build chat
+Ines in an empty scene, a test for the owner; about five minutes, no build. Please start no test run or build until it says it is free below.
+
+
+**Unity free (main build chat)**, 2026-12-31, 11:35 PM.
+
+
+**Three new heads for Inés (main build chat, Jan 1, about 12:30 AM).** Research report in `Docs/reports/`. Made from Google GNM Head, shown to the owner in plain grey beside the current one; waits for his pick. Nothing in the game. `Staged/people-plan/PLAN.md`.
+
+
+## 2027-01-01, 4:16 AM: Unity in use by Ocean game: animals
+install people 2013 and check Please start no test run or build until it says it is free below.
+
+
+**Unity free (Ocean game: animals)**, 2027-01-01, 4:22 AM.
+
+- **Inés, new face** (2027-01-01): face made with GNM, moved onto her own body, with hair, brows and skin; `Staged/people-plan/her.sh`, out2/. Seen in Blender only; nothing in the game changed; no game tests run.
+
+- **Inés and all faces: PAUSED by the owner** for now. See the end of Staged/people-plan/PLAN.md.
+
+## 2027-01-01, 5:05 AM: R9 plans only (scheduled run)
+Unity was not used: no build, no check, no turn taken. Plans for the three new places are in Staged/new-sites-2027-01-01/PLAN.md. Corrections found: the clam colonies are at 5,551 to 5,861 m (Ohara 2012), not 5,500 to 5,700 m; the champagne vent's main site is at 1,600 m (Lupton 2006). The mud volcano waits on the story check. R9 stays unticked in BUILD-QUEUE.md. R10 not started.
+
+
+
+## 2027-01-01, 5:06 AM: Unity in use by main build chat
+A10: the full all.ps1, about two hours, then R9 (clam field, Champagne vent) and a build. Please start no test run or build until it says it is free below.
+
+## 2027-01-01, about 5:10 to 5:30 AM: three new dive sites (main build chat)
+The owner: (message left out). The full `all.ps1` was started at 5:10 AM and stopped during its first check; no result. **It is due Sat Jan 2, and nothing below has been tested.** It compiles, the scene builds, and each place was looked at once in a picture.
+- **Shinkai seep field** (143.049 E 11.664 N, 5,464 to 6,374 m, Salvage trawler, Full-depth submarine): three clam beds. `ReefOasis.cs`. Floor from GMRT at true length; a 36 m ledge under each bed is estimated.
+- **NW Eifuku** (1,592 to 2,312 m, Speed boat): the Champagne vent, drops of liquid carbon dioxide that lift a hull a little. `Champagne.cs`, `Drop.shader`. Site of its own: it lies over 700 km north of the Mariana volcano vents.
+- **NW Rota-1** (517 to 1,183 m, Speed boat): Brimstone Pit. Rumbles 5 s, bursts 11 s, burns as a hot vent does, quiet 28 to 60 s. `Eruption.cs`; `Plume.cs` leaves its smoke alone.
+- All three are photo subjects (tag `vent`, so Isabel pays most). Checks for tomorrow, never run: `DeepSite6`, `Oasis`, `Volcano` (in `all.ps1`).
+- Judged, not found: clam colours and numbers, size of the drops, the pit's own depth (550 m), that the volcano is awake in 2038. Plans and rows: `Staged/new-sites-2027-01-01`. Back to before: `Restore/2027-01-01-before-new-sites`; the last tested game: `Restore/2027-01-01-Play-last-tested`.
+
+
+**Unity free (main build chat)**, 2027-01-01, 5:24 AM.
+- Built 5:24 AM: 0 errors, 1,054 MB, without the two self-tests (his word). `Play/Castaway.exe` is this build.
+
+
+## 2027-01-01, 5:34 AM: Unity in use by main build chat
+Mud volcano, then the story's scenes filmed, then a build. No test runs (the owner, tests Jan 2). Please start no test run or build until it says it is free below.
+
+## 2027-01-01, about 5:35 to 5:55 AM: the mud volcano, and the story as film (main build chat)
+The owner: (message left out). Still no tests, as he asked earlier: everything was compiled and looked at once in pictures. Tests are for Sat Jan 2.
+- **South Chamorro Seamount**, a volcano of mud (146.000 E 13.783 N, 2,918 to 3,126 m, near Guam, Salvage trawler). `MudPit.cs`, `ReefOasis.cs`. Depths from GMRT; green and blue mud is reported from a sister volcano (IODP 366); mussels there from memory.
+- **Story scenes were words on a panel; now they are filmed** (`StoryFilm.cs`): eight scenes, a shot for every line, at the pier where the boat lies. Where no room is found to stand, the old panel comes. Uses the people as they are; no work on faces.
+- **Mara and Inés stay** on the piers after you meet them (`StoryPeople.cs`, `Data/story_remarks.csv`, 15 new lines by Claude). After the settlement Inés is gone.
+- **Try another ending** on the title screen opens the save from before the choice, in an empty place if there is one; nothing is thrown away. Not tried with a real save.
+- **Script:** `Story/SCRIPT.md` was from Dec 29 and wrong in places ($64,000, the free seat, and endings called "not in yet"). `Tools/script-from-game.py` now writes it from the game. One line added: Inés says how she came to Guam.
+- **Mud by depth:** cream ooze, red-brown clay under about 4,500 m, paler in trenches. Shades judged.
+- New checks, never run: `StoryFilms`, and the mud volcano in `Oasis` and `DeepSite6`. `SceneMails` and `Story` may need to know about the films. Back to before: `Restore/2027-01-01-before-story-films`.
+
+## 2027-01-01, about 5:55 to 6:30 AM: The owner's story revision, quests in step, people in the ports (main build chat)
+His words: (message left out). No tests, as he asked.
+**The revision** (`ajm427/auto_Claude_desktop`, `Discussion/2027-01-01-story-revision-and-accident-recordings.md`, read only; copy in `Staged/story-revision-2027-01-01/from-github`) is in: new opening lines and four re-cut shots, the Palau reunion, the surface tapes at 600 and 3,500 m, clips A to E as two recordings at Sub One, clip F as the separate surface archive, the public summary on the home terminal, the scene with the recorder in Guam, endings, emails, texts.
+**Kept against the revision, flagged for the owner:** the way home costs $1,000,000, not $64,000 (corrected Jan 1: the million was Claude's number, chosen on Dec 31 after the owner said to pick one; he later called $64,000 for a private ride fair); Jonah dead and Mara alive (approved Dec 28); (message left out). Working choices: Miguel, 16 May 2024 for the accident.
+**Continuity mended:** Tevita no longer mourns Jonah before you know; the recorder is heard before the bottom; the rescue notice comes on day 8 (2 days of drift and 5 of search), not 6; (message left out) where you are; Mara's and Inés's quests wait until you have met them; after the settlement Inés is gone, also on the phone; Tevita has things to say late in the game; the first dive's last line changes once the others are found.
+**Quests:** new chapters The old station, Jonah's boat, What they came for (Pelagic's site at the mud volcano, a new short scene); steps say where the tapes are and how deep; NEEDS tells what hull it takes (Sub One lies at 7,124 m, below the Full-depth submarine's 6,500).
+**People in the ports:** 31 adults in six groups, made from MakeHuman shapes, each about 22 s. They stroll, talk, shop, fish and swim; at night most go home. `Person.shader` has `_Wet`: nothing is drawn below that height, or the sea foams over swimmers. 73 to 94 fps in the editor at seven ports.
+**Checks changed or new, never run:** `Folk`, `StoryFilms`, `Story`, `StoryDeep`, `QuestBook`, `Machinery`. May fail for the new story and need a look: `Opening`, `SceneMails`, `PhoneTest`, `HutRadio`, `LongQuests`. Back to before: `Restore/2027-01-01-before-story-revision`, `Restore/2027-01-01-before-story-films`.
+
+
+**Unity free (main build chat)**, 2027-01-01, 6:32 AM.
+
+- Built 6:27 AM: 0 errors, 1,121 MB (67 MB more: the people). `Play/Castaway.exe` is this build, without self-tests.
+
+
+## 2027-01-01, 9:08 AM: Unity in use by main build chat
+Windsock Island: airstrip, plane wrecks, flights Please start no test run or build until it says it is free below.

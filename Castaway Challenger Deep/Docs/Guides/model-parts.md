@@ -16,5 +16,5 @@ For anyone replacing a boat, a submarine, a person or a wreck with a better-look
 | Submarines | `Data/Proposed/submarine_proposed.csv`: how it rests, the drill's tip, lamps, basket, bubbles, the arm, and the room inside (`inside_*`). What stands on the deck inside: `SubWalk.cs` |
 | Boats | `BoatRig.cs`: half the length and the widths. `BuildRowing.cs`: where the helmsman stands. `Sea.cs`: where the sea is cut out of the hull. `ShipLights.cs`: the lamps. `OnDeck.cs`: the decks to walk |
 | Chart pictures | `Resources/Icons`: run `SubIcons.cs` after a submarine changes |
-| People | 21 bones, and pieces called Skin, Hair, Clothes, Shoes, Eyes, Brows, Lashes (`PeopleImporter.cs`, `Human.cs`). The hands are put on the wheel by the bones |
+| People | 21 bones, and pieces called Skin, Hair, Clothes, Shoes, Eyes, Brows, Lashes (`PeopleImporter.cs`, `Human.cs`). The hands are put on the wheel by the bones. Named people also have Kit, and may have Camera: something carried at the hip that is put away when they sit or crouch (`Human.gear`). How far the arms hang out is set for each person (`Human.hang`, 5 degrees; Inés 18) |
 | Heat plates | cut for the three work-submarine frames only (`HeatPlates`, `Fittings.cs`) |

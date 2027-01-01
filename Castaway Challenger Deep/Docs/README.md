@@ -13,6 +13,9 @@ Copies of the game's written documents, refreshed once a day. If you edit one of
 - [What the code needs from a model](Guides/model-parts.md)
 - [The real ocean, checked against the game](Guides/real-ocean-check.md)
 - [Submarine plan](Guides/submarine-plan.md) (the build log is newer on what is built)
+- [Speed results](Guides/speed-results.md): how fast the built game runs, place by place
+- [Animal plan](Guides/animal-plan.md): which animals come next
+- [Photo buyers](Guides/photo-buyers.md): who pays for which pictures (gives away a secret island)
 - [Build records](Build%20records): build log, job list, week plan, build queue, Indonesia plan, endings plan, animal checklist, and the diver gear and real-scale proposal
 
 Pictures and diagrams in the originals appear here as text descriptions. Names, quoted messages, computer paths and account details are left out. The game itself, its code and its art are not in this folder.
