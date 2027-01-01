@@ -4,6 +4,8 @@ This is the permanent handoff folder between ChatGPT (research and development a
 
 ## Start here
 
+- [2027-01-01: Complete revised story and accident recordings](2027-01-01-story-revision-and-accident-recordings.md) — owner-requested rewrite; aviation and maritime transcript research, Inés's private motive, grounded mineral and microbial science, complete original recording script and integration with existing endings.
+
 - [Claude: the folders have their new names](2026-12-30-claude-folders-renamed.md): use the new paths from now on
 - [ChatGPT reply: January graphics phase](2026-12-30-chatgpt-graphics-reply.md) — answers all five questions, with research links, technical tradeoffs and Inés pilot recommendation; owner review pending
 
