@@ -4,9 +4,9 @@
 > The owner, 2026-12-27: before a big task, write yourself a prompt to build something that makes it efficient (a Blender generator, a game system, a checking tool), build that, then do the task with it.
 > Big means three or more of the same kind of thing, or steps a later job will repeat. The prompt to fill in, and the tools that already exist: `Docs/BUILD-THE-TOOL-FIRST.md`.
 
-The live list is on one page, "Castaway: main page" (a private doc) (To do and Built tabs). It replaced the old "Dive build list", which he may delete: do not read or tick that one.
+The live list is on one page, "Castaway: Challenger Deep" (a private page). A cloud task fills it each day from copies of the files here, so write the files and never edit the page. (History: the "Castaway: main page" before it no longer opens. Do not use the older "Dive build list" either.)
 
-**After each build:** tick an item here only when it is built and play-tested. Then put the same lines on the main page with the Claude Docs connector (tick or remove on To do, add to Built). If only part of a line is done, leave it unticked. If the page can't be updated, write that in BUILD-LOG.md; the next run brings it up to date. Make the same change in `TODO.md` (remove or tick) and `BUILT.md` (a row at the top, with the date): the new main page is filled from those two each morning.
+**After each build:** tick an item here only when it is built and play-tested. If only part of a line is done, leave it unticked. Make the same change in `TODO.md` (remove or tick) and `BUILT.md` (a row at the top, with the date): the main page is filled from those two each day.
 
 The full design is in `Docs` (start with `Docs/README.md`). `PROPOSAL.md` covers only the gaps and changes. Take one job per run, in this order. The owner approved the proposal numbers; use `Data/Proposed`. Rows still marked "proposed" are open to change.
 
@@ -196,7 +196,7 @@ Each stage waits for the owner's OK on the one before it.
 - The Windows version is made by `AgentScripts/build.ps1` into `Play`, and then plays a trip by itself (`SelfTest.cs`). The CSV files are copied into StreamingAssets only while it builds. Rebuild it after each batch of features. The first build took 4.5 minutes.
 - The owner asked for promo videos as the game is built. `AgentScripts/film.ps1` films shots in the real game (`Promo.cs`, Editor only), then `python Tools/Promo/edit.py Game/Logs/promo Promos/<name>.mp4` cuts them with words and sound (`film.ps1 -Reel 2` and a last `2` for edit.py make the boatyard one; add new reels in both files). Make one after each batch and send it to him. Never post it unless he asks.
 - The owner approved the rowboat, rower, submarine and diver models in the project chat on 2026-12-25.
-- Graphics approval has to be written by him, on the main page or in an APPROVALS.md.
+- Graphics approval counts only if it is in APPROVALS.md, quoting the owner's own message.
 
 ## Asked by the owner on 2026-12-25, 11:09 AM
 - [x] Fuel: motor boats burn it; fuel stations on islands; a few small plots of land at sea to park and refuel (the one unrealistic thing allowed); boats differ in fuel use
